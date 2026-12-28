@@ -517,6 +517,32 @@ body{background:#f5f4f2}
 button strong,button span{min-width:0}
 .more,.listen{min-width:44px}
 .more{flex-shrink:0}
+.homeUpdates{padding:4px var(--g) 0}
+.homeUpdates .reviewNotice{margin:0;background:var(--wash);gap:10px;font-size:.93rem;min-height:46px}
+.homeUpdates .reviewNotice b{flex:none;color:var(--link)}
+.homeUpdates .reviewNotice svg{color:var(--sub)}
+.homeAttendance{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 0 14px}
+.homeAttendance h2{font-size:1.1rem;font-weight:800}
+.homeAttendance p{margin-top:3px;font-size:.91rem;font-variant-numeric:tabular-nums}
+.attendanceChoice{display:flex;gap:4px;padding:4px;background:var(--bg);border-radius:14px}
+.attendanceChoice button{min-width:4.15rem;min-height:44px;gap:3px;flex:1;font-size:.95rem;font-weight:700;color:var(--tab);border-radius:11px}
+.attendanceChoice button[aria-pressed=true]{background:var(--white);color:var(--link);box-shadow:0 1px 4px #1d243214}
+.attendanceChoice button:focus-visible{outline-offset:-2px}
+.homeUpdates+.room+.study{padding-top:14px}
+@media(max-width:360px){.attendanceChoice button{min-width:3.7rem}.homeUpdates .reviewNotice{font-size:.875rem;gap:7px}}
+@media(max-height:620px) and (max-width:370px){
+ #app:is([data-page=Home],[data-page=After]) #top{min-height:50px}
+ .homeUpdates{padding-top:0}
+ .homeUpdates .reviewNotice{min-height:44px}
+ .homeAttendance{padding:6px 0 8px}
+ .attendanceChoice{padding:3px}
+ .homeUpdates+.room+.study{padding-top:8px}
+ .homeUpdates+.room+.study .primary{min-height:44px}
+}
+.bigType .attendanceChoice{width:100%}
+.bigType .attendanceChoice button{min-width:0;padding-block:6px}
+.bigType .homeUpdates .reviewNotice{flex-wrap:wrap}
+.bigType .homeUpdates .reviewNotice span{flex-basis:55%}
 .room{container-type:inline-size}
 .room .voice{max-width:93%;font-size:clamp(12px,3.65cqw,16px);min-width:40%}
 .voice #say{overflow:hidden;text-overflow:ellipsis;max-width:71cqw}
@@ -1810,7 +1836,7 @@ function chrome(p){
  if(primary){
   const create=p.id==='Events'?btn('EventRequestCreate','제안하기','compactWrite'):btn('CommunityCreate','후기 쓰기','compactWrite');
   const my=btn(guest?'!index':'Profile','<span class="mybadge">MY</span>','','MY');
-  const bell=btn('Announcement',icon('bell',23),'dot','알림');
+  const bell=btn('Announcement',icon('bell',23),'dot','공지사항 전체 보기');
   if(guest)actions=(state.visitor?btn('!visitorInfo','내 정보','guestInfo'):btn('Login','로그인','guestInfo'))+btn('!guide',icon('tune',20),'','시안 체험 설정');
   else if(p.id==='Events')actions=btn('MyEventRequests',icon('paper',19)+'내 제안','headerLink')+create+my;
   else if(p.id==='Social')actions=btn('MyCommunityList',icon('person',19)+'내 후기','headerLink')+create+my;
@@ -1947,7 +1973,7 @@ const unit=()=>docs[lessonId()];
 const lessonId=()=>[state.lang,state.level,state.slot].join('-');
 const displayName=()=>safe(state.name||'지우');
 function moment(){
- return state.lessons[rid()]??={rsvp:true,prepared:false,asked:false,reflection:'',question:0,answers:{},closed:false,cheered:false,marked:'',holiday:false,script:0};
+ return state.lessons[rid()]??={rsvp:null,prepared:false,asked:false,reflection:'',question:0,answers:{},closed:false,cheered:false,marked:'',holiday:false,script:0};
 }
 function previous(){return state.round?state.lessons[state.team+'_0']:null}
 function endBoard(){let m=moment();m.closed=true;m.answers={};delete m.draft}
@@ -2004,7 +2030,7 @@ function restore(){
  display(id,'back',y)
 }
 function showGuard(id){
- return ['Board','Share','Leader','SelectShare'].includes(id)&&(moment().closed||moment().holiday||!moment().rsvp)
+ return ['Board','Share','Leader','SelectShare'].includes(id)&&(moment().closed||moment().holiday||moment().rsvp===false)
 }
 function reviewing(){return screenKey==='ReviewEdit'||screenKey==='CommunityCreate'}
 function guardDraft(){
@@ -2049,8 +2075,8 @@ function saying(){
  const m=moment();
  if(state.guest)return '반가워요! 저는 코미예요.';
  if(m.holiday)return '오늘은 쉬어 가는 날이에요.';
- if(afterHours())return m.reflection?'한 줄, 잘 맡아 뒀어요!':!m.rsvp?'이번 표현을 같이 볼까요?':m.asked?'오늘 대화는 어땠어요?':'오늘 못다 한 말이 있나요?';
- if(!m.rsvp)return '오늘은 저랑 복습해요.';
+ if(afterHours())return m.reflection?'한 줄, 잘 맡아 뒀어요!':m.rsvp===false?'이번 표현을 같이 볼까요?':m.asked?'오늘 대화는 어땠어요?':'오늘 못다 한 말이 있나요?';
+ if(m.rsvp===false)return '오늘은 저랑 복습해요.';
  if(myLine()&&!m.recalled)return '지난번 한마디, 기억나요?';
  if(m.asked)return '기억에 남는 말을 적어 봐요.';
  if(m.prepared)return '짝에게 건넬 질문을 챙겼어요!';
@@ -2064,20 +2090,30 @@ function react(k){
 function quick(){
  return '<div class="quick">'+['내 교재','내 노트','말하기','스터디 일정'].map((t,i)=>btn(['!myCourse','MyNote','!practice','Schedule'][i],art(i)+t)).join('')+'</div>'
 }
+function attendanceLabel(){
+ const answer=moment().rsvp;
+ return answer===null?'참석 여부 선택':answer?'참석 예정':'불참 예정'
+}
 function attendance(){
  const m=moment();
  if(m.holiday)return more('Exceptions','휴강 안내');
  if(!present())return more('Schedule','일정 보기');
- return btn('!rsvp',(m.rsvp?'<span class="tick">'+icon('yes',13,3)+'</span>참석 예정':'불참 예정')+icon('down',15),'attend'+(m.rsvp?'':' no'))
+ return btn('!rsvp',(m.rsvp?'<span class="tick">'+icon('yes',13,3)+'</span>':'')+attendanceLabel()+icon('down',15),'attend'+(m.rsvp===false?' no':''))
 }
 function agenda(){
- return '<div class="between"><div class="row time">'+icon('cal',18,2.2)+(moment().holiday?'오늘은 휴강':afterHours()?'수업 후 복습':'오늘 '+courseTeam().time)+'<span class="sub">· '+branchLabel()+'</span></div>'+attendance()+'</div>'
+ const m=moment(),title=m.holiday?'오늘은 휴강이에요':afterHours()?'출석체크 마감':'스터디 출석체크';
+ const notice=btn('Notice','<b>공지사항</b><span>'+branchNoticeTitle+'</span>'+icon('chev',17),'reviewNotice');
+ const choice=(key,label,selected)=>selectTab('!join:'+key,(selected?icon('yes',16,3):'')+label,selected);
+ const controls=present()?'<div class="attendanceChoice" role="group" aria-labelledby="attendanceTitle" aria-describedby="attendanceWhen">'+choice('yes','참석',m.rsvp===true)+choice('no','불참',m.rsvp===false)+'</div>':attendance();
+ return `<section class="homeUpdates">${notice}<div class="homeAttendance">
+  <div><h2 id="attendanceTitle">${title}</h2><p id="attendanceWhen">오늘 ${courseTeam().time} · ${branchLabel()}</p></div>${controls}
+ </div></section>`
 }
 function nextAction(){
  const m=moment();
  if(m.holiday)return ['MyNote','내 노트로 복습하기','pen'];
  if(afterHours())return m.reflection?['Recall','남겨 둔 한마디 보기','mark']:['Reflect','오늘의 한 줄 남기기','pen'];
- if(!m.rsvp)return ['!practice','코미와 혼자 연습하기','talk'];
+ if(m.rsvp===false)return ['!practice','코미와 혼자 연습하기','talk'];
  if(myLine()&&!m.recalled)return ['Recall','지난번 한마디 꺼내기','mark'];
  if(m.asked)return ['!openNote','내 노트에 이어 쓰기','pen'];
  if(m.prepared)return ['Pair','짝에게 건넬 질문 보기','meet'];
@@ -2088,11 +2124,10 @@ function home(){
  const what=m.holiday?'오늘은 스터디가 쉬어요':night?(m.reflection?'다음에 꺼낼 한마디':'오늘 어떤 이야기를 나눴어요?'):topic()+(d==='0-2-0'?' 말하기':'');
  const sub=m.holiday?'진도는 다음 스터디에서 이어져요.':bookName(d)+'　·　'+days[courseTeam().pair]+'반　·　'+unitLabel(d);
  const complete=lastAttempt(assigned());
- return room()+'<section class="study">'+agenda()+btn(m.holiday?'Schedule':night?nextAction()[0]:'!current','<span><strong>'+what+'</strong><small>'+sub+'</small></span>'+icon('chev',20),'topic')+A(...nextAction())+'</section>'+(night&&m.reflection&&!state.round?'<section class="upcoming">'+L('Next','cal','다음 스터디 · '+dateFor(1),topic(assigned(1)))+'</section>':'')+quick()+
+ return agenda()+room()+'<section class="study">'+btn(m.holiday?'Schedule':night?nextAction()[0]:'!current','<span><strong>'+what+'</strong><small>'+sub+'</small></span>'+icon('chev',20),'topic')+A(...nextAction())+'</section>'+(night&&m.reflection&&!state.round?'<section class="upcoming">'+L('Next','cal','다음 스터디 · '+dateFor(1),topic(assigned(1)))+'</section>':'')+quick()+
  (m.holiday?'':quizPeek(complete,night))+
  '<section class="part">'+pair('내 스터디',more('Calendar','진도표'))+
  (myLine()?L('Recall','mark',safe(myLine()),'지난 수업에 고른 한 줄'):'')+teamBlock()+'</section>'+
- '<section class="part">'+pair('지점 소식',more('Announcement','모두 보기'))+L('Notice','bell','이번 주 스터디 교재 안내',branchLabel()+' · 12월 28일')+'</section>'+
  '<section class="part">'+pair('다가오는 이벤트',more('Events','모두 보기'))+'<div class="evRail">'+outings.filter(e=>!e.past&&e.branch===branchLabel()&&e.left).map(eventTile).join('')+'</div></section>'+
  '<section class="part">'+pair('컬컴 영상',more('Gallery','사진과 영상'))+feature(5,'다음 질문은 어떻게 꺼낼까요?','스터디 표현 한마디 · 영상 미리 보기','Video')+L('!guide','tune','다른 수업 상황 보기','시안 체험 설정')+'</section>'
 }
@@ -2104,12 +2139,12 @@ function picks(){return assigned()==='0-2-0'?[often,'I used to play soccer.']:[t
 define('Warmup','코미랑 1분 연습',2,()=>greet('제가 먼저 물어볼게요.')+sentence(details(assigned()),taskDoc()[0],taskDoc()[1])+listenTrack(taskDoc())+pair('답을 골라 볼까요?',more('!clue','첫마디 힌트'))+opts(...picks().map((v,i)=>['!reply:'+i,v]))+B('Hearing','내 말로 답해 보기','mic')+F('듣기에는 예시 음성을 써요. 마이크는 켜지지 않아요.'),'talk');
 define('Hearing','내 차례',2,()=>greet('소리 내어 말해 보세요.')+sentence('첫마디 힌트',taskDoc()[2],taskDoc()[1])+meter()+F('혼자 말해 보는 구간이에요. 녹음하거나 채점하지 않아요.')+stack(A('!reply:own','다음 질문 확인하기'),B('Warmup','예시 답 고르기')),'listen');
 define('Echo','한 번 더 묻기',2,()=>{
- const m=moment();return greet('역할을 바꿔서 물어볼까요?')+(m.script==='own'?F('내가 연습한 말은 저장하지 않아요.'):P('고른 예시　'+picks()[m.script]))+sentence('짝에게 건넬 질문',taskDoc()[5],assigned()==='0-2-0'?'누구랑 같이 했어요?':'상대의 대답을 듣고 다시 물어보세요.')+listenButton(taskDoc()[5],'질문 듣기')+stack(A('!bring',m.rsvp&&present()?'수업에 가져가기':'내 노트에 담기','bookmark'),B('Warmup','다른 답 연습하기'))},'talk');
+ const m=moment();return greet('역할을 바꿔서 물어볼까요?')+(m.script==='own'?F('내가 연습한 말은 저장하지 않아요.'):P('고른 예시　'+picks()[m.script]))+sentence('짝에게 건넬 질문',taskDoc()[5],assigned()==='0-2-0'?'누구랑 같이 했어요?':'상대의 대답을 듣고 다시 물어보세요.')+listenButton(taskDoc()[5],'질문 듣기')+stack(A('!bring',m.rsvp!==false&&present()?'수업에 가져가기':'내 노트에 담기','bookmark'),B('Warmup','다른 답 연습하기'))},'talk');
 define('Packed','질문 준비 완료',2,()=>greet('질문을 챙겼어요!','joy')+sentence(dateFor()+' · '+branchLabel(),taskDoc()[5],'내 책갈피에 담았어요. 나만 볼 수 있어요.')+stack(A('!tab:2','스터디에서 보기','meet'),B('!tab:0','공부방으로')),'happy');
 function reflection(){
  const m=moment(),d=assigned(),u=docs[d];
  return greet(m.prepared&&!m.asked?'질문을 짝에게 해 봤나요?':'다음에 무슨 말을 해 볼까요?','night')+
- (m.prepared&&m.rsvp?segmented(['물어봤어요','다른 얘기를 했어요','다음 기회에'],m.asked?0:m.marked||-1,'reflectStatus'):'')+
+ (m.prepared&&m.rsvp!==false?segmented(['물어봤어요','다른 얘기를 했어요','다음 기회에'],m.asked?0:m.marked||-1,'reflectStatus'):'')+
  H('기억하고 싶은 문장')+opts(['!remember:0',d==='0-2-0'?'비가 와서 농구를 못 했어요.':u[3]],['!remember:1',u[5]])+
  H('직접 남기기')+field('한국어로 적어도 괜찮아요.',m.draftLine??m.reflection,160)+A('!remember:text','한 줄 확인하기','pen')+F('내가 고른 한 줄만 다음 수업에 다시 보여 줘요.')
 }
@@ -2121,7 +2156,14 @@ define('Next','다음 스터디',2,()=>state.round?mini('Komi','다음 진도를
 Object.assign(commands,{
  hello:()=>{const n=(state.taps||0)%3;state.taps=n+1;react(['wave','glasses','happy'][n])},move:react,
  rsvp:()=>{if(!present())return toast('진행 예정인 수업에서만 선택할 수 있어요.');sheet('스터디 참석 여부',P(dateFor()+' '+courseTeam().time+' · '+branchLabel())+opts(['!join:yes','참석할게요'],['!join:no','이번에는 어려워요'])+F('참석 의사를 표시해요. 출석은 지점에서 확인해요.'))},
- join:k=>{moment().rsvp=k==='yes';refresh();toast('시안에서 참석 여부를 바꿨어요.')},
+ join:k=>{
+  if(!present())return;
+  const m=moment(),answer=k==='yes';
+  if(m.rsvp===answer)return hide();
+  m.rsvp=answer;refresh();
+  $('stream').querySelector('.attendanceChoice [aria-pressed="true"],[data-action="!rsvp"]')?.focus({preventScroll:true});
+  toast(attendanceLabel()+'으로 표시했어요.')
+ },
  reply:k=>{moment().script=k==='own'?k:+k;go('Echo')},
  clue:()=>{pose('glasses');sheet('첫마디 힌트',sentence(topic(),taskDoc()[2],taskDoc()[3])+B('!close','직접 해 볼게요'))},
  bring:()=>{moment().prepared=true;go('Packed')},
@@ -2852,7 +2894,7 @@ function schedule(){
  return pair('12.28 ~ 1.3',more('Calendar','월간 진도'))+week()+[0,1].map(i=>L('!useDoc:'+assigned(i),state.round===i?'mark':'book',dateFor(i)+' · '+courseTeam().time,state.lessons[state.team+'_'+i]?.holiday?'휴강 · 복습만 가능':topic(assigned(i))+' · '+unitLabel(assigned(i)))).join('')
 }
 define('Study','스터디',6,study);
-define('Schedule','스터디 일정',6,()=>schedule()+H('수업 관리')+(present()?L('!rsvp','yes',dateFor()+' 참석 여부',moment().rsvp?'참석 예정':'불참 예정'):F('종료되었거나 쉬는 수업은 참석 여부를 바꿀 수 없어요.'))+L('Exceptions','cal','휴강과 시험 안내')+L('Request','pen','요일 변경 · 복귀 · 연기')+L('!classPicker','meet','다른 스터디 예시',roster()));
+define('Schedule','스터디 일정',6,()=>schedule()+H('수업 관리')+(present()?L('!rsvp','yes',dateFor()+' 참석 여부',attendanceLabel()):F('종료되었거나 쉬는 수업은 참석 여부를 바꿀 수 없어요.'))+L('Exceptions','cal','휴강과 시험 안내')+L('Request','pen','요일 변경 · 복귀 · 연기')+L('!classPicker','meet','다른 스터디 예시',roster()));
 define('Calendar','월간 진도표',6,()=>{
  const jan=courseTeam().pair===2,dual=jan?[2,3]:courseTeam().pair?[29,31]:[28,30],offset=jan?4:1;
  return big(jan?'2027년 1월':'2026년 12월')+P(roster())+'<div class="calendar">'+[...'월화수목금토일'].map(t=>'<b>'+t+'</b>').join('')+'<i></i>'.repeat(offset)+
@@ -3309,7 +3351,8 @@ define('Request','회원권과 수업 변경',10,()=>mini('level_tree','6개월 
 function setting(id,t,on){return btn(id,'<span>'+t+'</span><span class="toggle '+(on?'checked':'')+'">'+(on?'켜짐':'꺼짐')+'</span>','setting')}
 define('Setting','설정',10,()=>H('코미')+setting('!less','동작 줄이기',still())+setting('!pref:guide','공부방 소품 이름 보기',state.hints)+L('Privacy','lock','기억과 공유 관리')+H('알림 예시')+setting('!pref:study','스터디 일정',state.prefs.study)+setting('!pref:events','이벤트',state.prefs.events)+setting('!pref:friend','후기',state.prefs.friend)+setting('!pref:ranking','랭킹',state.prefs.ranking)+L('CommunityBlackList','meet','차단한 사용자')+L('AccountHelp','person','계정 관리','로그아웃 · 탈퇴 안내')+B('!confirmReset','시안 데이터 초기화')+F('기기 알림이나 내 계정 설정에는 반영되지 않아요.'));
 define('Privacy','기억과 공유',10,()=>mini('Komi','직접 고른 한 줄만','이 시안의 모든 입력은 새로고침하면 사라져요.')+H('다음 수업에 가져갈 말')+P(safe(moment().reflection||'아직 고른 문장이 없어요.'))+(moment().reflection?B('!clearLine','코미의 기억에서 빼기'):B('Reflect','한 줄 고르기'))+H('팀에 공개한 문장')+P(safe(sharedNow()||'공유 중인 문장이 없어요.'))+(sharedNow()?B('!unshare','공유 거두기'):B('Board','팀 노트 살펴보기')));
-define('Announcement','공지사항',10,()=>pair(branchLabel(),more('Setting','알림 설정'))+L('Notice','bell','이번 주 스터디 자료 안내','12월 28일 · 지점')+L('Exceptions','cal','휴강과 시험일 안내','12월 24일 · 전체')+L('CulComIntro','pin','스터디는 이렇게 진행돼요','처음 참여하는 분께'));
+const branchNoticeTitle='이번 주 스터디 자료 안내';
+define('Announcement','공지사항',10,()=>pair(branchLabel(),more('Setting','알림 설정'))+L('Notice','bell',branchNoticeTitle,'12월 28일 · 지점')+L('Exceptions','cal','휴강과 시험일 안내','12월 24일 · 전체')+L('CulComIntro','pin','스터디는 이렇게 진행돼요','처음 참여하는 분께'));
 define('Notice','스터디 자료 안내',10,()=>big('수업 전에 한 문장을 골라 주세요.')+P(branchLabel()+' · 12월 28일')+sentence(roster(),taskDoc()[0],unitLabel(assigned()))+A('!current','오늘의 교재 열기','book')+F('시안용 공지예요.'));
 define('Gallery','사진과 영상',10,()=>pair('지점 사진',more('MyYoutube','좋아요 한 영상'))+'<div class="photos">'+[1,2,3,4].map(n=>btn('!zoom:'+n,photo(n,'모임 사진 '+n))).join('')+'</div>'+H('함께 보는 영상')+L('Video','talk','스터디에서 자주 쓰는 질문','표현 한마디 미리 보기'));
 define('MyYoutube','좋아요 한 영상',10,()=>state.unliked?P('아직 좋아요 한 영상이 없어요.')+B('Gallery','둘러보기'):feature(5,'스터디에서 자주 쓰는 질문','표현 한마디 · 미리 보기','Video'));
@@ -3436,7 +3479,7 @@ function weekStrip(){
 function study(){
  const r=state.weekPick??state.round,k=assigned(r),now=r===state.round,m=moment();
 
- const joined=!m.holiday&&m.rsvp;
+ const joined=!m.holiday&&m.rsvp!==false;
  const a=now?(present()&&joined?(m.prepared?'Pair':'Warmup'):'Reflect'):'!useDoc:'+k;
  return pair('이번 주',more('Schedule','전체 일정'))+weekStrip()+
  '<section class="meetPhoto">'+photo([3,4,5][courseTeam().branch],'컬컴 스터디 모임')+'<div><span>'+branchLabel()+' · '+courseTeam().room+'</span>'+
