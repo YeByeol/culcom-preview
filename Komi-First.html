@@ -5,11 +5,13 @@
 <title>컬컴 새로운 시안 · 앱 체험</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="컬컴 앱의 첫 실행부터 코미 공부방, 스터디와 지점 상담까지 136개 화면을 직접 체험해 보세요. 실제 가입이나 신청은 진행되지 않습니다.">
+<meta name="description" content="컬컴 앱의 첫 실행부터 코미 공부방, 스터디와 지점 상담까지 133개 화면을 직접 체험해 보세요. 실제 가입이나 신청은 진행되지 않습니다.">
 <meta property="og:title" content="컬컴 새로운 시안 · 앱 체험">
-<meta property="og:description" content="컬컴 앱의 첫 실행부터 코미 공부방, 스터디와 지점 상담까지 136개 화면을 직접 체험해 보세요. 실제 가입이나 신청은 진행되지 않습니다.">
+<meta property="og:description" content="컬컴 앱의 첫 실행부터 코미 공부방, 스터디와 지점 상담까지 133개 화면을 직접 체험해 보세요. 실제 가입이나 신청은 진행되지 않습니다.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://yebyeol.github.io/culcom-preview/Komi-Tabs.png">
+<meta property="og:image" content="https://yebyeol.github.io/culcom-preview/Komi-Cover.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="data:,">
 <style>@font-face{font-family:Room;font-style:normal;font-weight:500;font-display:swap;src:url("assets/500.woff") format("woff")}
@@ -252,12 +254,6 @@ textarea::placeholder{color:var(--muted)}.fine{margin-top:14px;font-size:.84rem!
 .flagbtn svg{display:none}
 .flagbtn.active{border-bottom:2px solid var(--red);color:var(--ink)}
 .flagbtn.active svg{display:inline;color:var(--link)}
-.coach{position:relative;background:#fff1de;color:#3e2a21;border-radius:20px;display:flex;flex-direction:column;align-items:center;padding:16px 13px 0;margin-bottom:18px;overflow:hidden}
-.coach strong{order:-1;background:white;padding:10px 16px;font-size:1rem;border-radius:18px;line-height:1.35;text-align:center;font-weight:650;z-index:1;box-shadow:0 4px 10px #633e1710;text-wrap:balance}
-.coach .puppet{width:60%;max-height:149px;margin-top:4px;position:relative;bottom:-2px}
-.coach.night{background:#414661}.coach.joy{background:#dff4e9}
-.coach:after{content:'';position:absolute;bottom:0;background:#f6cf9a;height:12px;inset-inline:0}
-.coach .puppet{z-index:1}
 .choice.right{border-color:#159d65;color:#116546;background:#e5f9ed}.choice.wrong{border-color:var(--red);background:var(--wash);color:var(--link)}
 .choice{font-size:1rem}
 .choice:focus-visible,.choice:active{background:var(--wash)}
@@ -268,13 +264,6 @@ textarea::placeholder{color:var(--muted)}.fine{margin-top:14px;font-size:.84rem!
 .bookhero{background:#fff0df;border-radius:17px;padding:21px;display:flex;align-items:center;gap:20px;color:#3f2a1f;min-height:155px;margin-bottom:12px}
 .bookhero .lead{font-size:1.2rem;font-weight:800;line-height:1.28;margin:4px 0 6px;text-wrap:balance}
 .bookhero p,.bookhero small{color:#6d4538;font-size:.85rem}
-.jacket{position:relative;display:block;font-style:normal;isolation:isolate;overflow:hidden;color:white;width:83px;flex:none;aspect-ratio:.74;border-radius:4px 9px 9px 4px;background:#cf3d32;box-shadow:0 6px 9px #4c2a1521,inset 4px 0 #00000015,inset 6px 0 #ffffff44;text-shadow:0 1px 3px #0002}
-.jacket b{position:absolute;top:10%;left:15%;font-size:.88rem;font-weight:800;letter-spacing:.04em}
-.jacket strong{font-size:3.6rem;position:absolute;right:11%;bottom:5%;line-height:1;letter-spacing:-.05em;font-weight:800}
-.jacket i{position:absolute;bottom:-1%;left:-15%;height:50%;width:90%;background:#fff5;border-radius:100% 100% 0 0;rotate:33deg;z-index:-1}
-.jacket:after{position:absolute;content:'';height:13px;width:13px;top:16%;right:15%;border:4px solid #ffffff91;border-radius:50%}
-.library .jacket{width:100%;max-width:120px}
-.l0,.lang1 .jacket{background:#258060}.l1{background:#4073bc}.l3,.lang2 .jacket{background:#8b61b8}.l4{background:#ae5920}.l5{background:#344570}
 .meter{display:flex;justify-content:center;gap:5px;align-items:center;height:62px;margin:10px 0}
 .meter i{background:var(--red);width:4px;border-radius:6px}
 .thread>div{background:var(--bg);padding:13px 15px;margin:12px 0;max-width:85%;width:fit-content;border-radius:16px 16px 16px 4px}
@@ -326,7 +315,7 @@ textarea::placeholder{color:var(--muted)}.fine{margin-top:14px;font-size:.84rem!
 .index summary small{font-weight:600;color:var(--sub)}
 .index button{display:flex;justify-content:space-between;width:100%;color:var(--sub);padding:8px 3px 8px 18px;font-size:.94rem}
 .index .selected{color:var(--link);font-weight:700}
-@media(max-width:364px){.bookhero,.banner{gap:12px;padding:13px}.jacket{width:70px}.jacket strong{font-size:3.1rem}.library{gap:14px 8px}.library small{font-size:.76rem}.bookhero .lead{font-size:1.1rem}.family{font-size:.91rem}#top.inner h1{font-size:1.01rem}.voice{max-width:92%}.flagbtn{gap:2px}.flagbtn .flag{width:18px}.meter{gap:4px}.leaders li{gap:9px}.fieldline{font-size:.89rem}}
+@media(max-width:364px){.bookhero,.banner{gap:12px;padding:13px}.library{gap:14px 8px}.library small{font-size:.76rem}.bookhero .lead{font-size:1.1rem}.family{font-size:.91rem}#top.inner h1{font-size:1.01rem}.voice{max-width:92%}.flagbtn{gap:2px}.flagbtn .flag{width:18px}.meter{gap:4px}.leaders li{gap:9px}.fieldline{font-size:.89rem}}
 @media(prefers-reduced-motion:no-preference){
  .meter i{animation:sound .75s ease-in-out infinite alternate}.scores i{animation:grow .56s var(--ease);transform-origin:left}
  @keyframes sound{from{transform:scaleY(.27)}to{transform:scaleY(1)}}
@@ -344,7 +333,6 @@ body.still *,body.still *:before,body.still *:after{animation:none!important;tra
 .spot.komi span{top:15%;left:-12%}.spot.lenses span{top:38%;left:-28%}.room .spot span{pointer-events:none;padding:3px 5px;min-width:0;max-width:100%;font-size:11px}
 .spot.plant span{left:50%}
 .room .voice span{overflow:hidden;text-overflow:ellipsis}.room .voice{max-width:90%}
-.library .jacket{max-width:103px}
 @media(max-width:364px){.spot.lenses{height:23%;top:34%}.room .spot span{padding-inline:3px}}
 @media(prefers-color-scheme:dark){.symbol.mark,.symbol.bookmark,.symbol.talk{color:var(--link)}.todayStudy .attend{color:#81dcc0}.right,.choice.right{color:#116546}.leaders li:first-child b{color:#ffce85}.symbol.cal,.symbol.meet{color:#345eb3}.inksel .dotink{outline-color:#fcfcfe}.try button{border-color:#545763}}
 /* Member tabs and floating authoring controls */
@@ -560,14 +548,10 @@ button strong,button span{min-width:0}
 .page .mainBook{background:#fff1df;border-radius:18px;padding:3px 15px 15px}
 .mainBook .bookhero{min-height:148px;margin:0;background:transparent;padding:14px 5px;gap:18px}
 .mainBook .lead{font-size:1.25rem;line-height:1.35}
-.mainBook .jacket{width:78px;transform:rotate(-6deg)}
 .mainBook .primary{min-height:48px;border-radius:12px;font-size:1rem}
 .bookShelf{display:flex;gap:21px;padding:8px 3px 20px;border-bottom:1px solid var(--line);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
 .bookShelf button{flex:none;scroll-snap-align:start}
 .myText{flex-direction:column;align-items:flex-start;gap:11px;font-size:.94rem}
-.myText .jacket{width:90px}
-.myText[data-action^="!shelf:1"] .jacket{background:#247359}
-.myText[data-action^="!shelf:2"] .jacket{background:#7252a2}
 .addBook{border:1.5px dashed var(--muted);border-radius:10px;flex-direction:column;gap:10px;align-self:flex-start;font-size:.88rem;color:var(--sub);height:121px;width:88px}
 .lines>div{display:flex;align-items:flex-start;gap:12px;padding:20px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 .lines>div:last-child{border:0}
@@ -688,11 +672,6 @@ button strong,button span{min-width:0}
 #app:has(.minimize) .fab{gap:0;padding:0 15px}
 #app .audioTool{display:flex;flex-direction:column;align-items:end;gap:10px;pointer-events:none}
 #dock.audioTool>*{pointer-events:auto}
-#dock .patternToggle{min-height:44px;padding:0 16px;background:var(--ink);color:var(--white);box-shadow:0 6px 24px #131b3425;border-radius:30px;font-size:.93rem;font-weight:680}
-#dock .readDock{border-radius:38px;margin:0;width:100%;padding:4px 9px;background:#202334;box-shadow:0 6px 23px #15193936}
-#dock .readDock button{font-size:.9rem;min-height:48px;line-height:1.2;gap:3px}
-#dock .readDock button:last-child{background:#fff;color:#202334;font-weight:730;min-height:44px;flex:1.42;border-radius:25px}
-#dock .readDock button.playing{background:#ffdfdc;color:#9b0a20!important}
 #app[data-page=ChapterStudy] .flex,#app[data-page=Level345Lesson] .flex{min-width:0}
 #app .page>.prompts:empty{display:none}
 #app[data-page=Books] .page,#app[data-page=Study] .page{padding-top:0}
@@ -711,9 +690,6 @@ button strong,button span{min-width:0}
 .openVol span,.openVol small{font-size:.855rem;opacity:.91}
 .openVol>div:last-child b{display:flex;gap:7px;align-items:center;font-size:.92rem;margin-top:24px}
 .bound{position:relative;isolation:isolate;flex:none;width:34%;max-width:126px;aspect-ratio:.696;border-radius:3px 8px 8px 3px;background:#d73040;transform:rotate(-8deg) skewY(1deg);box-shadow:0 11px 14px -7px #5723006b;font-size:13px}
-.bound.b1{background:#226753}
-.bound.b2{background:#725194}
-.bound.b0.l0{background:#305ea2}
 .bound:after{content:'';position:absolute;bottom:-5%;right:15%;width:12%;height:17%;background:#ecaf25;clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
 .bound:before{content:'';position:absolute;inset:5% -3% -3.4% 3%;border-radius:4px 8px 10px 4px;background:#fffaf0;box-shadow:0 2px 0 #672b25}
 .coverFace{position:absolute;text-align:left;inset:0;overflow:hidden;border-radius:inherit;background:inherit;color:white;box-shadow:inset 4px 0 3px #942d2a21,inset 7px 0 2px #ffffff32}
@@ -726,7 +702,6 @@ button strong,button span{min-width:0}
 .pagerbar i{background:var(--line);width:6px;height:6px;border-radius:10px;transition:width .21s var(--ease)}
 .pagerbar i.live{background:var(--press);width:20px}
 .walk{position:relative;display:flex;gap:0;margin:-6px -6px 18px;isolation:isolate}
-.walk>svg{position:absolute;top:2px;left:0;width:100%;height:82px;z-index:-1;color:#ced1d9}
 .stone{flex:1;display:flex;flex-direction:column;align-self:flex-start;gap:10px;font-size:.88rem;font-weight:700;max-width:25%}
 .stone:nth-of-type(odd){margin-top:25px}
 .stone>span{position:relative;width:60px;height:55px;border-radius:50%;display:grid;place-items:center;box-shadow:0 5px 0 var(--stone);background:var(--face);transition:transform .17s var(--ease),box-shadow .17s}
@@ -750,9 +725,6 @@ button strong,button span{min-width:0}
 .chapterLeaf h2{font-size:1.42rem;color:var(--link);margin-top:25px}
 .chapterLeaf section p{margin-top:7px;line-height:1.6}
 .chapterLeaf .primary{margin-top:23px}
-.runTrack{height:9px;background:var(--bg);border-radius:99px;margin:26px 15px 19px 0}
-.runTrack div{position:relative;height:100%;border-radius:inherit;background:#e62039;transition:width .3s var(--ease)}
-.runTrack img{height:34px;width:34px;object-fit:contain;position:absolute;right:-15px;bottom:-3px}
 
 
 .weekstrip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:0 -5px 14px}
@@ -837,7 +809,6 @@ button strong,button span{min-width:0}
  .spread .bound{font-size:10px}
  .openVol>div:last-child strong{font-size:1.14rem}
  .stone>span{width:52px;height:49px}
- .walk svg{max-width:100%}
  .notebookCover{padding-left:9px}.notebookCover button:first-child{gap:7px}
  #dock.inkBottom button.memoCTA{padding:0 8px}
  #dock.inkBottom button.memoCTA svg{display:none}
@@ -885,18 +856,6 @@ body.still #app *{animation:none!important;transition:none!important}
 #app .pagerbar{position:relative;align-items:center;gap:5px;margin-inline:auto;width:160px;padding:18px 0 13px}
 .pagerbar button{min-width:44px;min-height:44px;position:absolute;top:0;color:var(--sub);border-radius:50%}
 .prevVol{left:0}.nextVol{right:0}
-.progressJournal{background:#e1f2e9;border-radius:20px;padding:7px 17px 20px;color:#193a2f}
-.journalPicture{position:relative;overflow:hidden;display:grid;place-items:center;padding-top:7px;border-bottom:4px solid #bc8457;margin:0 -17px 18px}
-.journalPicture .puppet{position:relative;max-height:141px;width:58%;bottom:-2px}
-.progressJournal .more,.progressJournal .growthRow span{color:#285244}
-.tallies{display:flex;align-items:end;gap:8px;padding:7px 0 19px}
-.tallies>div{display:flex;flex-direction:column;gap:3px;align-items:center;text-align:center;flex:1}
-.tallies>div>div{height:83px;width:26px;border-radius:12px;overflow:hidden;display:flex;align-items:end;background:var(--bg)}
-.tallies i{display:block;width:100%;background:#ea2338;border-radius:8px}
-.tallies>div:nth-child(2) i{background:#3883db}
-.tallies>div:last-child i{background:#178565}
-.tallies b{margin-top:4px;font-size:1.17rem}
-.tallies small{color:var(--sub)}
 .stickyNotes{display:flex;gap:14px;padding:6px 3px 14px}
 .stickyNotes article{position:relative;display:flex;flex-direction:column;color:#3d2d17;background:#fff2b3;box-shadow:0 6px 9px #8e63101a;transform:rotate(-2deg);padding:20px 14px;font-size:1.05rem;font-weight:640;line-height:1.36;flex:1;min-height:128px;border-radius:3px}
 .stickyNotes article:last-child{color:#214c43;background:#d6f6ed;transform:rotate(2deg)}
@@ -908,7 +867,6 @@ body.still #app *{animation:none!important;transition:none!important}
  #app .writingPaper{padding-top:55px}
 }
 #app .weekstrip .other{color:var(--link)}
-.progressJournal .growthRow b:not(.today){color:#234b40;background:#fff}
 #app[data-page="StudyBookMode"] .inkFloat .inkbar button{position:relative}
 
 /* The native page boundary remains the phone, including its safe areas. */
@@ -1156,6 +1114,386 @@ body.still .entry *{animation:none!important;transition:none!important}
 .answerSet2 .answerOption:nth-child(5){background:color-mix(in srgb,var(--white) 86%,#97e2c7)}
 .optionArt .answerOption[aria-pressed=true]{background:var(--wash);border-color:var(--press)}
 
+
+/* 오늘의 스터디: 수업마다 한 줄, 표지로 구분하고 그 자리에서 답한다. */
+.miniCover{display:block;flex:none;width:31px;font-style:normal}
+.miniCover .bound{width:100%;max-width:none;font-size:4.2px;transform:rotate(-4deg);box-shadow:0 5px 7px -4px #57230066}
+.miniCover .coverFace small,.miniCover .coverFace i,.miniCover .coverFace b{display:none}
+.miniCover .coverFace strong{top:26%}
+.classRows{padding:7px 0 10px}
+.classRow{display:flex;align-items:center;gap:13px;min-height:62px;padding:3px 0}
+.classRow>div:not(.attendanceChoice){flex:1;min-width:0}
+.classRow h2{margin:0;font-size:1.19rem;font-weight:800;letter-spacing:-.04em;white-space:nowrap}
+.classRow p{margin:2px 0 0;font-size:.9rem;line-height:1.35;letter-spacing:-.03em}
+.classRow>span{color:var(--sub);font-size:.9rem;font-weight:650}
+.attendanceChoice button{min-width:3.65rem;transition:background .16s,color .16s,transform .18s var(--ease)}
+.attendanceChoice button[aria-pressed=true]:first-child{background:var(--press);color:#fff;box-shadow:none}
+.attendanceChoice button[aria-pressed=true]:first-child svg{animation:pop .3s var(--ease)}
+
+/* 달력 동그라미 */
+.calRing{fill:none;stroke:#e71533;stroke-width:13;stroke-linecap:round;stroke-dasharray:1;animation:ringDraw .55s .1s cubic-bezier(.4,.1,.3,1) both}
+@keyframes ringDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+/* 하루 길: 예습, 수업, 복습 */
+.homeUpdates+.room+.study.dayTrail{position:relative;z-index:1;margin-top:-20px;padding-top:15px;border-radius:22px 22px 0 0;background:var(--white)}
+.room:has(+.dayTrail) .spot span{z-index:2}
+.trail{position:relative;display:flex;margin:0 -10px 11px;isolation:isolate}
+.step{flex:1;flex-direction:column;gap:0;min-width:0;align-self:flex-start;border-radius:16px;line-height:1.25;padding-top:4px}
+.step>span{position:relative;width:62px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--face);box-shadow:0 5px 0 var(--stone);transition:transform .17s var(--ease),box-shadow .17s}
+.step>span svg{width:39px;height:39px}
+.s0{--face:#fff2d8;--stone:#f2cb86}.s1{--face:#e0f7e9;--stone:#a3dcc6}.s4{--face:#e1f1ff;--stone:#aed5ff}
+.step b{margin-top:14px;font-size:.99rem;font-weight:750;letter-spacing:-.03em;white-space:nowrap}
+.step small{margin-top:2px;font-size:.835rem;font-weight:550;color:var(--sub);white-space:nowrap}
+.step i{position:absolute;right:-5px;bottom:-5px;display:grid;place-items:center;width:23px;height:23px;background:#168562;color:#fff;border:2.5px solid var(--white);border-radius:50%}
+.step i svg{width:12px;height:12px}
+.step:active>span{transform:translateY(4px);box-shadow:0 1px 0 var(--stone)}
+.step.now>span:after{content:'';position:absolute;inset:-5px -5px -10px;border:3.5px solid var(--red);border-radius:50%}
+.step.now b{color:var(--link)}
+.step.off>span{filter:grayscale(1);opacity:.62}
+.step.fresh i{animation:pop .42s .25s var(--ease) both}
+.paw{position:absolute;width:15px;height:15px;margin:-7px 0 0 -7px;color:#cbd0d9;transform:rotate(var(--tilt));z-index:-1}
+.paw svg{width:100%;height:100%}
+.paw.on{color:#ff8593}
+@media(prefers-color-scheme:dark){.paw{color:#4d535f}.paw.on{color:#c7596b}}
+@keyframes pop{0%{transform:scale(.3)}70%{transform:scale(1.18)}100%{transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ .step.now>span:after{animation:breathe 2.4s ease-in-out infinite}
+ @keyframes breathe{50%{transform:scale(1.055);opacity:.55}}
+}
+@media(prefers-reduced-motion:reduce){.calRing,.step i,.attendanceChoice svg{animation:none!important}}
+.still .step.now>span:after,.still .calRing{animation:none}
+
+/* 예습과 복습: 위에는 코미, 가운데는 한 문장, 아래는 버튼 */
+#top.flowTop{border:0;padding:0 20px 0 8px;gap:6px}
+.flowTrack{flex:1;height:12px;border-radius:9px;background:var(--line);overflow:hidden}
+.flowTrack div{height:100%;border-radius:inherit;background:var(--red);transition:width .3s var(--ease)}
+.page:has(.flowRoom){padding:0;display:flex;flex-direction:column;min-height:100%}
+.flowRoom{flex:none;width:100%}
+.flowRoom .voice{min-width:0;padding:0 20px}
+.flowBody{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;margin-top:-20px;padding:15px var(--g) 8px;border-radius:22px 22px 0 0;background:var(--white);text-align:center}
+.flowMain{flex:1;display:flex;flex-direction:column;justify-content:center;padding:6px 0 4px}
+.flowFrom{display:flex;align-items:center;justify-content:center;gap:9px;min-height:28px;color:var(--sub);font-size:.94rem;font-weight:650;letter-spacing:-.02em}
+.flowFrom .miniCover{width:19px}.flowFrom .miniCover .bound{font-size:2.6px;border-radius:2px 4px 4px 2px}
+.flowCard strong{display:block;font-size:1.72rem;line-height:1.42;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+.flowCard p{margin:12px 0 0;font-size:1.06rem;line-height:1.5}
+.flowCard em{font-style:normal;color:var(--link)}
+.flowCard strong span{word-break:normal}
+.gap{position:relative;display:inline-block;min-width:0;min-height:0;margin:0 .07em;padding:0;font:inherit;line-height:inherit;letter-spacing:inherit;vertical-align:baseline}
+.gap:before{content:'';position:absolute;inset:.13em -.05em .1em;border-radius:12px;background:#fff1de;box-shadow:inset 0 0 0 2.5px #f2cb86;transition:opacity .2s}
+.gap:after{content:'';position:absolute;inset:-6px -8px}
+.gap em{position:relative;color:transparent}
+.gap.hinted em{color:#8a5a12}.gap.hinted em i{color:transparent;font-style:normal;text-decoration:underline 3px #e0b36a;text-underline-offset:.12em}
+.gap.open:before{opacity:0}.gap.open em{display:inline-block;color:var(--link);animation:pop .32s var(--ease)}
+@media(prefers-color-scheme:dark){.gap:before{background:#4a3c2a;box-shadow:inset 0 0 0 2.5px #a98549}.gap.hinted em{color:#ffd493}}
+.flowCard.ask{align-self:center;position:relative;max-width:100%;padding:20px 24px 21px;border-radius:26px 26px 7px 26px;background:#ffe9ec;color:#5a1523}
+.flowCard.ask strong{font-size:1.52rem;line-height:1.36}.flowCard.ask p{color:#83404c;margin-top:8px}
+.flowCard.note{position:relative;padding:24px 24px 22px;border-radius:6px 18px 18px 6px;background:#fff3d7;color:#402c1e;text-align:left}
+.flowCard.note:before{content:'';position:absolute;right:20px;top:0;width:17px;height:33px;background:#d62137;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.flowCard.note strong{font-size:1.4rem;padding-right:28px}.flowCard.note p{color:#6c5741}
+.page .flowCard.note textarea{display:block;min-height:116px;margin:0;padding:0 30px 0 0;border:0;border-radius:0;background:repeating-linear-gradient(transparent 0 36px,#ead4a6 36px 38px);color:#402c1e;font-size:1.16rem;line-height:38px;resize:none;outline-offset:6px}
+.flowCard.note textarea::placeholder{color:#8b714b}
+.flowBody .linkbtn{margin:6px auto 0}.flowBody .fine{margin:2px 0 0}
+.hearing{display:flex;justify-content:center;align-items:flex-start;gap:20px;margin-top:24px}
+.hearBtn{flex-direction:column;gap:12px;min-width:76px;font-size:.92rem;font-weight:700}
+.hearBtn>span{display:grid;place-items:center;width:70px;height:65px;border-radius:50%;background:#e1f1ff;color:#2465ad;box-shadow:0 5px 0 #aed5ff;font-size:.95rem;font-weight:800;transition:transform .17s var(--ease),box-shadow .17s}
+.hearBtn.slow>span{background:#f1eaff;color:#5d49ad;box-shadow:0 5px 0 #cfc2f4}
+.hearBtn.hintBtn{white-space:nowrap}.hearBtn.hintBtn>span{background:#fff2d8;color:#a5670f;box-shadow:0 5px 0 #f2cb86}
+.hearBtn.used>span{transform:translateY(4px);box-shadow:0 1px 0 #f2cb86}
+.hearBtn:active>span{transform:translateY(4px);box-shadow:0 1px 0 #aed5ff}
+.hearBtn.playing{background:none!important;color:inherit!important}
+.hearBtn.playing>span{background:#2f7fd6;color:#fff;box-shadow:0 5px 0 #205c9f}
+#dock.flowDock .primary{flex:1.7}
+#feedback.quiet{clip-path:inset(50%);width:1px;height:1px;overflow:hidden;padding:0}
+@media(max-height:760px){.flowBody{margin-top:-48px;padding-top:11px}.hearing{margin-top:16px}.flowCard strong{font-size:1.5rem}}
+
+/* 스터디 탭: 수업 하나가 카드 하나 */
+.weekstrip>*{align-self:stretch;justify-content:flex-start;padding:8px 0 9px;gap:4px}
+.weekstrip b{font-size:1.02rem}
+.covers{display:flex;justify-content:center;min-height:25px;margin-top:3px;font-style:normal}
+.covers .miniCover{width:16px}.covers .miniCover+.miniCover{margin-left:3px}
+.covers .miniCover .bound{font-size:2.15px;border-radius:1px 3px 3px 1px;transform:none;box-shadow:0 0 0 1.5px #fff}
+.covers .miniCover .bound:before,.covers .miniCover .bound:after{display:none}
+.meetings{display:grid;gap:14px;margin-bottom:12px}
+.meeting{border-radius:20px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 0 0 1px var(--line)}
+.meeting .meetPhoto{border-radius:0;min-height:142px;padding:16px;align-items:flex-end;justify-content:space-between}
+.meeting .meetPhoto strong{font-size:1.5rem;margin:3px 0 0;white-space:nowrap}
+.meeting .attendanceChoice{background:#ffffffe8}
+.meeting .attendanceChoice button{color:#33363d;min-width:3.4rem;min-height:42px}
+.meeting .attendanceChoice button[aria-pressed=true]:last-child{background:#33363d;color:#fff}
+.meeting .attendanceChoice button[aria-pressed=true]:first-child{color:#fff}
+.meetings:has(.meeting+.meeting) .meetPhoto{min-height:118px}
+.meetBook{width:100%;gap:14px;padding:12px 14px 13px 16px;text-align:left;justify-content:flex-start}
+.meetBook>span{flex:1}.meetBook small{display:block;color:var(--sub);font-size:.88rem}
+.meetBook b{display:block;margin-top:2px;font-size:1.07rem}
+.meetBook>svg{color:var(--muted)}
+@media(max-width:361px){.classRow{gap:10px}.classRow h2{font-size:1.06rem}.classRow p{font-size:.84rem}.attendanceChoice button{min-width:3.1rem}.step>span{width:54px;height:51px}.meeting .meetPhoto strong{font-size:1.25rem}}
+.bigType .classRow,.bigType .meetPhoto{flex-wrap:wrap}.bigType .meeting .meetPhoto strong{white-space:normal}.bigType .meetPhoto>div:not(.attendanceChoice){flex-basis:100%}.bigType .eventRow .photo{display:none}.bigType .passMain{align-items:flex-start}.bigType .passActs{flex-wrap:wrap}.bigType .pawSeal{bottom:12px}.bigType .fact{flex-wrap:wrap}.bigType .classRow h2,.bigType .step b,.bigType .step small{white-space:normal}
+
+#stream{overflow-x:hidden}
+:lang(ja),:lang(zh-Hans){word-break:normal;overflow-wrap:normal;line-break:strict}
+.bubble strong{text-wrap:pretty}
+.dayTrail+.quick{padding-top:9px}
+.walk .paw{z-index:-1}
+/* 하루에 수업이 둘이어도 바로가기까지 한 화면에 든다 */
+.homeUpdates:has(.classRow+.classRow) .classRows{padding:4px 0 6px}
+.homeUpdates:has(.classRow+.classRow) .classRow{min-height:55px;padding:1px 0}
+.homeUpdates:has(.classRow+.classRow)+.room+.study.dayTrail{margin-top:-37px;padding-top:12px}
+.homeUpdates:has(.classRow+.classRow)~.dayTrail .step>span{width:56px;height:52px}
+.homeUpdates:has(.classRow+.classRow)~.dayTrail .trail{margin-bottom:8px}
+.homeUpdates:has(.classRow+.classRow)~.dayTrail .primary{min-height:50px}
+.homeUpdates:has(.classRow+.classRow)~.quick{padding-top:4px}
+
+/* 세로가 짧은 폰: 방을 조금 더 덮어 예습 버튼이 첫 화면에 남는다 */
+@media(max-height:700px){
+ .homeUpdates .reviewNotice{min-height:40px;padding-block:5px}
+ .homeUpdates .classRows,.homeUpdates:has(.classRow+.classRow) .classRows{padding:2px 0 4px}
+ .homeUpdates .classRow,.homeUpdates:has(.classRow+.classRow) .classRow{min-height:51px;padding:0}
+ .homeUpdates+.room+.study.dayTrail{margin-top:-50px;padding-top:9px}
+ .homeUpdates:has(.classRow+.classRow)+.room+.study.dayTrail{margin-top:-84px;padding-top:9px}
+ .homeUpdates~.dayTrail .step>span,.homeUpdates:has(.classRow+.classRow)~.dayTrail .step>span{width:50px;height:47px}
+ .dayTrail .step{padding-top:2px}.dayTrail .step b{margin-top:11px}.dayTrail .step small{display:none}
+ .homeUpdates~.dayTrail .trail,.homeUpdates:has(.classRow+.classRow)~.dayTrail .trail{margin-bottom:8px}
+ .homeUpdates~.dayTrail .primary,.homeUpdates:has(.classRow+.classRow)~.dayTrail .primary{min-height:48px}
+ #app[data-page=DailyQuizScreen] .flowBody,#app[data-page=Level0Quiz] .flowBody{margin-top:-92px}
+}
+
+/* 코미가 말을 거는 화면: 홈의 방이 위에 그대로 있고, 내용은 그 위에 얹은 종이에 적힌다 */
+.coachRoom{position:relative;margin:-14px calc(-1*var(--g)) 0;height:232px;overflow:hidden}
+.coachRoom:after{content:'';position:absolute;z-index:3;inset:auto 0 -1px;height:21px;border-radius:22px 22px 0 0;background:var(--white)}
+.coachRoom .voice{min-width:0;padding:0 20px}
+@media(min-width:420px){.coachRoom{height:60cqw}}
+@media(max-height:760px){.coachRoom{height:204px}}
+.coachRoom+.flowCard{margin-top:12px;text-align:left}
+.coachRoom+.stack,.coachRoom+.between{margin-top:4px}
+
+/* 이어 온 발자국 */
+.pawDays{display:flex;margin:2px -4px 8px}
+.pawDays>div{flex:1;display:grid;justify-items:center;gap:6px}
+.pawDays small{font-size:.86rem;color:var(--sub);font-weight:600}
+.pawDays span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#ffe4e7;color:#f0596b}
+.pawDays svg{width:25px;height:25px}
+.pawDays div:nth-child(odd) svg{transform:rotate(-12deg)}.pawDays div:nth-child(even) svg{transform:rotate(12deg)}
+.pawDays b{font-size:.95rem}
+.pawDays .today span{background:var(--red);color:#fff}.pawDays .today small,.pawDays .today b{color:var(--link);font-weight:800}
+.counts{display:flex;margin:6px 0 20px}.counts .step{display:grid;justify-items:center;text-align:center}
+.counts .step b{font-size:1.16rem;font-weight:800}
+@media(prefers-color-scheme:dark){.pawDays span{background:#4b2830;color:#ff97a4}}
+
+/* 수업 중에 꺼내 보는 질문 */
+.askClass{display:flex;gap:4px;padding:4px;margin-bottom:12px;background:var(--bg);border-radius:14px}
+.askClass button{flex:1;min-height:44px;border-radius:11px;font-weight:700;color:var(--tab)}
+.askClass [aria-pressed=true]{background:var(--white);color:var(--link);box-shadow:0 1px 4px #1d243214}
+.teamArt+.teamArt{border-top:1px solid #1951441d}
+.askClass+.plantScene{margin-top:0}
+.askCards{padding-right:calc(var(--g) + 26px)}
+.askCard{display:flex;flex-direction:column;align-items:flex-start;min-height:min(452px,54vh);padding:26px 24px 22px;border-radius:30px 30px 30px 8px;background:#ffe9ec;color:#5a1523}
+.askCard.ask1{background:#e3f1ff;color:#17375e}
+.askCard>b{padding:6px 13px;border-radius:18px;background:#fff;font-size:.95rem;font-weight:750}
+.askCard strong{margin:auto 0 0;font-size:2.15rem;line-height:1.26;letter-spacing:-.045em;font-weight:800;text-wrap:balance}
+.askCard p{margin:14px 0 auto;font-size:1.14rem;line-height:1.5;color:inherit;opacity:.86}
+.askCard .listen{min-height:48px;padding:0 18px 0 14px;border-radius:26px;background:#fff;color:inherit;font-weight:750;gap:7px}
+.askCard .listen.playing{background:#5a1523!important;color:#fff!important}.askCard.ask1 .listen.playing{background:#17375e!important}
+
+/* 교재 표지: 언어는 색, 레벨은 진하기. 책 모양은 어디서나 하나다 */
+.bound.b0{background:#c93043}.b0.l0{background:#e0603f}.b0.l1{background:#d64f45}.b0.l3{background:#a5253c}.b0.l4{background:#7e1f37}.b0.l5{background:#5a1a30}
+.bound.b1{background:#277058}.b1.l0{background:#449066}.b1.l1{background:#37835f}.b1.l3{background:#1f5f4c}.b1.l4{background:#194c3f}.b1.l5{background:#133a31}
+.bound.b2{background:#6f4c97}.b2.l0{background:#9474bf}.b2.l1{background:#8360b0}.b2.l3{background:#5b3f81}.b2.l4{background:#49336b}.b2.l5{background:#382656}
+.bookhero .bound{width:84px;font-size:8.6px}
+.library .bound{width:100%;max-width:92px;font-size:9.5px;transform:rotate(-3deg);transition:transform .22s var(--ease)}
+.library button:active .bound{transform:translateY(-6px) rotate(0)}
+.library button>strong{margin-top:9px}
+.onShelf{position:relative;display:block;width:100%;padding:3px 0 0 3px}
+.bound .coverFace small{color:inherit;font-size:.88em}
+.onShelf em{position:absolute;right:2px;top:-7px;z-index:1;padding:3px 9px;border-radius:12px;background:#fff;color:#c01c30;box-shadow:0 2px 6px #57230033;font-size:.78rem;font-style:normal;font-weight:750}
+.myText .bound{width:84px;font-size:8.6px;transform:rotate(-3deg)}
+.bookRow .miniCover{width:34px}.bookRow .miniCover .bound{font-size:4.6px}
+.listrow.bookRow{gap:16px}
+
+/* 고르는 버튼은 어디서나 살짝 솟아 있다 */
+.choice{border-radius:16px;min-height:56px;box-shadow:0 3px 0 var(--line);transition:transform .12s var(--ease),box-shadow .12s}
+.choice:active:not(:disabled){transform:translateY(3px);box-shadow:none}
+.choice.right{box-shadow:0 3px 0 #159d65}.choice.wrong{box-shadow:0 3px 0 var(--red)}
+.choice:disabled{color:inherit;cursor:default;opacity:1}.choice.rest:disabled{opacity:.45}.choice.right:disabled{color:#0f5b3d}.choice.wrong:disabled{color:#b01a30}
+
+/* 퀴즈 */
+.asked strong{font-size:1.58rem}
+.tiles{display:grid;gap:11px;margin-top:22px}
+.tiles .choice{padding:13px 17px;font-size:1.08rem;font-weight:700;background:var(--white)}
+.tiles .choice.right{background:#e2f7ec}.tiles .choice.wrong{background:#ffeceb}
+.gap.fill{display:inline-grid;justify-items:center;padding:0 .2em}.gap.fill>*{grid-area:1/1;font-style:normal;white-space:nowrap}.gap.fill i{visibility:hidden}
+.gap.fill.open:before{opacity:1;background:#e2f7ec;box-shadow:inset 0 0 0 2.5px #35b37e}.gap.fill.open em{color:#0f5b3d}
+@media(prefers-color-scheme:dark){.gap.fill.open:before{background:#1d4434;box-shadow:inset 0 0 0 2.5px #3fae7c}.gap.fill.open em{color:#a8efcd}}
+/* 답을 골라도 문장과 보기가 제자리에 있게 위쪽에 맞춘다 */
+#app:is([data-page=DailyQuizScreen],[data-page=Level0Quiz]) .flowMain{justify-content:flex-start;padding-top:clamp(4px,2.2vh,24px)}
+#dock .verdict{flex:1;margin:0 -4px;padding:15px 16px 16px;border-radius:22px;background:#fff1de;color:#5c3a10}
+#dock .verdict.good{background:#dff5ea;color:#0f5b3d}
+#dock .verdict p{margin:0 0 13px;color:inherit;font-size:1rem;font-weight:650;line-height:1.45}
+#dock .verdict .primary{width:100%}
+.results{display:grid;justify-items:center;padding:10px 0 14px;text-align:center}
+.results>strong{margin:3px 0 13px;font-size:1.5rem;font-weight:800;letter-spacing:-.04em}
+.results>div:last-child{display:flex;gap:12px}
+.results>div:last-child i{display:grid;place-items:center;width:58px;height:54px;border-radius:50%;background:#eceef2;color:#9aa1ad;box-shadow:0 5px 0 #d6d9e0}
+.results>div:last-child i.hit{background:#ffe4e7;color:#ec4a5e;box-shadow:0 5px 0 #ffbcc4}
+.results i svg{width:33px;height:33px}.results i:nth-child(odd) svg{transform:rotate(-12deg)}.results i:nth-child(even) svg{transform:rotate(12deg)}
+
+/* 단원 학습 */
+.lessonTop{display:flex;align-items:center;gap:15px;margin:2px 0 4px}
+.lessonTop .miniCover{width:42px}.lessonTop .miniCover .bound{font-size:5.7px}
+.lessonTop>div{flex:1;min-width:0}.lessonTop h2{margin:0;font-size:1.32rem;font-weight:800}.lessonTop p{margin:3px 0 0;font-size:.92rem;color:var(--sub)}
+.chat{display:grid;gap:14px;padding:12px 0 18px}
+.chat>div{display:flex;align-items:flex-end;gap:9px;padding-right:26px}
+.chat>.me{flex-direction:row-reverse;padding:0 0 0 26px}
+.chat>div>i{flex:none;display:grid;justify-items:center;gap:3px;width:42px;font-style:normal}
+.chat>div>i svg{width:42px;height:44px;border-radius:50%;background:#e1f1ff}.chat .me>i svg{background:#ffe9e2}
+.chat>div>i img{width:42px;height:44px;padding:4px 0 1px;border-radius:50%;background:#fff1de;object-fit:contain}
+.chat>div>i small{font-size:.8rem;font-weight:650;color:var(--sub)}
+.bubble{display:flex;align-items:center;gap:12px;min-height:58px;padding:13px 15px 13px 18px;border-radius:22px 22px 22px 6px;background:var(--bg);text-align:left;justify-content:space-between}
+.me .bubble{border-radius:22px 22px 6px 22px;background:#ffe9ec;color:#4c1420}
+.bubble strong{display:block;font-size:1.14rem;line-height:1.38;letter-spacing:-.02em;font-weight:700}
+.bubble small{display:block;margin-top:5px;font-size:.93rem;line-height:1.4;color:var(--sub)}.me .bubble small{color:#83404c}
+.bubble em{font-style:normal;color:var(--link)}.me .bubble em{color:#c01c30}
+.bubble svg{flex:none;color:var(--sub)}.me .bubble svg{color:#b3405a}
+.bubble.playing{background:#2f7fd6!important;color:#fff!important}.bubble.playing :is(small,em,svg){color:#fff!important}
+.chat.plain>div{padding:0}.chat.plain .bubble{flex:1;border-radius:18px}
+.patternCard{display:flex;align-items:center;gap:12px;padding:15px 12px 15px 19px;border-radius:18px;background:#fff3d7;color:#402c1e}
+.patternCard>div{flex:1}.patternCard small{font-size:.88rem;color:#7a5b32}.patternCard strong{display:block;margin-top:2px;font-size:1.3rem;letter-spacing:-.03em}
+.patternCard button{gap:6px;min-height:44px;padding:0 15px 0 11px;border-radius:24px;background:#fff;color:#a42a35;font-size:.95rem;font-weight:750}
+#dock .readDock{width:100%;margin:0;padding:5px 5px 5px 10px;border-radius:38px;background:var(--white);color:var(--ink);box-shadow:0 6px 24px #1e183226,0 0 0 1px var(--line)}
+#dock .readDock button{flex:1;min-height:48px;border-radius:30px;font-size:.95rem;font-weight:680;white-space:nowrap}
+#dock .readDock button:last-child{flex:1.7;gap:7px;background:var(--red);color:#fff;font-weight:750}
+#dock .readDock button.playing{background:#2f7fd6;color:#fff!important}
+
+/* 말하기 */
+.micRow{align-items:flex-start;gap:16px;margin-top:20px}
+.micRow .hearBtn:not(.micBtn){padding-top:16px}
+.micBtn{min-width:104px;gap:18px}
+.micBtn>span{position:relative;width:96px;height:90px;background:var(--red);color:#fff;box-shadow:0 6px 0 #a80f24}
+.micBtn b{font-size:1rem;font-weight:800;font-variant-numeric:tabular-nums}
+.ring{position:absolute;inset:-9px;width:114px;height:112px;transform:rotate(-90deg);overflow:visible;opacity:0}
+.ring circle{fill:none;stroke:#ff8593;stroke-width:5;stroke-linecap:round;stroke-dasharray:289;stroke-dashoffset:0}
+.micBtn.on .ring{opacity:1}
+.micBtn.on .ring circle{animation:drain 20s linear both}
+.micBtn.on>span{transform:translateY(5px);box-shadow:0 1px 0 #a80f24}
+@keyframes drain{to{stroke-dashoffset:289}}
+#app[data-page^=SpeakingPractice] .flowBody{margin-top:-46px;padding-top:12px}
+#app[data-page^=SpeakingPractice] .flowCard.ask{padding:15px 22px 17px}
+.flowMain .sayField{margin-top:16px;text-align:left}.sayField>span{font-size:.92rem}
+.flowMain .sayField textarea{min-height:64px}
+
+/* 우리 팀 화분 */
+.plantScene{position:relative;height:262px;margin:-14px calc(-1*var(--g)) 0;overflow:hidden;background:linear-gradient(#cfeaff 0 58%,#e4f6df 58%)}
+.plantScene:after{content:'';position:absolute;inset:auto 0 0;height:46px;background:#f6cf9a;border-top:5px solid #e2a866}
+.plantScene .sun{position:absolute;top:26px;right:40px;width:48px;height:48px;border-radius:50%;background:#ffd968;box-shadow:0 0 0 12px #ffe9a566}
+.plantScene .plant{position:absolute;z-index:1;left:50%;bottom:22px;width:176px;height:176px;translate:-50% 0;transform-origin:50% 100%}
+.plantScene.grown .plant{animation:growUp .7s var(--ease) both}
+@keyframes growUp{from{transform:scale(.72)}65%{transform:scale(1.06)}to{transform:none}}
+.plantScene .peek{position:absolute;z-index:1;right:20px;bottom:-14px;width:96px;height:96px;object-fit:contain}
+.hearts i{position:absolute;color:#ff5e73}.hearts svg{fill:#ff8c9b;stroke-width:1.6}
+.plantNote{text-align:center;padding:16px 0 6px}.plantNote strong{font-size:1.4rem;font-weight:800;letter-spacing:-.04em}.plantNote p{margin:4px 0 0}
+.sentCheer{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;margin:0;color:var(--positive,#147a55);font-weight:700}
+.growSteps{display:flex;margin:12px 0 4px;padding:0;list-style:none}
+.growSteps li{flex:1;display:grid;justify-items:center;gap:2px}
+.growSteps span{display:grid;place-items:center;width:56px;height:56px;margin-bottom:5px;border-radius:50%;background:var(--bg);opacity:.55}
+.growSteps img{width:36px;height:36px;object-fit:contain}
+.growSteps .past span,.growSteps .here span{background:#e0f7e9;opacity:1}.growSteps .here span{box-shadow:0 0 0 3px var(--white),0 0 0 6px #2fa37a}
+.growSteps b{font-size:.95rem}.growSteps small{font-size:.84rem;color:var(--sub)}
+
+/* 지점 찾기, 자주 하는 질문 */
+.branchCards{display:grid;gap:13px;margin-top:14px}
+.branchCards button{gap:15px;padding:0 14px 0 0;border-radius:18px;overflow:hidden;text-align:left;box-shadow:0 0 0 1.5px var(--line),0 4px 0 var(--line)}
+.branchCards button:active{transform:translateY(3px);box-shadow:0 0 0 1.5px var(--line)}
+.branchCards .photo{width:116px;height:100px;margin:0;border-radius:0;object-fit:cover}
+.branchCards span{flex:1}.branchCards strong{display:block;font-size:1.2rem;font-weight:800}.branchCards small{display:flex;align-items:center;gap:4px;margin-top:4px;font-size:.95rem;color:var(--sub)}
+.faq summary{display:flex;align-items:center;gap:10px;min-height:28px;list-style:none}.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{flex:none;margin-left:auto;color:var(--sub);transition:transform .2s var(--ease)}.faq[open] summary svg{transform:rotate(180deg)}
+
+/* 이벤트: 날짜는 코미 책상의 달력, 예약은 입장권 */
+.dayStamp{position:relative;display:grid;justify-items:center;flex:none;width:54px;padding-bottom:6px;border-radius:12px;background:#fff;color:#2b2523;box-shadow:0 0 0 1.5px #f0dcc4,0 3px 0 #e6cba9;line-height:1.1;font-style:normal;text-align:center}
+.dayStamp small{width:100%;padding:5px 0 4px;margin-bottom:4px;border-radius:12px 12px 0 0;background:#e0263d;color:#fff;font-size:.8rem;font-weight:750}
+.dayStamp b{font-size:1.5rem;font-weight:800;letter-spacing:-.04em}
+.dayStamp i{font-style:normal;font-size:.8rem;font-weight:650;color:#6d5f58}
+.dayStamp:before{content:'';position:absolute;top:-4px;left:14px;width:26px;height:8px;background:radial-gradient(circle at 3px 4px,#8b5a44 2.6px,transparent 3px),radial-gradient(circle at 23px 4px,#8b5a44 2.6px,transparent 3px)}
+.dayStamp.gone small{background:#7c8392}
+.eventPic .dayStamp{position:absolute;left:12px;top:13px;box-shadow:0 2px 8px #0003}
+.eventRow{padding:14px 0;gap:15px}
+.eventRow .photo{width:84px;height:84px;border-radius:15px}
+.evInfo small{color:var(--link);font-weight:650;font-size:.84rem}
+.evInfo span{font-size:.92rem}.evInfo i{font-style:normal}.evInfo .few{color:var(--link);font-weight:700}
+.evInfo strong{font-size:1.1rem}
+.evDetail .eventPic{margin:-14px calc(-1*var(--g)) 0}
+.evDetail .eventPic .photo{border-radius:0;aspect-ratio:1.55}
+.evDetail .dayStamp{top:auto;left:var(--g);bottom:-12px;z-index:2;width:64px;box-shadow:0 0 0 1.5px #f0dcc4,0 4px 0 #e6cba9}
+.evDetail .dayStamp b{font-size:1.85rem}
+.evDetail .availability{left:auto;right:16px;bottom:34px;font-size:.9rem;padding:9px 13px}
+.evPaper{position:relative;z-index:1;margin:-22px calc(-1*var(--g)) 0;padding:18px var(--g) 0;border-radius:22px 22px 0 0;background:var(--white)}
+.evPaper .eventKind{margin:0 0 0 78px;min-height:22px}.page .evDetail .lead{margin-top:12px;font-size:1.56rem;font-weight:800;letter-spacing:-.04em}
+.evDetail p{font-size:1.02rem}
+.facts{margin:2px 0 14px}
+.fact{display:flex;align-items:flex-start;gap:14px;padding:12px 0}
+.fact>div{flex:1;min-width:0;padding-top:1px}.fact strong{display:block;font-size:1.06rem;line-height:1.4}.fact small{display:block;margin-top:1px;color:var(--sub);font-size:.92rem}
+.fact>.symbol{margin-top:1px}.symbol.paper{padding:0;margin:0;border:0;border-radius:12px;background:#fff1de;color:#8a5a12}.fact s{color:var(--sub);font-weight:500}
+.seats{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.seats i{width:15px;height:15px;border-radius:50%;box-shadow:inset 0 0 0 2px #d4d8df}.seats .on{background:#ff8593;box-shadow:none}
+.pass{position:relative;margin:14px 0 18px;border-radius:22px;background:#fff3d7;color:#402c1e}
+.passPic{position:relative}.pass .photo{display:block;aspect-ratio:2.5;border-radius:22px 22px 0 0}
+.passMain{display:flex;align-items:center;gap:16px;padding:18px 18px 20px}
+.passMain>div{flex:1;min-width:0}.passMain strong{display:block;font-size:1.26rem;line-height:1.32;font-weight:800;letter-spacing:-.035em}
+.pass p{margin:3px 0 0;color:#6c5741;font-size:.96rem;line-height:1.45}
+.passFoot{position:relative;padding:12px 18px 14px;border-top:2.5px dashed #e5c994}
+.passFoot:before,.passFoot:after{content:'';position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--white)}
+.passFoot:before{left:-12px}.passFoot:after{right:-12px}
+.passRow{display:flex;justify-content:space-between;gap:14px;min-height:36px;align-items:center;color:#6c5741;font-size:.96rem}
+.passRow strong{color:#402c1e;font-size:1.12rem;text-align:right}.passRow s{color:#775f3c;font-weight:500}
+.passActs{display:flex;gap:8px;margin-top:8px}
+.passActs button{flex:1;min-height:44px;border-radius:13px;background:#fff;color:#402c1e;font-size:.93rem;font-weight:700}
+.pawSeal{position:absolute;right:16px;bottom:-26px;z-index:1;display:grid;justify-items:center;align-content:center;width:78px;height:78px;border-radius:50%;background:#fff3d7;color:#d9152c;box-shadow:inset 0 0 0 3px #d9152c,0 0 0 4px #fff3d7;font-size:.76rem;font-weight:800;letter-spacing:-.03em;transform:rotate(-11deg)}
+.pawSeal svg{width:30px;height:30px}
+.stateTag{flex:none;padding:6px 11px;border-radius:14px;background:#e1f1ff;color:#1f5792;font-size:.86rem;font-weight:700}.stateTag.fix{background:#fff1de;color:#8a5a12}
+.ideaRow .photo{width:64px;height:64px}
+.classRow.myClass{padding:14px 16px;margin:0 0 16px;border-radius:18px;background:var(--bg)}
+
+/* 표현 복습 카드 */
+.wordCard{flex-direction:column;gap:16px;width:100%;min-height:196px;padding:24px 22px;border-radius:26px;background:#fff3d7;color:#402c1e;box-shadow:0 5px 0 #ecd6a4;transition:transform .14s var(--ease),box-shadow .14s}
+.wordCard:active{transform:translateY(5px);box-shadow:none}
+.wordCard strong{font-size:1.62rem;line-height:1.38;letter-spacing:-.04em;font-weight:800;text-wrap:balance}
+.wordCard small{display:flex;align-items:center;gap:6px;font-size:.93rem;color:#6c5741}
+.page>.tileLead{margin:2px 0 -10px;color:var(--sub)}
+.tileLead+.tiles .choice{justify-content:space-between;text-align:left}.page>.tiles+.secondary{margin-top:16px}
+
+.savedLeaf small{display:flex;align-items:center;gap:9px}.savedLeaf .miniCover{width:19px}.savedLeaf .miniCover .bound{font-size:2.6px;border-radius:2px 4px 4px 2px}
+
+/* 필기는 실제로 쓴 종이로 고른다 */
+.leaves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px;padding:6px 0 20px}
+.leaves>button{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;text-align:left}
+.lessonTop+.leaves{padding-top:18px}.leaves strong{margin-top:11px;font-size:1.02rem}.leaves small{color:var(--sub);font-size:.88rem;margin-top:2px}
+.thumb{position:relative;display:block;width:100%;aspect-ratio:.82;overflow:hidden;border-radius:5px 14px 14px 5px;background:repeating-linear-gradient(#fffdf6 0 17px,#ece6d8 17px 18px) #fffdf6;box-shadow:0 0 0 1px #ead9bb,0 4px 0 #e6d2ae;color:#362b25}
+.thumb b{position:absolute;inset:9px 11px auto;font-size:.78rem;line-height:18px;letter-spacing:-.02em}
+.thumb svg{position:absolute;inset:0;width:100%;height:145%}
+.here .thumb{box-shadow:0 0 0 3px var(--red),0 6px 0 #a80f24}
+.thumb.blankLeaf{display:grid;place-items:center;background:var(--bg);box-shadow:inset 0 0 0 2px var(--line);color:var(--sub)}.thumb.blankLeaf svg{position:static;width:30px;height:30px}
+.memoPile button{gap:0;min-height:148px;padding:16px;border-radius:5px 14px 14px 5px;background:repeating-linear-gradient(#fffdf6 0 25px,#ece6d8 25px 26px) #fffdf6;box-shadow:0 0 0 1px #ead9bb,0 4px 0 #e6d2ae;color:#362b25}
+.memoPile .miniCover{width:24px;margin-bottom:14px}.memoPile .miniCover .bound{font-size:3.2px}.memoPile strong{font-size:1.06rem;line-height:1.4;text-wrap:balance}.memoPile small{margin-top:auto;padding-top:10px;color:#6c5741;font-size:.86rem}
+.stickyNotes{flex-wrap:wrap}.stickyNotes article{flex:1 1 38%}.stickyNotes article.myNote{background:#ffe0e5;color:#5a1523;transform:rotate(-1deg);flex-basis:100%;min-height:92px}
+
+/* 회원권 */
+.period{margin:-4px 0 8px}.period>div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:9px}
+.period strong{font-size:1.24rem;font-weight:800;letter-spacing:-.035em}.period span{color:var(--sub);font-size:.94rem}
+.period .flowTrack{flex:none}.period .flowTrack div{background:#2fa37a}
+.requests{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:2px 0 10px}
+.requests button{flex-direction:column;align-items:flex-start;gap:13px;min-height:106px;padding:15px 16px;border-radius:18px;font-size:1.06rem;font-weight:750;box-shadow:0 0 0 1.5px var(--line),0 4px 0 var(--line)}
+.requests button:active{transform:translateY(3px);box-shadow:0 0 0 1.5px var(--line)}
+
+@media(prefers-color-scheme:dark){
+ .symbol.cal,.symbol.meet{background:#22314d;color:#a9c6ff}.symbol.pen,.symbol.yes{background:#1d3d34;color:#93e3c4}.symbol.paper{background:#43371f;color:#ffd493}
+ .seats i{box-shadow:inset 0 0 0 2px #4d535f}.seats .on{background:#e5677a;box-shadow:none}
+ .stateTag{background:#22364d;color:#a9d3ff}.stateTag.fix{background:#4a3c2a;color:#ffd493}
+ .plantScene{background:linear-gradient(#26364d 0 58%,#2b4038 58%)}.plantScene .sun{background:#ffe9b0;box-shadow:0 0 0 12px #ffe9a52b}
+ .plantScene:after{background:#7a5a38;border-color:#94703f}
+ .growSteps .past span,.growSteps .here span{background:#23443a}
+ .results>div:last-child i{background:#33363f;color:#8b919d;box-shadow:0 5px 0 #26282f}.results>div:last-child i.hit{background:#4b2830;color:#ff97a4;box-shadow:0 5px 0 #38191f}
+}
+@media(max-height:760px){.plantScene{height:214px}.plantScene .plant{width:142px;height:142px}.tiles{gap:9px;margin-top:14px}.tiles .choice{min-height:50px;padding-block:9px}.micRow{margin-top:14px}}
+@media(max-width:361px){.library .bound{font-size:8.2px}.micRow{gap:8px}.chat>div{padding-right:8px}.chat>.me{padding-left:8px}.branchCards .photo{width:92px}}
 </style></head>
 <body>
 <div id="display">
@@ -1235,6 +1573,7 @@ const artIcons=[
 '<path d="M6 11Q6 5 14 5h20q7 0 7 7v17q0 6-7 6h-8l-7 6v-6h-5q-8 0-8-6Z" fill="#68ACFA"/><path d="M24 13q4 0 4 4v6q0 4-4 4t-4-4v-6q0-4 4-4Z" fill="white"/><path d="M17 22a7 7 0 0 0 14 0M24 29v3" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2.2"/><path d="M38 1q1.5 7 8 8-6.5 1.5-8 8-1-6.5-8-8 7-1 8-8Z" fill="#FFCB45"/>',
 '<rect x="5" y="8" width="38" height="34" rx="7" fill="#DCDDF2"/><rect x="5" y="8" width="38" height="31" rx="6" fill="#EDEBFF"/><path d="M5 19v-5q0-6 6-6h26q6 0 6 6v5Z" fill="#9581EE"/><path d="M15 5v7m18-7v7" stroke="#7362C4" stroke-width="4.4" stroke-linecap="round"/><path d="M18 28l4 4 8-8" fill="none" stroke="#8271D7" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7"/>'
 ];
+artIcons.push('<path d="M3 40q0-12 11-12t11 12v2H3Z" fill="#68ACFA"/><path d="M23 40q0-12 11-12t11 12v2H23Z" fill="#FF8A73"/><circle cx="14" cy="19" r="8" fill="#FFD9B3"/><circle cx="34" cy="19" r="8" fill="#FFD9B3"/><path d="M5.500 19C4 8 24 7 22.500 19q-1.500-5-7-5.500Q8 14 5.500 19Z" fill="#5A4038"/><path d="M25.500 22C22 8 46 8 42.500 22l-1.500-4q-7 0-10-4-3 4-5.500 8Z" fill="#7A4A33"/><path d="M11 20.500v.5m6-.5v.5m14-.5v.5m6-.5v.5" stroke="#4B322B" stroke-width="2.200" stroke-linecap="round"/><path d="M12.500 23.500q1.500 1.300 3 0m17 0q1.500 1.300 3 0" fill="none" stroke="#C4604F" stroke-width="1.500" stroke-linecap="round"/><rect x="2" y="37" width="44" height="8" rx="4" fill="#FFC061"/><path d="M20 2h8q3.500 0 3.500 3.500T28 9h-2l-2 2.500L22 9h-2q-3.500 0-3.500-3.500T20 2Z" fill="#fff"/><path d="M24 8c-2.800-1.700-3.600-3-2.600-4.200.9-1 2-.6 2.600.3.600-.9 1.700-1.300 2.600-.3 1 1.200.2 2.500-2.600 4.200Z" fill="#F0304A"/>');
 function art(i){return '<svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'+artIcons[i]+'</svg>'}
 
 paths.grid='<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>';
@@ -1250,7 +1589,9 @@ Object.assign(paths,{
  more:'<g fill="currentColor" stroke="none"><circle cx="4" cy="12" r="1.85"/><circle cx="12" cy="12" r="1.85"/><circle cx="20" cy="12" r="1.85"/></g>',
  plus:'<path d="M4 12h16M12 4v16"/>',
  sound:'<path d="M3 10h5l11-5v14L8 14H3zM8 14l1 6H6l-1-6m3-4v4"/>',
- tune:'<path d="M3 7h4m5 0h9M3 17h10m5 0h3"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/>'
+ speaker:'<path d="M3.500 9.300h3.700L12.300 4.800v14.400l-5.100-4.500H3.500Z"/><path d="M16 9.200a4 4 0 0 1 0 5.600m2.700-8.300a7.800 7.800 0 0 1 0 11"/>',
+ tune:'<path d="M3 7h4m5 0h9M3 17h10m5 0h3"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/>',
+ pause:'<path d="M8.5 5v14M15.5 5v14"/>'
 });
 
 // Offline home concept. All interactions end in this tab, including RSVP and sample consultations.
@@ -1264,6 +1605,8 @@ function btn(action,content,cls='',label=''){return `<button type="button" class
 function act(a,t,ic=''){return btn(a,(ic?icon(ic,21,2.1):'')+t,'primary')}
 function sub(a,t,ic=''){return btn(a,(ic?icon(ic):'')+t,'secondary')}
 function row(a,ic,t,d=''){return btn(a,`<span class="symbol ${ic}">${icon(ic,20)}</span><span class="flex"><strong>${t}</strong>${d?'<small>'+d+'</small>':''}</span>${icon('chev',17)}`,'listrow')}
+// 교재에 딸린 기록은 표지로 구분한다
+function bookRow(a,k,t,d=''){return btn(a,miniCover(k)+'<span class="flex"><strong>'+t+'</strong>'+(d?'<small>'+d+'</small>':'')+'</span>'+icon('chev',17),'listrow bookRow')}
 function stack(...nodes){return '<div class="prompts">'+nodes.join('')+'</div>'}
 function choice(a,t){return btn(a,t+icon('chev',17),'choice')}
 function help(t){return `<div class="help"><img src="${assets.Komi}" alt="코미"><p>${t}</p></div>`}
@@ -1787,13 +2130,22 @@ const moreTexts={
  '1-2-0':['来週末に予定はありますか？','다음 주말에 약속 있어요?'],
  '2-2-0':['我认为他是一个可靠的朋友。','저는 그가 믿을 만한 친구라고 생각해요.']
 };
+// 되묻는 질문의 뜻. 순서는 followups 와 같다.
+const followMeans=[['테니스 좋아해요?','누구랑 같이 구울 거예요?','누구랑 같이 했어요?','어떤 놀이를 했어요?','무엇을 바꿀 수 있을까요?','비용은 어떻게 마련할까요?'],['귀여워요?','어떤 라멘을 좋아해요?','어떤 책이에요?','어떤 개예요?','왜 그렇게 생각해요?','예를 들면요?'],['잘 지내요?','당신은요?','오늘은 무슨 요일이에요?','왜요?','당신은요?','']];
+// [예문의 뜻, 되묻는 질문의 뜻]
+const extraMeans={
+ '0-2-1':['농구를 하려고 했는데 비가 왔어요.','계획이 왜 바뀌었어요?'],'1-2-1':['일본에 있는 동안 교토에 가고 싶어요.','누구랑 가고 싶어요?'],'2-2-1':['저는 그가 믿을 만한 친구라고 생각해요.','둘이 어떻게 알게 됐어요?'],
+ '0-3-1':['다시 그림을 그리기 시작했어요.','어떻게 시작하게 됐어요?'],'0-4-1':['한 가지 좋은 점은 공기가 깨끗해지는 거예요.','어떻게 하면 더 쉬워질까요?'],'0-5-1':['비용이 더 들어도 누구나 탈 수 있어야 해요.','비용은 누가 내야 할까요?'],
+ '1-3-1':['자주 공원에 가요.','누구랑 가요?'],'1-4-1':['저에게는 식사가 중요해요.','왜 그렇게 생각해요?'],'1-5-1':['고를 수 있다면 집에서 일하고 싶어요.','어떤 점이 좋을까요?'],
+ '2-3-1':['친구랑 같이 여행하는 걸 좋아해요.','왜 그래요?'],'2-4-1':['저에게는 자유가 중요해요.','어떤 점이 힘들어요?'],'0-0-1':['음악을 좋아해요.','어떤 음악을 좋아해요?']
+};
 const docs={};
 units.forEach((row,lang)=>row.forEach((u,level)=>{
  if(!u)return;
  const id=[lang,level,0].join('-');
- docs[id]=[...u,courseDesc[lang][level],followups[lang][level],translations[lang][level]]
+ docs[id]=[...u,courseDesc[lang][level],followups[lang][level],translations[lang][level],followMeans[lang][level]]
 }));
-Object.assign(docs,extras);
+Object.entries(extras).forEach(([k,u])=>docs[k]=[...u,...extraMeans[k]]);
 function speechList(){
  const a=new Map();
  Object.entries(docs).forEach(([key,u])=>[u[0],u[3],u[5],moreTexts[key]?.[0]].forEach(t=>{if(t)a.set(t,+key[0])}));
@@ -1810,7 +2162,8 @@ const A=(id,t,ic)=>act(id,t,ic),B=sub,L=row,P=t=>'<p>'+t+'</p>',F=t=>'<p class="
 const item=(label,child)=>'<div class="between fieldline"><span>'+label+'</span><strong>'+child+'</strong></div>';
 const asset=(name,cl='')=>`<img alt="" class="${cl}" src="${assets[name]}">`;
 const mini=(name,txt,desc='',tone='warm')=>`<div class="banner ${tone}"><div>${big(txt)}${desc?P(desc):''}</div>${asset(name)}</div>`;
-const greet=(msg,k='')=>`<div class="coach ${k}">${puppet(true)}<strong>${msg}</strong></div>`;
+// 코미가 말을 거는 화면은 어디서나 같은 공부방에서 시작한다.
+const greet=msg=>'<div class="coachRoom"><div class="room">'+roomArt()+'<div class="voice"><span id="say">'+msg+'</span></div></div></div>';
 const medal=(img,title,d)=>`<div class="award">${asset(img)}${big(title)}${P(d)}</div>`;
 const bar=(n,d)=>`<div class="stepper" role="img" aria-label="${d}개 중 ${n}번째">${Array.from({length:d},(_,i)=>'<i class="'+(i<n?'full':'')+'"></i>').join('')}</div>`;
 const segmented=(items,selected,name)=>'<div class="segmented">'+items.map((t,i)=>btn('!'+name+':'+i,t,i===selected?'sel':'')).join('')+'</div>';
@@ -1828,7 +2181,11 @@ function openIndex(){
 function chrome(p){
  const home=scenes.includes(p.id),root=roots.indexOf(p.id),guest=state.guest;
  const primary=home||root>=0;
- $('clock').textContent=p.g<2?'9:41':state.scene==='after'?'21:30':'18:30';
+ $('clock').textContent=p.g<2?'9:41':state.scene==='after'?'21:30':'17:20';
+ if(flowing(p.id)){
+  $('top').className='inner flowTop';$('top').innerHTML=btn('!back',icon('close',23),'','닫기')+flowTrack();
+  $('app').classList.remove('with-add','with-tabs');$('float').innerHTML='';$('nav').hidden=true;$('nav').replaceChildren();return
+ }
  const tools=btn('!index',icon('grid',21),'','전체 화면 보기');
  $('top').className=primary?'':'inner';
  const title=home?`<img class="brand" src="${assets.logo_new}" alt="CulCom">`:(!primary?btn('!back',icon('back',22),'','이전 화면'):'')+'<h1>'+p.title+'</h1>';
@@ -1870,7 +2227,8 @@ function sheet(title,body){
  $('sheet').innerHTML='<div class="dialogHeader"><h2 id="dialogTitle">'+title+'</h2>'+btn('!close',icon('close',23),'','닫기')+'</div>'+body;
  $('overlay').hidden=false;$('sheet').scrollTop=0;$('sheet').querySelector('button').focus({preventScroll:true});
 }
-function toast(t){clearTimeout(snackTimer);$('feedback').textContent=t;snackTimer=setTimeout(()=>$('feedback').textContent='',1750)}
+function toast(t){clearTimeout(snackTimer);$('feedback').classList.remove('quiet');$('feedback').textContent=t;snackTimer=setTimeout(()=>$('feedback').textContent='',1750)}
+function announce(t){clearTimeout(snackTimer);const f=$('feedback');f.classList.add('quiet');f.textContent=t;snackTimer=setTimeout(()=>{f.textContent='';f.classList.remove('quiet')},1500)}
 function homeKey(){return state.guest?'Guest':state.scene==='after'?'After':'Home'}
 function display(id,transition='forward',y=0){
  stopEntry();
@@ -1881,17 +2239,30 @@ function display(id,transition='forward',y=0){
   const parked=state.drafts[id+(v?state.mineId:'')];if(parked)Object.assign(state,{draft:parked.draft,attachments:[...parked.attachments]});
  }
  if(showGuard(id))id='BoardEnd';
-
+ 
  if(!pages[id])throw Error('Unregistered screen '+id);
  hide(false);clearTimeout(lag);$('feedback').textContent='';
+ const wasFlow=flowing(screenKey),roomAt=$('stream').querySelector('.room')?.getBoundingClientRect().top;
+ if(id==='Prep'||id==='Wrap')startWalk(id.toLowerCase());
+ if(id==='NoteReview')dealCards();
  screenKey=id;const p=pages[id],s=$('stream');if(scenes.includes(id)){state.scene={Home:'ready',Guest:'guest',After:'after'}[id];state.guest=id==='Guest'}
  chrome(p);$('tools').innerHTML=menu();s.setAttribute('aria-label',p.title);
  s.innerHTML='<div class="'+(scenes.includes(id)?'flow':'flow page')+'">'+p.build()+'</div>';placeTools(id);s.scrollTop=y;
- if(transition&&!still()){const dx=transition==='forward'?26:transition==='back'?-18:0;
+ const room=s.querySelector('.room');
+ if(transition&&!still()&&room&&roomAt!==undefined&&flowing(id)!==wasFlow)carryRoom(room,roomAt);
+ else if(transition&&!still()){const dx=transition==='forward'?26:transition==='back'?-18:0;
  s.firstChild.animate([{transform:'translate3d('+dx+'px,0,0)',opacity:.35},{transform:'translate3d(0,0,0)',opacity:1}],{duration:dx?230:160,easing:'cubic-bezier(.17,.8,.24,1)'})}
  lastView=viewState();
  s.querySelectorAll('.segmented button,.flagbtn').forEach(b=>b.setAttribute('aria-pressed',b.matches('.sel,.active')));
- draw();if(p.mood)pose(p.mood);if($('pad'))bindPad();mountEntry(id);if(transition)s.focus({preventScroll:true})
+ draw();if(p.mood)pose(typeof p.mood==='function'?p.mood():p.mood);if($('pad'))bindPad();mountEntry(id);if(transition)s.focus({preventScroll:true})
+}
+const quizzing=id=>id==='DailyQuizScreen'||id==='Level0Quiz';
+const flowing=id=>id==='Prep'||id==='Wrap'||id==='NoteReview'&&!!state.cards?.left.length||quizzing(id)&&!!currentTry()?.max;
+// 홈에서 예습을 열거나 마칠 때 방은 제자리로 옮겨 가고, 나머지만 아래에서 올라온다.
+function carryRoom(room,from){
+ const ease='cubic-bezier(.2,.8,.24,1)',move=clamp(from-room.getBoundingClientRect().top,-300,300);
+ room.animate([{transform:'translateY('+move+'px)'},{transform:'none'}],{duration:340,easing:ease});
+ for(const e of room.parentElement.children)if(e!==room)e.animate([{transform:'translateY('+(e.compareDocumentPosition(room)&4?-20:move+46)+'px)',opacity:0},{transform:'none',opacity:1}],{duration:340,easing:ease})
 }
 function refresh(){display(screenKey,'',$('stream').scrollTop)}
 let lastView;
@@ -1912,7 +2283,7 @@ function jump(id){
  if(state.guest)state.scene='guest';
  else if(state.scene==='guest')state.scene='ready';
  selectBook(assigned());
- if(id==='After'){endBoard();state.scene='after'}
+ if(id==='After'){endDay();state.scene='after'}
  if(id==='Home')state.scene='ready';
  if(['SpeakingPracticeWeeklyList','SpeakingPracticeLevel345','SpeakingPracticeLevel345Result','Level345Study','Level345Lesson'].includes(id)&&state.level<3)selectBook('0-4-0');
  if(id.startsWith('Level0')&&state.level!==0)selectBook('0-0-0');
@@ -1948,35 +2319,52 @@ $('phone').addEventListener('touchend',e=>{if(!mouseStart)return;const dx=e.chan
  mouseStart=null},{passive:true});
 // Enrolment is independent of the last book browsed. All dates and membership here are fixtures.
 const teams=[
- {branch:0,pair:0,time:'오후 7:30',room:'라운지 3',book:'0-2'},
+ {branch:0,pair:0,time:'오후 8:00',room:'라운지 3',book:'0-2'},
  {branch:1,pair:1,time:'오후 8:00',room:'라운지 2',book:'1-2'},
  {branch:2,pair:2,time:'오전 11:00',room:'라운지 1',book:'2-4'},
- {branch:0,pair:0,time:'오후 7:30',room:'라운지 1',book:'0-0'}
+ {branch:0,pair:0,time:'오후 8:00',room:'라운지 1',book:'0-0'},
+ {branch:0,pair:0,time:'오후 6:00',room:'라운지 2',book:'0-3',photo:2,cheers:5},
+ {branch:0,pair:1,time:'오후 8:00',room:'라운지 1',book:'1-1',photo:5}
 ];
 const dates=[['12월 28일 월요일','12월 30일 수요일'],['12월 29일 화요일','12월 31일 목요일'],['1월 2일 토요일','1월 3일 일요일']];
 function learningState(){
- return {team:0,round:0,slot:0,lessons:{},shelf:['0-2','1-2'],notes:{},fav:{},drawing:{},drafts:{},responses:{},talks:[],attempts:[],quizId:null,quizIndex:0,
- focusBook:0,fold:false,inkHidden:false,weekPick:null,media:null,leaves:{},speech:{},paper:0,stroke:2.5,highlight:false,answers:{},draftBook:{},inbox:[{id:1,body:'수업 전에 예문을 볼 수 있나요?',reply:'학습에서 오늘의 단원을 열고 예문을 눌러 보세요.'}],ticket:1,
- enrolled:false,visitor:false,vol:1,meaning:false,section:0,pinned:0,guide:0};
+ return {classes:[0],dayPick:null,walk:null,cards:null,team:0,round:0,slot:0,lessons:{},shelf:['0-2','1-2'],notes:{},fav:{},drawing:{},drafts:{},responses:{},talks:[],attempts:[],quizId:null,quizIndex:0,
+ focusBook:0,fold:false,inkHidden:false,media:null,leaves:{},speech:{},paper:0,stroke:2.5,highlight:false,answers:{},draftBook:{},inbox:[{id:1,body:'수업 전에 예문을 볼 수 있나요?',reply:'학습에서 오늘의 단원을 열고 예문을 눌러 보세요.'}],ticket:1,
+ enrolled:false,visitor:false,vol:1,meaning:false,section:0,guide:0};
 }
 const courseTeam=()=>teams[state.team];
 const rid=()=>state.team+'_'+state.round;
 const branchLabel=()=>branches[courseTeam().branch];
-const roster=(t=courseTeam())=>branches[t.branch]+' · '+bookName(t.book)+' · '+days[t.pair]+'반';
+const roster=(t=courseTeam())=>branches[t.branch]+' '+shortBook(t.book)+', '+days[t.pair]+'반';
+// 듣는 스터디가 둘이면 둘 다 적는다.
+const enrolment=()=>mine().length>1?mine().map(shortClass).join(', '):roster();
 const dateFor=(r=state.round)=>dates[courseTeam().pair][r];
 const assigned=(r=state.round)=>courseTeam().book+'-'+r;
 const topic=(k=assigned())=>docs[k]?.[4]||'교재 지정 대기';
-const bookName=k=>languages[+k[0]]+' Lv.'+k[2];
-const details=k=>bookName(k)+' · '+topic(k);
+const details=k=>shortBook(k)+', '+topic(k);
 const groupName=i=>['월·화·토','수·목·일'][i];
 const unit=()=>docs[lessonId()];
 const lessonId=()=>[state.lang,state.level,state.slot].join('-');
 const displayName=()=>safe(state.name||'지우');
-function moment(){
- return state.lessons[rid()]??={rsvp:null,prepared:false,asked:false,reflection:'',question:0,answers:{},closed:false,cheered:false,marked:'',holiday:false,script:0};
-}
+// 한 회원이 여러 스터디를 들을 수 있다. 참석, 예습, 복습은 모두 스터디마다 따로 기록한다.
+const slotMoment=(t=state.team,r=state.round)=>state.lessons[t+'_'+r]??={rsvp:null,prepared:false,reviewed:false,recalled:false,asked:false,reflection:'',question:0,answers:{},closed:false,cheered:false,holiday:false};
+const moment=()=>slotMoment();
+const startsAt=t=>{const [,half,h,m]=teams[t].time.match(/(오전|오후) (\d+):(\d+)/);return (+h%12+(half==='오후'?12:0))*60+ +m};
+const hourOf=t=>{const v=startsAt(t);return (Math.floor(v/60)-1)%12+1+'시'+(v%60?' '+v%60+'분':'')};
+const clock=t=>{const v=startsAt(t);return (v<720?'오전 ':v<1020?'오후 ':'저녁 ')+hourOf(t)};
+const mine=()=>[...state.classes].sort((a,b)=>startsAt(a)-startsAt(b));
+const lessonOf=(t=state.team,r=state.round)=>teams[t].book+'-'+r;
+const shortBook=k=>languages[+k[0]]+' '+k[2];
+const shortClass=t=>branches[teams[t].branch].slice(0,-1)+' '+shortBook(teams[t].book);
+const unitShort=k=>unitLabel(k).split(' · ')[0];
+const dayOf=(t,r=state.round)=>[[0,2],[1,3],[5,6]][teams[t].pair][r];
+const roundOn=(t,j)=>[0,1].find(r=>dayOf(t,r)===j);
+const onDay=j=>mine().filter(t=>roundOn(t,j)!==undefined);
+const today=()=>dayOf(state.team);
+const todays=()=>onDay(today());
 function previous(){return state.round?state.lessons[state.team+'_0']:null}
-function endBoard(){let m=moment();m.closed=true;m.answers={};delete m.draft}
+function endBoard(t=state.team){const m=slotMoment(t);m.closed=true;m.answers={};delete m.draft}
+const endDay=()=>todays().forEach(t=>endBoard(t));
 function selectBook(key){
  [state.lang,state.level,state.slot]=key.split('-').map(Number);
  state.paper=state.section=0;state.meaning=false;state.flip=false;
@@ -1985,19 +2373,20 @@ const lessonPage=k=>!docs[k]?'Pending':+k[2]===0?'Level0Lesson':+k[2]<=2?'Chapte
 function studyAt(key=assigned(),dest=lessonPage(key)){selectBook(key);go(docs[key]?dest:'Pending')}
 function timeTravel(place){
  if(place==='guest')return jump('Guest');
- if(place==='next'){if(!state.round)endBoard();state.round=1}
- else if(place==='after'){endBoard()}
+ if(place==='next'){if(!state.round)endDay();state.round=1}
+ else if(place==='after'){endDay()}
  else if(place==='first'){state.round=0}
  if(place==='holiday')moment().holiday=!moment().holiday;
  const after=place==='after';
- state.weekPick=null;selectBook(assigned());jump(after?'After':'Home')
+ state.dayPick=null;selectBook(assigned());jump(after?'After':'Home')
 }
 function enrolledClass(k){
- state.team=+k;state.round=0;state.weekPick=null;selectBook(assigned());jump(moment().closed?'After':'Home')
+ state.classes=[+k];state.team=+k;state.round=0;state.dayPick=null;selectBook(assigned());jump(moment().closed?'After':'Home')
 }
 function chooseClass(){
  sheet('둘러볼 스터디',P('지점에서 지정한 진도가 다른 네 가지 예시예요. 실제 반은 바뀌지 않아요.')+
- teams.map((t,i)=>L('!enrol:'+i,i===state.team?'yes':'book',roster(t),t.time+' · '+topic(t.book+'-0'))).join(''))
+ L('!join2','meet',state.classes.length>1?'스터디 하나만 듣는 회원으로 보기':'하루에 스터디를 두 개 듣는 회원으로 보기','신림 영어 3 저녁 6시, 신림 영어 2 저녁 8시')+
+ teams.slice(0,4).map((t,i)=>L('!enrol:'+i,i===state.team?'yes':'book',roster(t),t.time+' · '+topic(t.book+'-0'))).join(''))
 }
 function controlStrip(){
  const phase=state.guest?3:state.scene==='after'?1:state.round?2:0;
@@ -2007,18 +2396,18 @@ function menu(){
  if(isEntry(screenKey))return entryDesk();
  const plan=state.guest?['한 문장을 맛보고','지점까지 찾아가요.','체험 언어를 고른 뒤 상담까지 이어 보세요.']:state.scene==='after'?['다음에 하고 싶은 말,','한 줄만 남겨요.','남긴 문장은 다음 수업의 책갈피가 돼요.']:state.round?['다시 만난 날,','지난 대화를 이어요.','책갈피를 꺼내 다시 말한 다음 새 진도를 열어 보세요.']:['코미랑 연습하고,','짝에게 물어봐요.','코미의 말풍선이나 책상 위 교재를 눌러 보세요.'];
  return '<section class="desk"><h2>'+plan[0]+'<br>'+plan[1]+'</h2><p>'+plan[2]+'</p>'+controlStrip()+
- (state.guest?L('!replay:initial','person','처음부터 체험','로고와 온보딩부터'):L('!classPicker','cal',roster(),dateFor()+' · '+courseTeam().time))+
+ (state.guest?L('!replay:initial','person','처음부터 체험','로고와 온보딩부터'):L('!classPicker','cal',mine().map(shortClass).join(', '),dateFor()+' '+mine().map(clock).join(', '))+L('!join2','meet',state.classes.length>1?'스터디 하나만 보기':'하루에 스터디 두 개로 보기'))+
  '<div class="guideLinks">'+[['~Books','교재와 퀴즈','book'],['!openNote','교재 필기','pen'],['~Board','팀 노트','meet'],['~Ranking','랭킹','cup'],['~Events','이벤트','cal'],['~Social','후기','bubble']].map(([id,t,i])=>btn(id,icon(i,18)+t)).join('')+'</div>'+
- '<div class="deskFoot">'+btn('!index',icon('grid',17)+'전체 화면 '+Object.keys(pages).length+'개')+btn('!guide','체험 설정'+icon('tune',16))+'</div><div class="tip">로컬 시안 · 가상 회원 · 실제 신청 및 공유 없음</div></section>'
+ '<div class="deskFoot">'+btn('!index',icon('grid',17)+'전체 화면 '+Object.keys(pages).length+'개')+btn('!guide','체험 설정'+icon('tune',16))+'</div><div class="tip">체험용 시안이에요. 가상 회원이라 실제 신청이나 공유는 되지 않아요.</div></section>'
 }
 function guide(){
- sheet('시안 체험 설정',controlStrip()+L('!classPicker','cal','스터디 선택',roster())+L('!replay:initial','person','처음 실행부터 보기')+
+ sheet('시안 체험 설정',controlStrip()+L('!classPicker','cal','스터디 선택',enrolment())+L('!replay:initial','person','처음 실행부터 보기')+
  L('!travel:holiday','cal',moment().holiday?'휴강 취소':'휴강일로 보기')+L('~Assign','help','반 배정 전 회원')+L('~Motion','hint','코미의 여섯 가지 반응')+
  L('!index','grid','전체 화면 보기')+setting('!less','동작 줄이기',still())+B('!confirmReset','시안 초기화')+F('같은 회차의 팀 노트는 종료 후 다시 열리지 않아요. 처음부터 보려면 초기화하세요.'))
 }
-Object.assign(commands,{travel:timeTravel,enrol:enrolledClass,classPicker:chooseClass,guide,
+Object.assign(commands,{join2:()=>{state.classes=state.classes.length>1?[0]:[4,0];state.team=mine()[0];state.dayPick=null;selectBook(assigned());hide(false);jump(homeKey())},travel:timeTravel,enrol:enrolledClass,classPicker:chooseClass,guide,
  current:()=>studyAt(),openNote:()=>{if(state.guest)jump('Home');studyAt(assigned(),'StudyBookMode')},
- myCourse:()=>studyAt(assigned(),pathFor(+assigned()[2])),
+ myCourse:()=>studyAt(assigned(),pathFor(+assigned()[2])), 
  useDoc:k=>studyAt(k),paperAt:k=>studyAt(k,'StudyBookMode'),
 });
 const viewKeys=['lang','level','slot','paper','section','meaning','flip','quizId','quizIndex','ticket','postId','mineId','author','eventId','site','quoted','ideaId','chatKey','shareQuestion','shareSource','pickedLine','quizView','itemKey','workTab','draftRef'];
@@ -2048,39 +2437,53 @@ function leave(){
 Object.assign(commands,{
  saveDraft:()=>{rememberDraft();restore()},discard:()=>{delete state.drafts[screenKey+(screenKey==='ReviewEdit'?state.mineId:'')];restore()}
 });
+const roomArt=()=>`<img decoding="sync" src="${assets[state.scene==='after'?'night':'day']}" alt="책상에서 공부하는 코미">${puppet()}${growthProps()}${!state.guest&&dateFor()!=='12월 28일 월요일'?'<span aria-hidden="true" class="voiceStamp">'+dateFor().split(' ')[1].slice(0,-1)+'</span>':''}`;
 function room(){
  const spot=(cn,id,t)=>btn(id,'<span>'+t+'</span>','spot '+cn,t);
- return `<div class="room${state.hints?' showlabels':''}"><img src="${assets[state.scene==='after'?'night':'day']}" alt="책상에서 공부하는 코미">${puppet()}${growthProps()}${!state.guest&&dateFor()!=='12월 28일 월요일'?'<span aria-hidden="true" class="voiceStamp">'+dateFor().split(' ')[1].slice(0,-1)+'</span>':''}
+ return `<div class="room${state.hints?' showlabels':''}">${roomArt()}
  ${btn(state.guest?'Taste':'Coach','<span id="say">'+saying()+'</span>'+icon('chev',14),'voice')}
- ${spot('komi','!hello','인사')+spot('lenses','!move:glasses','안경')+spot('cal',state.guest?'Branches':'Schedule','일정')+spot('memo',state.guest?'CulComIntro':'MyNote','내 노트')+spot('openbook',state.guest?'Taste':'!current','교재')+spot('mike',state.guest?'Taste':'Warmup','말하기')+spot('plant',state.guest?'CulComIntro':'Team','팀 화분')}
+ ${spot('komi','!hello','인사')+spot('lenses','!move:glasses','안경')+spot('cal',state.guest?'Branches':'Schedule','일정')+spot('memo',state.guest?'CulComIntro':'MyNote','내 노트')+spot('openbook',state.guest?'Taste':'!current','교재')+spot('mike',state.guest?'Taste':'!practice','말하기')+spot('plant',state.guest?'CulComIntro':'Team','팀 화분')}
  </div>`
 }
-function meter(){return '<div class="meter" aria-hidden="true">'+[6,10,20,12,32,41,19,23,48,20,31,11,18,8,16,33,26,44,21,12,31,18,10,4].map((h,i)=>'<i style="height:'+h+'px;animation-delay:-'+(i*127%600)+'ms"></i>').join('')+'</div>'}
-
 function growthProps(){
  if(state.guest)return '';
  const flower=`<g class="bloom" stroke="#a04d32" stroke-width="5">${[0,60,120,180,240,300].map(v=>'<ellipse cy="-23" rx="19" ry="22" fill="#ff9577" transform="rotate('+v+')"/>').join('')}<circle r="18" fill="#ffdf65"/></g>`;
  return `<svg class="extras" viewBox="0 0 1536 1024" aria-hidden="true">
+ ${afterHours()||todays().some(t=>going(t))?'<path class="calRing" pathLength="1" d="M150 668C196 632 292 646 306 712C318 776 250 806 188 796C126 786 108 736 134 694C152 664 206 648 262 660"/>':''}
  ${moment().cheered?'<g transform="translate(118 454)">'+flower+'</g><g transform="translate(213 507) scale(.76)">'+flower+'</g>':''}
  ${moment().prepared||moment().reflection?'<g transform="translate(295 899) rotate(-5)"><path class="sticker" d="M-26 17Q-28 0-15 0H17Q27 0 26 13V77L0 60-26 77Z" fill="#ff3542" stroke="#93283c" stroke-linejoin="round" stroke-width="6"/></g>':''}
  ${moment().asked?'<g class="sticker"><path d="M1359 530c-61-48-18-86 0-57 28-33 60 16 0 57Z" fill="#ff5261" stroke="white" stroke-width="8"/></g>':''}
  </svg>`
 }
 
+
 const taskDoc=()=>docs[assigned()];
-const present=()=>!moment().holiday&&state.scene!=='after';
-const myLine=()=>previous()?.reflection||previous()?.prepared&&docs[assigned(0)][5]||'';
 const afterHours=()=>state.scene==='after';
+const present=()=>!moment().holiday&&!afterHours();
+const lineBefore=t=>state.round?slotMoment(t,0).reflection:'';
+const myLine=()=>lineBefore(state.team);
+
+// 하루는 예습, 수업, 복습 순서로 흐른다. 수업이 둘이면 가운데 돌이 하나 더 놓인다.
+const going=t=>slotMoment(t).rsvp;
+const readyFor=t=>slotMoment(t).prepared;
+const wrapped=t=>slotMoment(t).reviewed;
+const attending=()=>todays().filter(t=>going(t)!==false);
+const working=()=>attending().length?attending():todays();
+function focusDay(){
+ const list=working(),t=list.find(t=>afterHours()?!wrapped(t):!readyFor(t))??list[0];
+ if(t!==state.team){state.team=t;selectBook(assigned())}
+}
 function saying(){
- const m=moment();
  if(state.guest)return '반가워요! 저는 코미예요.';
- if(m.holiday)return '오늘은 쉬어 가는 날이에요.';
- if(afterHours())return m.reflection?'한 줄, 잘 맡아 뒀어요!':m.rsvp===false?'이번 표현을 같이 볼까요?':m.asked?'오늘 대화는 어땠어요?':'오늘 못다 한 말이 있나요?';
- if(m.rsvp===false)return '오늘은 저랑 복습해요.';
- if(myLine()&&!m.recalled)return '지난번 한마디, 기억나요?';
- if(m.asked)return '기억에 남는 말을 적어 봐요.';
- if(m.prepared)return '짝에게 건넬 질문을 챙겼어요!';
- return (state.name?.length<=5?displayName()+'님, ':state.name?'':'지우님, ')+'같이 한 번 해 볼까요?'
+ if(moment().holiday)return '오늘은 쉬어 가는 날이에요.';
+ const list=todays(),yes=list.filter(t=>going(t)),open=list.filter(t=>going(t)===null);
+ if(afterHours())return working().every(wrapped)?'오늘도 수고했어요. 또 만나요!':'오늘 대화는 어땠어요?';
+ if(!attending().length)return '괜찮아요. 저랑 같이 봐요.';
+ if(working().every(readyFor))return '준비 끝! '+clock(working()[0])+'에 만나요.';
+ if(yes.length&&open.length)return '좋아요! '+hourOf(open[0])+' 수업도 올래요?';
+ if(yes.length)return yes.length>1?'오늘은 두 번 만나네요!':'좋아요! '+clock(yes[0])+'에 만나요.';
+ if(myLine()&&!moment().recalled)return '지난번 한마디, 기억나요?';
+ return (list.length>1?hourOf(state.team)+'엔 ':'오늘은 ')+topic()+' 얘기예요!'
 }
 function react(k){
  const lines={wave:'저는 코미예요. 반가워요!',glasses:'첫마디 힌트를 준비했어요.',write:'수첩에 한 줄 적어 볼까요?',happy:'짝을 만날 준비가 됐어요!',listen:'천천히 말해도 괜찮아요.',talk:'하나씩 같이 말해 봐요.'};
@@ -2090,44 +2493,57 @@ function react(k){
 function quick(){
  return '<div class="quick">'+['내 교재','내 노트','말하기','스터디 일정'].map((t,i)=>btn(['!myCourse','MyNote','!practice','Schedule'][i],art(i)+t)).join('')+'</div>'
 }
-function attendanceLabel(){
- const answer=moment().rsvp;
- return answer===null?'참석 여부 선택':answer?'참석 예정':'불참 예정'
+
+// 교재 표지가 곧 스터디의 얼굴이다. 여러 개를 들어도 표지로 바로 구분된다.
+const miniCover=k=>'<i class="miniCover">'+jacketFor(k)+'</i>';
+function rsvpChoice(t,r){
+ const m=slotMoment(t,r),pick=(v,label)=>selectTab('!going:'+t+'_'+r+'_'+v,(m.rsvp===(v==='yes')?icon('yes',15,3):'')+label,m.rsvp===(v==='yes'));
+ return '<div class="attendanceChoice" role="group" aria-label="'+clock(t)+' '+shortClass(t)+' 참석 여부">'+pick('yes','참석')+pick('no','불참')+'</div>'
 }
-function attendance(){
- const m=moment();
- if(m.holiday)return more('Exceptions','휴강 안내');
- if(!present())return more('Schedule','일정 보기');
- return btn('!rsvp',(m.rsvp?'<span class="tick">'+icon('yes',13,3)+'</span>':'')+attendanceLabel()+icon('down',15),'attend'+(m.rsvp===false?' no':''))
+function classRow(t,r,when){
+ const k=lessonOf(t,r);
+ return '<div class="classRow">'+miniCover(k)+'<div><h2>'+when+' '+clock(t)+'</h2><p>'+shortClass(t)+', '+unitShort(k)+'</p></div>'+rsvpChoice(t,r)+'</div>'
 }
 function agenda(){
- const m=moment(),title=m.holiday?'오늘은 휴강이에요':afterHours()?'출석체크 마감':'스터디 출석체크';
  const notice=btn('Notice','<b>공지사항</b><span>'+branchNoticeTitle+'</span>'+icon('chev',17),'reviewNotice');
- const choice=(key,label,selected)=>selectTab('!join:'+key,(selected?icon('yes',16,3):'')+label,selected);
- const controls=present()?'<div class="attendanceChoice" role="group" aria-labelledby="attendanceTitle" aria-describedby="attendanceWhen">'+choice('yes','참석',m.rsvp===true)+choice('no','불참',m.rsvp===false)+'</div>':attendance();
- return `<section class="homeUpdates">${notice}<div class="homeAttendance">
-  <div><h2 id="attendanceTitle">${title}</h2><p id="attendanceWhen">오늘 ${courseTeam().time} · ${branchLabel()}</p></div>${controls}
- </div></section>`
+ const later=afterHours(),r=later?1:state.round;
+ const body=moment().holiday?'<div class="classRow rest">'+miniCover(assigned())+'<div><h2>오늘은 휴강이에요</h2><p>진도는 다음 수업에서 이어져요.</p></div>'+more('Exceptions','안내')+'</div>':
+  later&&state.round?'<div class="classRow rest">'+miniCover(assigned())+'<div><h2>이번 주 수업 끝!</h2><p>다음 주 일정은 스터디에서 볼 수 있어요.</p></div>'+more('Schedule','일정')+'</div>':
+  todays().map(t=>classRow(t,r,later?dateFor(1).split(' ')[2]:'오늘')).join('');
+ return '<section class="homeUpdates">'+notice+'<div class="classRows">'+body+'</div></section>'
+}
+const paw='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="6.4" ry="5.4"/><ellipse cx="4.6" cy="9.8" rx="2.3" ry="3" transform="rotate(-24 4.600 9.800)"/><ellipse cx="9.400" cy="5.600" rx="2.300" ry="3.100"/><ellipse cx="14.800" cy="5.600" rx="2.300" ry="3.100"/><ellipse cx="19.500" cy="9.800" rx="2.300" ry="3" transform="rotate(24 19.500 9.800)"/></svg>';
+// 발자국이 다음 할 일로 이어진다. 점은 [가로 %, 세로 px], 지나온 구간은 분홍이다.
+function pawPrints(spots,done,steps){
+ return spots.slice(1).flatMap(([x,y],i)=>{
+  const [a,b]=spots[i],turn=90+Math.atan2(y-b,(x-a)*3.5)*57.3;
+  return steps.map((v,j)=>'<i class="paw'+(done[i]?' on':'')+'" style="left:'+(a+(x-a)*v).toFixed(2)+'%;top:'+(b+(y-b)*v+(j%2?5:-5)).toFixed(1)+'px;--tilt:'+(turn+(j%2?11:-11)).toFixed(0)+'deg">'+paw+'</i>')
+ }).join('')
+}
+function trail(){
+ const list=todays(),many=list.length>1,night=afterHours(),work=working(),ready=work.filter(readyFor).length,all=ready===work.length,over=work.every(wrapped),next=attending()[0];
+ const stones=[
+  {a:night?'!later:prep':'!prep',pic:0,t:'예습',d:all?'다 했어요':night?'건너뛰었어요':many&&ready?ready+'개 했어요':many?'수업마다 3분':'3분',done:all,now:!night&&!all},
+  ...list.map(t=>({a:'!tab:2',pic:4,t:many?clock(t):'수업',d:going(t)===false?'쉬어요':night?'다녀왔어요':many?shortBook(teams[t].book):clock(t),done:night&&going(t)!==false,off:going(t)===false,now:!night&&all&&t===next})),
+  {a:night?'!wrap':'!later:wrap',pic:1,t:'복습',d:night&&over?'다 했어요':night?'2분':'수업 뒤',done:night&&over,now:night&&!over}
+ ];
+ const n=stones.length,prints=pawPrints(stones.map((_,i)=>[(i+.5)/n*100,33]),stones.map(s=>s.done),n>3?[.42,.58]:[.34,.5,.66]);
+ return '<div class="trail" role="group" aria-label="오늘의 순서">'+prints+stones.map(s=>btn(s.a,'<span>'+art(s.pic)+(s.done?'<i>'+icon('yes',12,3.4)+'</i>':'')+'</span><b>'+s.t+'</b><small>'+s.d+'</small>','step s'+s.pic+(s.now?' now':'')+(s.done?' done':'')+(s.off?' off':''),s.t+', '+s.d+(s.now?', 지금 할 일':''))).join('')+'</div>'
 }
 function nextAction(){
- const m=moment();
+ const many=todays().length>1,m=moment();
  if(m.holiday)return ['MyNote','내 노트로 복습하기','pen'];
- if(afterHours())return m.reflection?['Recall','남겨 둔 한마디 보기','mark']:['Reflect','오늘의 한 줄 남기기','pen'];
- if(m.rsvp===false)return ['!practice','코미와 혼자 연습하기','talk'];
- if(myLine()&&!m.recalled)return ['Recall','지난번 한마디 꺼내기','mark'];
- if(m.asked)return ['!openNote','내 노트에 이어 쓰기','pen'];
- if(m.prepared)return ['Pair','짝에게 건넬 질문 보기','meet'];
- return ['Warmup','코미랑 1분 연습하기','talk']
+ if(afterHours())return !wrapped(state.team)?['!wrap','코미랑 '+(many?hourOf(state.team)+' 수업 ':'2분 ')+'복습하기','talk']:m.reflection?['Recall','남겨 둔 한마디 보기','mark']:['MyNote','내 노트 보기','pen'];
+ if(!readyFor(state.team))return ['!prep','코미랑 '+(m.rsvp===false?'혼자 연습하기':(many?hourOf(state.team)+' 수업 ':'3분 ')+'예습하기'),'talk'];
+ return ['Pair','짝에게 건넬 질문 보기','meet']
 }
 function home(){
- const m=moment(),night=afterHours(),d=assigned();
- const what=m.holiday?'오늘은 스터디가 쉬어요':night?(m.reflection?'다음에 꺼낼 한마디':'오늘 어떤 이야기를 나눴어요?'):topic()+(d==='0-2-0'?' 말하기':'');
- const sub=m.holiday?'진도는 다음 스터디에서 이어져요.':bookName(d)+'　·　'+days[courseTeam().pair]+'반　·　'+unitLabel(d);
- const complete=lastAttempt(assigned());
- return agenda()+room()+'<section class="study">'+btn(m.holiday?'Schedule':night?nextAction()[0]:'!current','<span><strong>'+what+'</strong><small>'+sub+'</small></span>'+icon('chev',20),'topic')+A(...nextAction())+'</section>'+(night&&m.reflection&&!state.round?'<section class="upcoming">'+L('Next','cal','다음 스터디 · '+dateFor(1),topic(assigned(1)))+'</section>':'')+quick()+
- (m.holiday?'':quizPeek(complete,night))+
+ focusDay();
+ const night=afterHours();
+ return agenda()+room()+'<section class="study dayTrail">'+(moment().holiday?'':trail())+A(...nextAction())+'</section>'+quick()+
+ (moment().holiday?'':quizPeek(lastAttempt(assigned()),night))+
  '<section class="part">'+pair('내 스터디',more('Calendar','진도표'))+
- (myLine()?L('Recall','mark',safe(myLine()),'지난 수업에 고른 한 줄'):'')+teamBlock()+'</section>'+
+ (myLine()?L('Recall','mark',safe(myLine()),'지난 수업에 남긴 한 줄'):'')+teamBlock()+'</section>'+
  '<section class="part">'+pair('다가오는 이벤트',more('Events','모두 보기'))+'<div class="evRail">'+outings.filter(e=>!e.past&&e.branch===branchLabel()&&e.left).map(eventTile).join('')+'</div></section>'+
  '<section class="part">'+pair('컬컴 영상',more('Gallery','사진과 영상'))+feature(5,'다음 질문은 어떻게 꺼낼까요?','스터디 표현 한마디 · 영상 미리 보기','Video')+L('!guide','tune','다른 수업 상황 보기','시안 체험 설정')+'</section>'
 }
@@ -2135,47 +2551,112 @@ define('Home','수업 전',2,home);
 define('After','수업 후',2,home);
 define('Coach','코미와 함께',2,()=>greet(saying())+A(...nextAction())+rows(['!current','book','오늘 수업 표현 확인하기',details(assigned())],['MyNote','pen','내가 남긴 한 줄'],['Growth','fire','내 성장 기록'],['Motion','hint','코미와 놀기']),'wave');
 define('Motion','코미의 움직임',2,()=>room()+'<div class="try">'+['wave','write','glasses','listen','talk','happy'].map((a,i)=>btn('!move:'+a,['인사하기','연필로 쓰기','안경 올리기','귀 기울이기','대화하기','기뻐하기'][i])).join('')+'</div>'+B('!less',still()?'동작 다시 켜기':'동작 줄이기')+F('몸짓을 눌러 보세요. 녹음하지 않아요.'));
-function picks(){return assigned()==='0-2-0'?[often,'I used to play soccer.']:[taskDoc()[3]]}
-define('Warmup','코미랑 1분 연습',2,()=>greet('제가 먼저 물어볼게요.')+sentence(details(assigned()),taskDoc()[0],taskDoc()[1])+listenTrack(taskDoc())+pair('답을 골라 볼까요?',more('!clue','첫마디 힌트'))+opts(...picks().map((v,i)=>['!reply:'+i,v]))+B('Hearing','내 말로 답해 보기','mic')+F('듣기에는 예시 음성을 써요. 마이크는 켜지지 않아요.'),'talk');
-define('Hearing','내 차례',2,()=>greet('소리 내어 말해 보세요.')+sentence('첫마디 힌트',taskDoc()[2],taskDoc()[1])+meter()+F('혼자 말해 보는 구간이에요. 녹음하거나 채점하지 않아요.')+stack(A('!reply:own','다음 질문 확인하기'),B('Warmup','예시 답 고르기')),'listen');
-define('Echo','한 번 더 묻기',2,()=>{
- const m=moment();return greet('역할을 바꿔서 물어볼까요?')+(m.script==='own'?F('내가 연습한 말은 저장하지 않아요.'):P('고른 예시　'+picks()[m.script]))+sentence('짝에게 건넬 질문',taskDoc()[5],assigned()==='0-2-0'?'누구랑 같이 했어요?':'상대의 대답을 듣고 다시 물어보세요.')+listenButton(taskDoc()[5],'질문 듣기')+stack(A('!bring',m.rsvp!==false&&present()?'수업에 가져가기':'내 노트에 담기','bookmark'),B('Warmup','다른 답 연습하기'))},'talk');
-define('Packed','질문 준비 완료',2,()=>greet('질문을 챙겼어요!','joy')+sentence(dateFor()+' · '+branchLabel(),taskDoc()[5],'내 책갈피에 담았어요. 나만 볼 수 있어요.')+stack(A('!tab:2','스터디에서 보기','meet'),B('!tab:0','공부방으로')),'happy');
-function reflection(){
- const m=moment(),d=assigned(),u=docs[d];
- return greet(m.prepared&&!m.asked?'질문을 짝에게 해 봤나요?':'다음에 무슨 말을 해 볼까요?','night')+
- (m.prepared&&m.rsvp!==false?segmented(['물어봤어요','다른 얘기를 했어요','다음 기회에'],m.asked?0:m.marked||-1,'reflectStatus'):'')+
- H('기억하고 싶은 문장')+opts(['!remember:0',d==='0-2-0'?'비가 와서 농구를 못 했어요.':u[3]],['!remember:1',u[5]])+
- H('직접 남기기')+field('한국어로 적어도 괜찮아요.',m.draftLine??m.reflection,160)+A('!remember:text','한 줄 확인하기','pen')+F('내가 고른 한 줄만 다음 수업에 다시 보여 줘요.')
+
+// 예습과 복습. 한 화면에 한 가지만 묻고, 버튼은 늘 아래에 하나다.
+const cores={'0-2-0':'used to','0-2-1':'was going to','0-3-0':'I miss','0-3-1':'I’ve started','0-1-0':'I’m going to','1-1-0':'が好きです'};
+function keyPart(k){
+ const s=docs[k][3];
+ return cores[k]||docs[k][2].split('…').map(v=>v.replace(/[〜。.]/g,'').trim()).filter(v=>v&&s.includes(v)).sort((a,b)=>b.length-a.length)[0]||s
 }
-define('Reflect','오늘 못다 한 말',2,reflection,'listen');
+function lineOf(k,hide){
+ const s=docs[k][3],w=keyPart(k),i=s.indexOf(w),{open,hint}=state.walk||{};
+ const covered=w.split(' ').map(v=>hint&&!open?[...v].map((c,j)=>j?'<i>'+safe(c)+'</i>':safe(c)).join(''):safe(v)).join(' ');
+ const word=hide?btn('!peek','<em>'+covered+'</em>','gap'+(open?' open':hint?' hinted':''),open?safe(w):'가린 말 보기'):'<em>'+safe(w)+'</em>';
+ return '<span lang="'+['en','ja','zh-Hans'][k[0]]+'">'+safe(s.slice(0,i))+word+safe(s.slice(i+w.length))+'</span>'
+}
+const flowKey=()=>lessonOf(state.walk.team);
+const flowSteps=()=>state.walk.kind==='wrap'?['recall','write']:[...(lineBefore(state.walk.team)?['last']:[]),'hear','recall','ask'];
+const flowStep=()=>flowSteps()[state.walk.step];
+const noteCard=(t,d)=>'<div class="flowCard note"><strong>'+safe(t)+'</strong><p>'+d+'</p></div>';
+function flowMood(){return {last:'happy',hear:'talk',recall:state.walk.open?'happy':state.walk.hint?'glasses':'listen',ask:'wave',write:'write'}[flowStep()]}
+const startWalk=kind=>{if(state.walk?.kind!==kind)state.walk={kind,team:state.team,step:0,open:false,hint:false}};
+function flowTrack(){
+ const quiz=quizzing(screenKey),v=quiz&&currentTry(),c=screenKey==='NoteReview'&&state.cards;
+ const [d,n,t]=quiz?[v.max,v.answers.filter(t=>t!=null).length,'문제']:c?[c.total,c.total-c.left.length,'장']:[flowSteps().length,state.walk.step+1,'단계'];
+ return '<div class="flowTrack" role="img" aria-label="'+d+t+' 중 '+n+t+(quiz?' 풀었어요':c?' 떠올렸어요':'')+'"><div style="width:'+Math.max(5,n/d*100)+'%"></div></div>'
+}
+function hearing(t){
+ const i=playlist.indexOf(t);
+ return i<0?'':'<div class="hearing">'+btn('!listen:'+i,'<span>'+icon('speaker',31,2)+'</span>듣기','hearBtn','문장 듣기')+btn('!slow','<span>'+(state.vol<1?'1배':'0.75배')+'</span>'+(state.vol<1?'보통 속도':'천천히'),'hearBtn slow')+'</div>'
+}
+function hintStone(){
+ return '<div class="hearing">'+btn('!hint','<span>'+icon('lamp',30,2)+'</span>첫 글자 힌트','hearBtn hintBtn'+(state.walk.hint?' used':''))+'</div>'
+}
+function flowView(kind){
+ const f=state.walk,k=flowKey(),u=docs[k],step=flowStep(),wrap=kind==='wrap',many=todays().length>1;
+ const says={last:'지난번에 이렇게 남겼어요.',hear:'듣고 따라 해요!',recall:f.open?'맞아요, 이 말이에요!':f.hint?'첫 글자만 보여 줄게요.':wrap?'오늘 쓴 말, 기억나요?':'가린 말을 떠올려 볼까요?',ask:'짝에게 이렇게 물어봐요!',write:'못 한 말이 있었나요?'}[step];
+ const card=step==='last'?noteCard(lineBefore(f.team),'소리 내어 한 번 읽고 시작해요.'):
+  step==='hear'?'<div class="flowCard"><strong>'+lineOf(k)+'</strong><p>'+safe(u[6])+'</p></div>'+hearing(u[3]):
+  step==='recall'?'<div class="flowCard"><strong>'+lineOf(k,true)+'</strong><p>'+safe(u[6])+'</p></div>'+(f.open?hearing(u[3]):hintStone()):
+  step==='ask'?'<div class="flowCard ask"><strong><span lang="'+['en','ja','zh-Hans'][k[0]]+'">'+u[0]+'</span></strong><p>'+u[1]+'</p></div>'+hearing(u[0]):
+  '<div class="flowCard note"><textarea id="input" maxlength="160" aria-label="못 한 말" placeholder="한국어로 적어도 괜찮아요.">'+safe(slotMoment(f.team).draftLine||slotMoment(f.team).reflection)+'</textarea></div>'+btn('!sampleLine','예시로 채워 보기','linkbtn')+F(state.round?'다음 수업 예습 때 다시 보여 드려요.':dateFor(1).split(' ')[2]+' 예습 때 다시 보여 드려요. 나만 볼 수 있어요.');
+ return paper(says,k,card,many?hourOf(f.team)+' 수업 ':'')
+}
+// 위에는 코미 방, 아래에는 종이 한 장. 어느 교재에서 온 말인지 표지로 알려 준다.
+function paper(says,k,main,lead=''){
+ return '<div class="room flowRoom">'+roomArt()+'<div class="voice"><span id="say">'+says+'</span></div></div><div class="flowBody">'+
+ '<div class="flowFrom">'+miniCover(k)+'<span>'+lead+shortBook(k)+', '+unitShort(k)+'</span></div><div class="flowMain">'+main+'</div></div>'
+}
+function flowDock(){
+ const step=flowStep(),f=state.walk;
+ return step==='recall'&&f.open?B('!reHear','다시 볼래요')+A('!flowNext','기억났어요'):
+  step==='write'?B('!flowEnd','없었어요')+A('!keepLine','남겨 두기'):
+  A(step==='recall'?'!peek':'!flowNext',{last:'읽었어요',hear:'따라 했어요',recall:'정답 보기',ask:going(f.team)===false?'예습 마치기':'수업에 가져가기'}[step])
+}
+define('Prep','예습',2,()=>flowView('prep'),flowMood);
+define('Wrap','복습',2,()=>flowView('wrap'),flowMood);
+// 단계가 바뀌어도 방과 코미는 그대로 있고, 아래 종이만 넘어간다.
+function turnFlow(slide){
+ stopVoice();
+ const next=document.createElement('div'),old=$('stream').querySelector('.flowMain'),p=pages[screenKey];next.innerHTML=p.build();
+ const main=next.querySelector('.flowMain'),say=next.querySelector('#say').textContent;$('stream').querySelector('.flowFrom').replaceWith(next.querySelector('.flowFrom'));old.replaceWith(main);$('say').textContent=say;
+ const track=$('top').querySelector('.flowTrack'),fresh=document.createElement('div');fresh.innerHTML=flowTrack();
+ track.setAttribute('aria-label',fresh.firstChild.getAttribute('aria-label'));track.firstChild.style.width=fresh.querySelector('.flowTrack>div').style.width;
+ placeTools(screenKey);$('stream').scrollTop=0;pose(typeof p.mood==='function'?p.mood():p.mood);announce(say);lastView=viewState();
+ if(slide&&!still())main.animate([{transform:'translateX('+slide*34+'px)',opacity:0},{transform:'none',opacity:1}],{duration:260,easing:'cubic-bezier(.17,.8,.24,1)'});
+ $('stream').focus({preventScroll:true})
+}
+function moveFlow(step){
+ const slide=step<state.walk.step?-1:1;
+ Object.assign(state.walk,{step,open:false,hint:false});turnFlow(slide)
+}
+function endFlow(){
+ const f=state.walk,m=slotMoment(f.team);
+ if(f.kind==='prep'){m.prepared=true;m.recalled=true}else{m.reviewed=true;m.asked=true}
+ state.walk=null;openTab(homeKey());pose('happy');
+ $('stream').querySelector('.trail .step.done:last-of-type,.trail .step.done')?.classList.add('fresh')
+}
 define('ChooseLine','한 문장 고르기',2,()=>greet('이 문장을 남겨 둘까요?')+sentence('내가 고른 한 줄',safe(state.staged||taskDoc()[3]),state.fromKey===assigned()||!state.fromKey?roster():'자유 학습 · '+details(state.fromKey))+stack(A('!keep',state.fromKey&&state.fromKey!==assigned()?'이 교재의 책갈피로 저장':'다음 수업에 가져가기','mark'),B('!back','다시 작성하기')),'write');
 function recallText(){return moment().reflection||myLine()||taskDoc()[3]}
-define('Recall','다른 날 다시 말하기',2,()=>greet('지난 이야기를 이어 볼까요?')+sentence('내가 남긴 한마디',safe(recallText()),roster())+stack(A('!recall','다시 말해 봤어요','yes'),B(state.round?'!current':'Next',state.round?'오늘의 단원 보기':'다음 스터디 보기'),B('!forget','책갈피에서 빼기')),'happy');
+define('Recall','남겨 둔 한마디',2,()=>greet(state.round?'지난번 이야기를 이어 봐요!':'다음엔 이 말을 해 봐요!')+noteCard(recallText(),moment().reflection?dateFor()+'에 남긴 한 줄':'지난 수업에 남긴 한 줄')+btn('!forget','책갈피에서 빼기','linkbtn'),'happy');
 define('Next','다음 스터디',2,()=>state.round?mini('Komi','다음 진도를 기다리고 있어요.','지점에서 진도를 지정하면 여기서 볼 수 있어요.')+B('Schedule','이번 주 일정 보기'):cover(+assigned(1)[2],+assigned(1)[0],dateFor(1),topic(assigned(1)))+sentence('다음에 만날 질문',docs[assigned(1)][0],docs[assigned(1)][1])+A('!useDoc:'+assigned(1),'미리 공부하기','book')+B('!travel:next','다음 수업 날로 이동')+F('시안의 날짜가 바뀌고, 오늘의 팀 노트는 닫혀요.'));
+
 Object.assign(commands,{
  hello:()=>{const n=(state.taps||0)%3;state.taps=n+1;react(['wave','glasses','happy'][n])},move:react,
- rsvp:()=>{if(!present())return toast('진행 예정인 수업에서만 선택할 수 있어요.');sheet('스터디 참석 여부',P(dateFor()+' '+courseTeam().time+' · '+branchLabel())+opts(['!join:yes','참석할게요'],['!join:no','이번에는 어려워요'])+F('참석 의사를 표시해요. 출석은 지점에서 확인해요.'))},
- join:k=>{
-  if(!present())return;
-  const m=moment(),answer=k==='yes';
-  if(m.rsvp===answer)return hide();
-  m.rsvp=answer;refresh();
-  $('stream').querySelector('.attendanceChoice [aria-pressed="true"],[data-action="!rsvp"]')?.focus({preventScroll:true});
-  toast(attendanceLabel()+'으로 표시했어요.')
+ going:k=>{
+  const [t,r,v]=k.split('_'),m=slotMoment(+t,+r),yes=v==='yes';
+  m.rsvp=m.rsvp===yes?null:yes;refresh();
+  $('stream').querySelector('[data-action="!going:'+k+'"]')?.focus({preventScroll:true});
+  if(m.rsvp&&character)pose('happy');
+  announce(clock(+t)+' 수업, '+(m.rsvp===null?'선택을 지웠어요.':yes?'참석으로 표시했어요.':'불참으로 표시했어요.'))
  },
- reply:k=>{moment().script=k==='own'?k:+k;go('Echo')},
- clue:()=>{pose('glasses');sheet('첫마디 힌트',sentence(topic(),taskDoc()[2],taskDoc()[3])+B('!close','직접 해 볼게요'))},
- bring:()=>{moment().prepared=true;go('Packed')},
+ prep:k=>{state.walk={kind:'prep',team:k===undefined?state.team:+k,step:0,open:false,hint:false};go('Prep')},
+ wrap:()=>{state.walk={kind:'wrap',team:state.team,step:0,open:false,hint:false};go('Wrap')},
+ later:k=>toast(k==='wrap'?'수업이 끝나면 열려요.':'다음 수업 전에 다시 열려요.'),
+ peek:()=>{if(state.walk.open)return;state.walk.open=true;turnFlow()},
+ hint:()=>{state.walk.hint=true;turnFlow()},
+ reHear:()=>{const i=flowSteps().indexOf('hear');if(i<0){Object.assign(state.walk,{open:false,hint:false});turnFlow()}else moveFlow(i)},
+ flowNext:()=>state.walk.step+1<flowSteps().length?moveFlow(state.walk.step+1):endFlow(),
+ flowEnd:()=>{slotMoment(state.walk.team).reflection='';endFlow()},
+ keepLine:()=>{const t=input();if(!t)return toast('한 줄을 적거나, 없었다면 ‘없었어요’를 눌러 주세요.');slotMoment(state.walk.team).reflection=t;endFlow()},
+ sampleLine:()=>{$('input').value=flowKey()==='0-2-0'?'비가 와서 농구를 못 했어요.':docs[flowKey()][3];$('input').focus()},
+ slow:()=>{state.vol=state.vol<1?1:.75;turnFlow();$('stream').querySelector('.hearBtn.slow')?.focus({preventScroll:true})},
  practice:()=>studyAt(assigned(),+assigned()[2]>2?'SpeakingPracticeLevel345':'SpeakingPractice'),
- reflectStatus:k=>{moment().asked=+k===0;moment().marked=+k;refresh()},
- remember:k=>{const m=moment();state.fromKey=assigned();state.staged=k==='text'?input():k==='1'?taskDoc()[5]:assigned()==='0-2-0'?answer:taskDoc()[3];if(!state.staged)return toast('먼저 한 줄을 적어 주세요.');go('ChooseLine')},
  keep:()=>{const key=state.fromKey||assigned(),t=state.staged||taskDoc()[3];if(key!==assigned()){saveFav(key,t);openTab('MyNote')}else{moment().reflection=t;openTab(homeKey());pose('happy')}state.staged=state.fromKey='';toast('내 책갈피에 담았어요.')},
  recall:()=>{moment().recalled=true;openTab(homeKey());pose('happy');toast('다시 꺼내 본 표현으로 기록했어요.')},
- forget:()=>{const m=moment().reflection?moment():previous()||moment();m.reflection='';m.prepared=false;openTab('MyNote');toast('책갈피에서 뺐어요.')}
+ forget:()=>{const m=moment().reflection?moment():previous()||moment();m.reflection='';openTab('MyNote');toast('책갈피에서 뺐어요.')}
 });
-document.addEventListener('input',e=>{if(screenKey==='Reflect'&&e.target.id==='input')moment().draftLine=e.target.value});
-
+document.addEventListener('input',e=>{if(screenKey==='Wrap'&&e.target.id==='input')slotMoment(state.walk.team).draftLine=e.target.value});
 // First-run lab. All session, enrolment and result values live in this tab only.
 function entryState(){
  return {device:params.get('os')==='android'||(!params.has('os')&&/Android/.test(navigator.userAgent))?'android':'ios',
@@ -2213,7 +2694,7 @@ function entryDesk(){
  select('device','기기', [['ios','iOS'],['android','Android']],state.device)+
  (phase===3?select('region','지역과 저장', [['sample','언어별 지점 예시'],['fallback','조회 실패 · 전체 지역'],['empty','해당 언어 지점 없음'],['save','저장 실패 후 재시도']],state.regionMode):'')+'</div>'+
  '<div class="guideLinks">'+btn('!replay:initial',icon('reset')+'처음부터')+btn('~Home',icon('book')+'회원 홈')+btn('!exampleGuest',icon('person')+'비회원 홈')+btn('!index',icon('grid')+'전체 화면')+'</div>'+
- '<p class="demoNote">개인정보 없이 체험하는 로컬 시안입니다. 실제 로그인이나 발송은 없어요.</p></section>';
+ '<p class="demoNote">개인정보 없이 체험하는 시안입니다. 실제 로그인이나 발송은 없어요.</p></section>';
 }
 $('tools').addEventListener('change',e=>{
  const t=e.target;if(t.tagName!=='SELECT')return;
@@ -2577,24 +3058,22 @@ function mountMovie(){
  entryClean.push(()=>{v.onerror=v.ontimeupdate=v.onloadedmetadata=null;v.pause()})
 }
 
-const samples=[
- ['영어','주말 계획을 물어볼까요?','What are you going to do this weekend?','이번 주말에 뭐 할 거예요?','I’m going to bake cookies.','What kind of cookies?','어떤 쿠키를 만들 거예요?'],
- ['일본어','좋아하는 음식을 물어볼까요?','好きな食べ物はありますか？','좋아하는 음식이 있나요?','ラーメンが好きです。','どんなラーメンが好きですか？','어떤 라멘을 좋아하세요?'],
- ['중국어','이름을 물어볼까요?','你的名字是什么？','이름이 뭐예요?','我叫小雨。','你呢？','그쪽은요?']
-];
+const samples=[['영어','주말 계획을 물어볼까요?'],['일본어','좋아하는 음식을 물어볼까요?'],['중국어','이름을 물어볼까요?']];
+const tasteKey=()=>state.taste+'-1-0',tasteDoc=()=>docs[tasteKey()];
+const tasteTalk=n=>{const u=tasteDoc();return dialogueRows([[u[0],u[1]],[u[3],u[6]],[u[5],u[7]]].slice(0,n),'코미',tasteKey(),true)};
 const sample=()=>samples[state.taste];
 const photo=(n,title)=>`<img src="${assets['login_photo_'+n]}" alt="${title}" class="photo">`;
 const flags=['flag_us','flag_jp','flag_cn'];
 const langPick=(action)=>stack(...languages.map((l,i)=>btn('!'+action+':'+i,asset(flags[i],'flag')+'<strong class="flex">'+l+'</strong>'+icon('chev',17),'choice')));
-define('Connect','등록 확인',0,()=>mini('Komi','지우님, 맞으세요?','연결할 수업을 확인해 주세요.')+item('등록 지점','신림점')+item('스터디','월·수 오후 7:30')+item('교재','영어 Lv.2 응용편')+stack(A('!memberHome','코미 공부방 열기'),B('Assign','아직 반이 없어요'))+quietNote);
+define('Connect','등록 확인',0,()=>mini('Komi','지우님, 맞으세요?','연결할 수업을 확인해 주세요.')+mine().map(t=>'<div class="classRow myClass">'+miniCover(teams[t].book)+'<div><h2>'+days[teams[t].pair]+' '+clock(t)+'</h2><p>'+branches[teams[t].branch]+' '+shortBook(teams[t].book)+', '+course[+teams[t].book[2]]+'</p></div></div>').join('')+stack(A('!memberHome','코미 공부방 열기'),B('Assign','아직 반이 없어요'))+quietNote);
 define('Assign','팀 배정 대기',0,()=>mini('comi_hero','지점에서 확인 중이에요.','팀이 정해지면 이곳에 수업 정보가 열려요.','mint')+L('CulComIntro','pin','등록 지점 확인하기')+B('Connect','다시 확인하기','reset'));
 define('Guest','비회원 홈',1,()=>room()+`<section class="study">${guestSummary()}${btn('SampleLanguage',sample()[0]+' · 맛보기 교재'+icon('down',15),'guestInfo')}${btn('Taste','<span><strong>'+sample()[1]+'</strong><small>교재 속 질문 하나로 짧은 대화를 나눠요.</small></span>'+icon('chev',19),'topic')}${A('Taste','코미랑 무료로 맛보기','talk')}<div class="guestways">${B(state.consulted?'ConsultDone':hasBranch()?'PointSubDetail':'Branches',state.consulted?'상담 접수 안내 보기':hasBranch()?guestBranch()+' 상담 신청':'가까운 지점 상담 신청','pin')}</div></section><section class="part guestPart">${pair('스터디는 어떻게 하나요?',more('CulComIntro','자세히'))}${P('스터디에서 만난 짝과 오늘 연습한 표현으로 대화해요.')+L('Connect','meet','이미 등록한 회원이에요.')}</section>`);
 define('SampleLanguage','맛보기 언어',1,()=>H('어떤 언어로 연습해 볼까요?')+langPick('taste'));
-define('Taste','한 문장 맛보기',1,()=>greet('제 질문에 대답해 보세요.')+sentence(sample()[0]+' 레벨 1 · 첫 질문',sample()[2],sample()[3])+P('아래 문장으로 답해 볼까요?')+opts(['TasteReply',sample()[4]])+B('SampleLanguage','다른 언어 선택하기'),'listen');
-define('TasteReply','대화 이어가기',1,()=>greet('한 번 더 물어볼게요!')+sentence('코미의 다음 질문',sample()[5],sample()[6])+stack(A(hasBranch()?'PointSubDetail':'Branches',hasBranch()?guestBranch()+' 상담하기':'나와 맞는 지점 찾기'),B('Taste','같은 질문 다시 하기')),'talk');
+define('Taste','한 문장 맛보기',1,()=>greet('제 질문에 대답해 보세요.')+tasteTalk(1)+'<p class="tileLead">이렇게 답해 볼까요?</p><div class="tiles">'+btn('TasteReply','<span lang="'+speech(tasteKey())+'">'+tasteDoc()[3]+'</span>'+icon('chev',17),'choice')+'</div>'+B('SampleLanguage','다른 언어로 해 보기'),'listen');
+define('TasteReply','대화 이어가기',1,()=>greet('잘했어요! 하나 더 물어볼게요.')+tasteTalk(3)+P('스터디에서는 이 질문을 짝이 해 줘요. 만나서 이어 볼까요?')+stack(A(hasBranch()?'PointSubDetail':'Branches',hasBranch()?guestBranch()+' 상담하기':'가까운 지점 찾기','pin'),B('Taste','다시 해 보기','reset')),'happy');
 define('CulComIntro','컬컴 소개',1,()=>photo(2,'컬컴에서 함께하는 사람들')+big('코미와 연습하고, 사람과 이야기해요.')+P('수업 전에 질문을 준비해요. 스터디에서는 짝의 이야기를 듣고 궁금한 것을 한 번 더 물어봐요.')+L('Branches','pin','지역별 지점 안내')+B('Taste','교재 미리 보기'));
 const branchAreas=['서울 관악구','경기 파주시','세종시'];
-define('Branches','지점 찾기',1,()=>big('어디에서 만날까요?')+P('상담을 신청할 지점을 선택해 주세요.')+branches.map((v,i)=>L('!branch:'+i,'pin',v,branchAreas[i])).join('')+quietNote);
+define('Branches','지점 찾기',1,()=>big('어디에서 만날까요?')+P('상담을 신청할 지점을 선택해 주세요.')+'<div class="branchCards">'+branches.map((v,i)=>btn('!branch:'+i,photo([3,4,5][i],v+' 스터디 모임')+'<span><strong>'+v+'</strong><small>'+icon('pin',15)+branchAreas[i]+'</small></span>'+icon('chev',20))).join('')+'</div>'+quietNote);
 define('PointSubDetail','지점 소개와 상담',1,()=>photo(4,'컬컴 모임')+big(guestBranch()+'에서 함께해요.')+item('위치',branchAreas[branches.indexOf(guestBranch())])+P('상담예약을 누르면 이 지점에 신청이 접수돼요. 매니저가 연락드려 상담 일정을 조율해요.')+B('Branches','다른 지점 보기','pin')+quietNote+A('!consult','상담예약'));
 define('ConsultDone','상담 접수 예시',1,()=>medal('EN_5','상담 신청을 접수했어요.',(state.consulted||guestBranch())+' 매니저가 연락드려 상담 일정을 조율해요.')+B('~Guest','공부방 돌아가기')+quietNote);
 
@@ -2618,8 +3097,9 @@ Object.assign(commands,{
 });
 
 const course=['기초 준비','기본편','응용편','주간 에세이','주간 이슈','심화 토론'];
-function nameOf(){return languages[state.lang]+' Lv.'+state.level}
-function cover(l,i,top,d){return `<div class="bookhero lang${i}"><div class="jacket"><b>${['EN','JP','CN'][i]}</b><strong>${l}</strong><i></i></div><div class="flex"><small>${top}</small>${big(d)}${P(languages[i]+' Lv.'+l+' · '+course[l])}</div></div>`}
+function nameOf(){return languages[state.lang]+' '+state.level}
+// 표지는 어디서나 같은 책 모양. 언어는 색, 레벨은 진하기와 숫자로 구분한다.
+function cover(l,i,top,d){return '<div class="bookhero">'+jacketFor(i+'-'+l)+'<div class="flex"><small>'+top+'</small>'+big(d)+P(languages[i]+' '+l+', '+course[l])+'</div></div>'}
 function chapter(){
  const u=unit();if(!u)return noMaterial();
  const lang=['en','ja','zh-Hans'][state.lang];
@@ -2630,7 +3110,11 @@ const pathFor=l=>l===0?'Level0Study':l<3?'StudyProgress':'Level345Study';
 function openBook(l){state.level=+l;state.slot=0;state.section=0;state.meaning=false;go(unit()?pathFor(+l):'Pending')}
 function curr(){return topic(lessonId())}
 function listing(){return languages.map((l,i)=>btn('!language:'+i,asset(flags[i],'flag')+'<b>'+l+'</b>'+icon('yes',16),i===state.lang?'flagbtn active':'flagbtn')).join('')}
-function bookcase(){return '<div class="library">'+course.map((t,i)=>btn('!level:'+i,`<span class="jacket l${i}"><b>${['EN','JP','CN'][state.lang]}</b><strong>${i}</strong><i></i></span><strong>${t}</strong><small>${courseDesc[state.lang][i]}</small>`)).join('')+'</div>'}
+// 교재 여섯 권을 책장에 세워 둔 모양. 전체 교재와 주제 고르기가 함께 쓴다.
+function bookcase(action='level'){
+ const own=mine().map(t=>teams[t].book);
+ return '<div class="library">'+course.map((t,i)=>{const k=state.lang+'-'+i;return btn('!'+action+':'+i,'<span class="onShelf">'+jacketFor(k)+(own.includes(k)?'<em>내 수업</em>':'')+'</span><strong>'+t+'</strong><small>'+courseDesc[state.lang][i]+'</small>')}).join('')+'</div>'
+}
 
 function unitLabel(key){
  const [lang,l,slot]=key.split('-').map(Number);
@@ -2642,7 +3126,7 @@ function unitLabel(key){
 }
 function currCover(){return cover(state.level,state.lang,unitLabel(lessonId()),curr())}
 function miniShelf(){
- return '<div class="bookShelf">'+state.shelf.map(k=>btn('!shelf:'+k,'<span class="jacket l'+k[2]+'"><b>'+['EN','JP','CN'][+k[0]]+'</b><strong>'+k[2]+'</strong><i></i></span><strong>'+bookName(k)+'</strong>','myText')).join('')+btn('Library',icon('plus',23)+'교재 추가','addBook')+'</div>'
+ return '<div class="bookShelf">'+state.shelf.map(k=>btn('!shelf:'+k,jacketFor(k)+'<strong>'+shortBook(k)+'</strong>','myText')).join('')+btn('Library',icon('plus',23)+'교재 추가','addBook')+'</div>'
 }
 function addShelf(){
  const key=lessonId().slice(0,3);
@@ -2652,7 +3136,7 @@ define('Books','학습',3,booksHome);
 define('Library','전체 교재',3,()=>pair('언어별 교재',more('!myCourse','내 진도'))+'<div class="flags">'+listing()+'</div>'+bookcase()+F('다른 교재를 열어도 등록 스터디의 진도는 그대로예요.')+L('BookQR','grid','인쇄 교재 QR로 열기','연결된 단원 확인'));
 define('BookQR','교재 QR 연결',3,()=>mini('Komi','교재 속 QR을 열었어요.',details(assigned()))+item('연결할 단원',unitLabel(assigned()))+A('!current','단원으로 이동')+F('카메라를 사용하지 않는 QR 진입 예시예요.'));
 define('StudyProgress','교재 진도',3,bookSpread);
-define('Focus','지난 시간 복습',3,()=>sentence('지난 표현','What are you interested in these days?','요즘 어떤 것에 관심이 있어요?')+help('요즘 즐기는 일을 한 가지 말해 봐요.')+stack(A('!useDoc:0-2-0','다음 표현과 비교하기'),B('MyNote','내 기록 보기')));
+define('Focus','지난 시간 복습',3,()=>greet('요즘 즐기는 일을 말해 봐요.')+sentence('지난 표현','What are you interested in these days?','요즘 어떤 것에 관심이 있어요?')+stack(A('!useDoc:0-2-0','다음 표현과 비교하기'),B('MyNote','내 기록 보기')));
 const stamp=(key,t)=>key+'~'+t;
 function saveFav(key,t){
  if(!t)return;
@@ -2669,20 +3153,43 @@ function work(q,h){
  stack(A('!writeBack',w?'답변 수정하기':'답변 저장하기','pen'),w?B('!saveWork','내 노트에 담기','mark'):B('!example','예문 보기'))+
  (w?L('GrammarCheck','yes','문법 교정 예시 보기','입력한 답변은 전송하지 않아요.'):'')
 }
-function dialogueRows(arr){
- return '<div class="lines">'+arr.map(([t,d],i)=>'<div><b>'+String.fromCharCode(65+i%2)+'</b><div class="flex"><strong>'+((state.meaning&&d)?d:t)+'</strong>'+(state.meaning&&d?P(t):'')+'</div>'+listenButton(t)+'</div>').join('')+'</div>'
+const faces=[
+ '<path d="M3 40q0-12 11-12t11 12v2H3Z" fill="#68ACFA"/><circle cx="14" cy="19" r="8" fill="#FFD9B3"/><path d="M5.5 19C4 8 24 7 22.5 19q-1.5-5-7-5.5Q8 14 5.5 19Z" fill="#5A4038"/><path d="M11 20.5v.5m6-.5v.5" stroke="#4B322B" stroke-width="2" stroke-linecap="round"/><path d="M12.5 23.5q1.500 1.300 3 0" fill="none" stroke="#C4604F" stroke-width="1.4" stroke-linecap="round"/>',
+ '<path d="M23 40q0-12 11-12t11 12v2H23Z" fill="#FF8A73"/><path d="M25 28C21 6 47 6 43 28q-2 2-4 0V17H29v11q-2 2-4 0Z" fill="#7A4A33"/><circle cx="34" cy="19.500" r="7.600" fill="#FFD9B3"/><path d="M26 19C25 9 43 9 42 19q-6-1-8.500-5Q31 18 26 19Z" fill="#7A4A33"/><path d="M31 21v.5m6-.5v.5" stroke="#4B322B" stroke-width="2" stroke-linecap="round"/><path d="M32.500 24q1.500 1.300 3 0" fill="none" stroke="#C4604F" stroke-width="1.400" stroke-linecap="round"/>'
+];
+const face=i=>'<svg viewBox="'+['3 9 22 24','23 9 22 24'][i]+'" aria-hidden="true">'+faces[i]+'</svg>';
+const speech=k=>['en','ja','zh-Hans'][k[0]];
+function bubble(t,d,k=lessonId(),show=state.meaning){
+ const n=playlist.indexOf(t),w=docs[k]&&keyPart(k),i=w&&t===docs[k][3]?t.indexOf(w):-1;
+ const text=i<0?safe(t):safe(t.slice(0,i))+'<em>'+safe(w)+'</em>'+safe(t.slice(i+w.length));
+ const inner='<span><strong lang="'+speech(k)+'">'+text+'</strong>'+(show&&d?'<small>'+d+'</small>':'')+'</span>';
+ return n<0?'<div class="bubble">'+inner+'</div>':btn('!listen:'+n,inner+icon('speaker',18,2),'bubble')
 }
+// 왼쪽은 짝이나 코미, 오른쪽은 나. 말풍선 전체를 누르면 들린다.
+const talker=(who,line)=>'<div class="'+(who==='나'?'me':'')+'"><i>'+(who==='코미'?asset('Komi'):face(Number(who==='나')))+'<small>'+who+'</small></i>'+line+'</div>';
+function dialogueRows(arr,who='짝',k=lessonId(),show=state.meaning){
+ return '<div class="chat">'+arr.map(([t,d],i)=>talker(i%2?'나':who,bubble(t,d,k,show))).join('')+'</div>'
+}
+const exampleRows=arr=>'<div class="chat plain">'+arr.map(([t,d])=>'<div>'+bubble(t,d)+'</div>').join('')+'</div>';
 function courseLinks(high=false){
  return H('직접 연습하기')+actionsStrip([['StudyBookMode','필기',1],[high?'SpeakingPracticeLevel345':'SpeakingPractice','말하기',2],['DialogueCreate','대화',3],['BookPages','PDF 보기',0]])
 }
+// 제목 옆에는 늘 이 단원이 실린 교재 표지가 놓인다.
+function lessonTop(side){
+ const k=lessonId();
+ return '<div class="lessonTop">'+miniCover(k)+'<div><h2>'+topic(k)+'</h2><p>'+shortBook(k)+', '+unitLabel(k).replace(' · ',' ')+'</p></div>'+side+'</div>'
+}
+function patternCard(){
+ const u=unit(),on=!!favIndex(lessonId(),u[2]);
+ return '<div class="patternCard"><div><small>오늘의 표현</small><strong lang="'+speech(lessonId())+'">'+safe(u[2])+'</strong></div><button type="button" data-action="!star" aria-pressed="'+on+'">'+icon(on?'mark':'bookmark',19)+(on?'담았어요':'담기')+'</button></div>'
+}
 function chapterDetail(){
  const u=unit();if(!u)return noMaterial();
- const ex=[u[3],u[6]||u[2]],q=[u[0],u[1]],m=moreTexts[lessonId()];
- const alt=[ex,m||q];if(state.flip)alt.reverse();
- return lessonHeading()+P(nameOf()+' · '+unitLabel(lessonId()))+segmented(['대화문','예문','토론 질문'],state.section,'section')+
- (state.section===2?work(u[0],u[1]):dialogueRows(state.section?alt:[q,ex,[u[5],'한 번 더 묻기']])+
- '<div class="readDock">'+btn('!translate',state.meaning?languages[state.lang]:'한국어')+(state.section?btn('!mix','순서 섞기'):'')+btn('!speed',state.vol+'×')+btn('!playAll',icon('sound',17)+'전체 듣기')+'</div>')+
- markText(u[2])+courseLinks()
+ const ex=[u[3],u[6]],q=[u[0],u[1]],alt=[ex,moreTexts[lessonId()]||q];if(state.flip)alt.reverse();
+ return lessonTop(more('!toc','목차'))+segmented(['대화','예문','내 답변'],state.section,'section')+
+ (state.section===2?work(u[0],u[1]):(state.section?exampleRows(alt):dialogueRows([q,ex,[u[5],u[7]]]))+
+ '<div class="readDock">'+btn('!translate',state.meaning?'뜻 숨기기':'뜻 보기')+btn('!speed',state.vol+'배속')+btn('!playAll',icon('speaker',19)+'전체 듣기')+'</div>')+
+ patternCard()+courseLinks()
 }
 define('ChapterStudy','단원 학습',3,chapterDetail);
 define('Pending','진도 확인 중',3,()=>noMaterial()+L('MyNote','pen','내가 저장한 표현')+L('Schedule','cal','수업 일정 확인하기'));
@@ -2695,7 +3202,7 @@ define('Level0PDF','기초 교재 보기',3,pdf);
 define('BookPages','교재 보기',3,pdf);
 define('Level0Lesson','기초 한마디',3,()=>pair(curr(),more('Level0PDF','원문 보기'))+
  segmented([['문장','동사','대화'],['글자','단어','대화'],['병음','뜻','대화']][state.lang],state.section,'section')+
- (state.section===2?dialogueRows([[unit()[0],unit()[1]],[unit()[5],'한 번 더 묻기']]):
+ (state.section===2?dialogueRows([[unit()[0],unit()[1]],[unit()[3],unit()[6]],[unit()[5],unit()[7]]]):
  btn('!mix','<span>'+['영어','일본어','중국어'][state.lang]+'</span><strong>'+(baseFace())+'</strong><small>'+icon('reset',15)+'눌러서 뒤집기</small>','flipcard'))+
  listenTrack(unit())+A('Level0Quiz','기초 퀴즈 풀기','lamp')+markText(unit()[0])+L('StudyBookMode','pen','교재 위에 필기하기')+
  F(state.lang===2?'중국어 기초는 제공 자료가 없는 경우 원문 보기로 연결해요.':'단어를 눌러 소리와 뜻을 익혀 보세요.'));
@@ -2708,7 +3215,7 @@ define('Level345Study','주간 교재',3,()=>weeklyPick('Level345Lesson'));
 function topicLesson(){
  const u=unit();if(!u)return noMaterial();
  const dq=state.section===3;
- return pair(topic(lessonId()),more('Level345Study','다른 요일'))+P(nameOf()+' · '+unitLabel(lessonId()))+
+ return lessonTop(more('Level345Study','다른 요일'))+
  '<div class="topLine">'+selectTab('!section:0','Essay Topic',!dq)+selectTab('!section:3','Daily Question',dq)+'</div>'+
  (dq?work(u[5],'내 경험을 떠올리며 답해 보세요.'):segmented(['표현 작문','이전 표현','토론 질문'],state.section,'section')+
  (state.section===1?sentence('이전 표현 복습',docs[lessonId().slice(0,4)+'0'][2],docs[lessonId().slice(0,4)+'0'][3]):state.section===2?work(u[0],u[1]):work(u[2],'이 표현을 활용해 내 의견을 적어 보세요.')))+
@@ -2723,7 +3230,6 @@ Object.assign(commands,{
  weekly:v=>{const [slot,dest]=v.split('-');state.slot=+slot;state.section=0;go(unit()?dest:'Pending')},
  star:()=>{if(!unit())return;const t=state.level?unit()[2]:unit()[0],k=lessonId(),i=favIndex(k,t);if(i)delete state.fav[i];else saveFav(k,t);refresh();toast(i?'책갈피에서 뺐어요.':'내 노트에 담았어요.')},
  section:k=>{state.section=+k;state.flip=false;refresh()},mix:()=>{state.flip=!state.flip;refresh()},translate:()=>{state.meaning=!state.meaning;refresh()},
- pattern:()=>sheet('패턴 보기',sentence(unit()[2],unit()[3],unit()[1])+markText(unit()[2])+B('MyNote','내 노트 열기')),
  example:()=>sheet('예문 보기',sentence(topic(lessonId()),unit()[3],unit()[2])+listenButton(unit()[3])+B('!close','답변으로 돌아가기')),
  writeBack:()=>requireText(t=>{state.responses[responseKey()]=t;refresh();toast('이 질문에 답변을 저장했어요.')}),saveWork:()=>{saveFav(lessonId(),state.responses[responseKey()]);go('MyNote')},
  playAll:()=>{const u=unit(),ex=moreTexts[lessonId()]?.[0];const list=state.section?[u[3],ex||u[0]]:[u[0],u[3],u[5]];if(state.flip&&state.section)list.reverse();playSeries(list)}
@@ -2755,32 +3261,49 @@ function openQuiz(k){
  if(!questionBank(k).length)return sheet('퀴즈 준비 중',P('이 교재의 퀴즈는 아직 준비되지 않았어요.')+B('!useDoc:'+k,'교재 다시 보기'));
  selectBook(k);state.quizView=k;go(state.level===0?'Level0Quiz':'DailyQuizScreen')
 }
-function quiz(){
- const v=currentTry();
- if(!v?.max)return noMaterial();
- const n=state.quizIndex,[q,opts,correct,why]=v.qs[n],t=v.answers[n];
- return runTrack(n,v.max)+pair(details(v.key),'<b class="accent">'+(n+1)+' / '+v.max+'</b>')+(+v.key[2]>=3?F('53주차 · '+groupName(+v.key[4])):'')+big(q)+stack(...opts.map((a,i)=>btn('!pick:'+i,a+(t!=null&&correct===i?icon('yes'):''),'choice '+(t!=null&&correct===i?'right':i===t?'wrong':''))))+(t!=null?help((t===correct?'맞았어요. ':'기억해 두세요. ')+why)+A('!advance',n===v.max-1?'결과 확인하기':'다음 문제','arrow'):F('답을 고르면 바로 풀이를 볼 수 있어요.'))
+// 문제 글은 [코미가 묻는 말, 종이에 적을 말]로 나눈다.
+function askOf(q){
+ if(q.includes('　'))return q.split('　');
+ if(q.endsWith('의 뜻은?'))return ['무슨 뜻일까요?',q.slice(0,-5)];
+ if(q.includes('___'))return ['빈칸에 들어갈 말은?',q];
+ return /[가-힣]/.test(q)?['알맞은 말을 골라 보세요.',q]:['무슨 뜻일까요?',q]
 }
+function quiz(){
+ const v=currentTry();if(!v?.max)return noMaterial();
+ const n=state.quizIndex,[q,opts,right]=v.qs[n],t=v.answers[n],done=t!=null,[ask,body]=askOf(q);
+ // 빈칸 너비는 가장 긴 보기에 맞춰 둔다. 답을 고른 뒤에도 줄이 바뀌지 않는다.
+ const line=safe(body).replace('___','<span class="gap fill'+(done?' open':'" role="img" aria-label="빈칸')+'">'+opts.map(o=>'<i aria-hidden="true">'+safe(o)+'</i>').join('')+(done?'<em>'+safe(opts[right])+'</em>':'')+'</span>');
+ return paper(done?(t===right?'맞았어요!':'괜찮아요, 지금 외우면 돼요.'):ask,v.key,
+ '<div class="flowCard asked"><strong>'+line+'</strong></div><div class="tiles" role="group" aria-label="보기">'+opts.map((a,i)=>'<button type="button" class="choice'+(!done?'':i===right?' right':i===t?' wrong':' rest')+'" data-action="!pick:'+i+'"'+(done?' disabled':'')+'><span>'+safe(a)+'</span>'+(done&&i===right?icon('yes',21,2.6):done&&i===t?icon('close',21,2.4):'')+'</button>').join('')+'</div>')
+}
+function quizDock(){
+ const v=currentTry(),n=state.quizIndex,t=v.answers[n];
+ return t==null?B('!pick:-1','모르겠어요'):'<div class="verdict'+(t===v.qs[n][2]?' good':'')+'"><p>'+safe(v.qs[n][3])+'</p>'+A('!advance',n===v.max-1?'결과 보기':'다음 문제')+'</div>'
+}
+const quizMood=()=>{const v=currentTry(),t=v?.answers[state.quizIndex];return t==null?'listen':t===v.qs[state.quizIndex][2]?'happy':'glasses'};
 function grade(){
  const v=currentTry();
- if(!v?.finished)return mini('Komi','첫 퀴즈에 도전해요.',details(assigned()))+A('!daily','퀴즈 시작하기');
- return medal('EN_4',v.score+' / '+v.max+' 정답',details(v.key))+stack(A('!useDoc:'+v.key,'교재에서 다시 보기','book'),B('!retry','다시 풀기'))+H('풀이 확인')+v.qs.map(([q,a,i,w],n)=>L('!reviewQ:'+n,v.answers[n]===i?'yes':'hint',q,w)).join('')+L('DailyQuizHistoryScreen','cal','퀴즈 기록')
+ if(!v?.finished)return greet('첫 퀴즈에 도전해 봐요!')+pair(topic(),'<small>'+shortBook(assigned())+'</small>')+P('한 문제에 10초면 충분해요. 틀려도 바로 풀이를 보여 드려요.')+A('!daily','퀴즈 시작하기');
+ const hits=v.qs.map((q,i)=>v.answers[i]===q[2]);
+ return greet(v.score===v.max?'다 맞혔어요! 최고예요!':v.score?v.score+'개 맞혔어요!':'다시 보면 금방 외워요!')+
+ '<div class="results"><div class="flowFrom">'+miniCover(v.key)+'<span>'+shortBook(v.key)+', '+topic(v.key)+'</span></div><strong>'+v.max+'문제 중 '+v.score+'개 정답</strong><div role="img" aria-label="'+hits.map((h,i)=>(i+1)+'번 '+(h?'정답':'오답')).join(', ')+'">'+hits.map(h=>'<i class="'+(h?'hit':'')+'">'+paw+'</i>').join('')+'</div></div>'+
+ pair('풀이 다시 보기',more('DailyQuizHistoryScreen','퀴즈 기록'))+v.qs.map(([q,a,i,w],n)=>L('!reviewQ:'+n,hits[n]?'yes':'reset',safe(askOf(q)[1]),safe(w))).join('')+A('!useDoc:'+v.key,'교재에서 다시 보기','book')+B('!retry','다시 풀기','reset')
 }
-define('Level0Quiz','기초 퀴즈',4,quiz);
-define('DailyQuizScreen','오늘의 퀴즈',4,quiz);
+define('Level0Quiz','기초 퀴즈',4,quiz,quizMood);
+define('DailyQuizScreen','오늘의 퀴즈',4,quiz,quizMood);
 define('Level0QuizResult','기초 학습 결과',4,grade,'happy');
 define('QuizDone','퀴즈 결과',4,grade,'happy');
-define('DailyQuizHistoryScreen','퀴즈 기록',4,()=>pair('최근 퀴즈',more('!daily','오늘의 퀴즈'))+(state.attempts.filter(v=>v.finished).map(v=>L('!grade:'+v.id,'yes',details(v.key),unitLabel(v.key)+' · '+v.score+' / '+v.max+' 정답')).join('')||mini('EN_3','이번 수업의 첫 퀴즈',details(assigned()),'mint'))+B('!daily','새로 풀기'));
+define('DailyQuizHistoryScreen','퀴즈 기록',4,()=>pair('최근 퀴즈',more('!daily','오늘의 퀴즈'))+(state.attempts.filter(v=>v.finished).map(v=>bookRow('!grade:'+v.id,v.key,topic(v.key),shortBook(v.key)+', '+v.max+'문제 중 '+v.score+'개 정답')).join('')||mini('EN_3','이번 수업의 첫 퀴즈',details(assigned()),'mint'))+B('!daily','새로 풀기'));
 Object.assign(commands,{
  daily:()=>openQuiz(assigned()),topicQuiz:()=>openQuiz(lessonId()),
- pick:k=>{const v=currentTry(),i=state.quizIndex;if(!v||v.finished||v.answers[i]!=null)return;v.answers[i]=+k;refresh();$('stream').scrollTop=$('stream').scrollHeight},
+ pick:k=>{const v=currentTry(),i=state.quizIndex;if(!v||v.finished||v.answers[i]!=null)return;v.answers[i]=+k;turnFlow()},
  advance:()=>{const v=currentTry();if(v.answers[state.quizIndex]==null)return;
- if(state.quizIndex+1<v.max){state.quizIndex++;refresh();$('stream').scrollTop=0;return}
+ if(state.quizIndex+1<v.max){state.quizIndex++;turnFlow(1);return}
  if(!v.finished){v.score=v.qs.filter((q,i)=>v.answers[i]===q[2]).length;v.finished=true;Object.freeze(v.answers)}
  go(+v.key[2]===0?'Level0QuizResult':'QuizDone')},
  retry:()=>openQuiz(currentTry()?.key||assigned()),
  grade:id=>{state.quizId=+id;go('QuizDone')},
- reviewQ:i=>{let v=currentTry();const [q,a,j,w]=v.qs[i];sheet('풀이',big(q)+item('내 답',a[v.answers[i]])+item('정답',a[j])+P(w)+B('!close','확인'))}
+ reviewQ:i=>{let v=currentTry();const [q,a,j,w]=v.qs[i];sheet('풀이',big(q)+item('내 답',a[v.answers[i]]??'모르겠어요')+item('정답',a[j])+P(w)+B('!close','확인'))}
 });
 
 
@@ -2792,9 +3315,9 @@ function baseFace(){
  ];
  return data[state.lang][state.section===1?1:0][state.flip?1:0]
 }
-const lessonList=t=>pair('어떤 주제로 연습할까요?',more(t?'DialoguePracticeLanguage':'SpeakingPracticeLanguage',languages[state.lang]))+course.map((v,i)=>L('!drill:'+i,'book','Lv.'+i+' · '+v,courseDesc[state.lang][i])).join('');
+const lessonList=t=>pair('어떤 교재로 연습할까요?',more(t?'DialoguePracticeLanguage':'SpeakingPracticeLanguage',languages[state.lang]))+bookcase('drill');
 function startPractice(kind){
- return greet(kind?'단원에서 한 가지를 골라 대화를 만들어요.':'어떤 언어로 말해 볼까요?')+langPick(kind?'dialogLang':'speakLang')+L('DialogueHistory','cal','지난 대화 보기')
+ return greet(kind?'어떤 언어로 대화해 볼까요?':'어떤 언어로 말해 볼까요?')+langPick(kind?'dialogLang':'speakLang')+L('DialogueHistory','cal','지난 대화 보기')
 }
 define('SpeakingPracticeLanguage','말하기 언어',5,()=>startPractice(false),'wave');
 define('SpeakingPracticeList','말하기 주제',5,()=>lessonList(false));
@@ -2806,14 +3329,16 @@ define('SpeakingPracticeLevel345Result','토론 피드백',5,()=>spoken(true),'h
 define('DialoguePracticeLanguage','대화 연습 언어',5,()=>startPractice(true),'talk');
 define('DialoguePracticeChapter','대화할 단원',5,()=>lessonList(true));
 function thread(full){
- if(!unit())return noMaterial();
- return (full?mini('EN_3','다시 읽는 대화',nameOf()+' · '+curr(),'mint'):greet('오늘 배운 표현으로 답해 보세요.'))+`<div class="thread"><div>${unit()[0]}</div>${full?'<div class="mine">'+unit()[3]+'</div><div>'+unit()[5]+'</div>':''}</div>`+(full?stack(A('!take','답변을 내 노트에 담기'),B('DialogueCreate','다시 연습하기')):stack(choice('!answerChat',unit()[3]),B('!speechHint','한국어 힌트','hint')))+F('교재 기반 예시 대화예요. 실제 AI 호출은 없어요.')
+ const u=unit(),k=lessonId();if(!u)return noMaterial();
+ const rows=[[u[0],u[1]],[u[3],u[6]],[u[5],u[7]]];
+ return greet(full?'이렇게 이야기를 이어 갔어요.':'배운 표현으로 답해 보세요.')+pair(topic(k),btn('!translate',state.meaning?'뜻 숨기기':'뜻 보기','more'))+dialogueRows(full?rows:rows.slice(0,1),'코미')+
+ (full?stack(A('!take','답변을 내 노트에 담기','mark'),B('DialogueCreate','다시 연습하기','reset')):'<p class="tileLead">이렇게 답해 보세요.</p><div class="tiles">'+btn('!answerChat','<span lang="'+speech(k)+'">'+u[3]+'</span>'+icon('chev',17),'choice')+'</div>'+B('!speechHint','한국어 힌트','hint'))+F('교재 기반 예시 대화예요. 실제 AI 호출은 없어요.')
 }
 define('DialogueCreate','대화 만들기',5,()=>thread(false),'talk');
-define('DialogueHistory','대화 기록',5,()=>H('최근 연습')+(state.talks.map(k=>L('!replay:'+k,'talk',topic(k),bookName(k)+' · '+unitLabel(k))).join('')||P('대화를 마치면 이곳에서 다시 볼 수 있어요.'))+L('Pair','meet','짝에게 한 번 더 묻기','수업 전 준비한 질문')+A('DialoguePracticeLanguage','다른 대화 만들기','talk'));
+define('DialogueHistory','대화 기록',5,()=>H('최근 연습')+(state.talks.map(k=>bookRow('!replay:'+k,k,topic(k),shortBook(k)+', '+unitLabel(k).replace(' · ',' '))).join('')||P('대화를 마치면 이곳에서 다시 볼 수 있어요.'))+L('Pair','meet','짝에게 한 번 더 묻기','수업 전 준비한 질문')+A('DialoguePracticeLanguage','다른 대화 만들기','talk'));
 define('DialogueHistoryDetail','대화 다시 보기',5,()=>thread(true));
-define('GrammarCheck','문법 확인',5,()=>greet('동사 앞에 어떤 말이 있는지 살펴봐요.')+sentence('연습 예문','I used to played basketball.','예전에 농구를 하곤 했어요.')+stack(A('Correction','예문 교정 보기','pen'),B('GrammarCheckHistory','확인 기록'))+F('시안에서 검수한 예문만 다뤄요.'),'glasses');
-define('Correction','예문 교정',5,()=>help('used to 바로 뒤에는 동사원형을 써요.')+'<article class="paper"><p>I used to <del>played</del> <ins>play</ins> basketball.</p></article>'+P('다른 운동으로 바꿔서 말해 보세요.')+A('Warmup','코미랑 말해 보기','talk'));
+define('GrammarCheck','문법 확인',5,()=>greet('동사 앞의 말을 살펴봐요.')+sentence('연습 예문','I used to played basketball.','예전에 농구를 하곤 했어요.')+stack(A('Correction','예문 교정 보기','pen'),B('GrammarCheckHistory','확인 기록'))+F('시안에서 검수한 예문만 다뤄요.'),'glasses');
+define('Correction','예문 교정',5,()=>greet('used to 뒤에는 동사원형이 와요.')+'<article class="paper"><p>I used to <del>played</del> <ins>play</ins> basketball.</p></article>'+P('다른 운동으로 바꿔서 말해 보세요.')+A('!prep','코미랑 말해 보기','talk'));
 define('GrammarCheckHistory','문법 확인 기록',5,()=>mini('Komi','자주 헷갈리는 표현','확인한 표현을 대화에 써 봐요.')+L('Correction','yes','used to + 동사원형','12월 28일 · 영어')+L('Next','book','계획이 바뀌었을 때','응용 표현'));
 Object.assign(commands,{
  speakLang:k=>{selectBook(k+'-2-0');go('SpeakingPracticeList')},
@@ -2829,19 +3354,20 @@ Object.assign(commands,{
 let speechTimer;
 function speak(high){
  if(!unit())return noMaterial();
- const value=state.speech[lessonId()]||'';
- return bar(1,2)+pair(curr(),more('!speechHint','표현 힌트'))+P(high?unitLabel(lessonId()):nameOf())+
- sentence(unit()[2],unit()[0],unit()[1])+
- '<div class="speakLine">'+listenButton(unit()[3],'예시 듣기')+btn('!timer',icon('mic',19)+'<span id="seconds">20초 연습</span>','recBtn')+btn('!eraseSpeech',icon('erase',18)+'지우기')+'</div>'+
- F('소리 내어 말하는 시간만 재요. 녹음하거나 채점하지 않아요.')+
- '<label class="field">내 답변'+field('직접 쓰거나 아래 예문을 골라 보세요.',value,220)+'</label>'+
- stack(A('!speakFinish','답변 확인하기'),B('!demoVoice','예시 답변으로 연습하기'))
+ const u=unit(),k=lessonId(),value=state.speech[k]||'',n=playlist.indexOf(u[3]);
+ return paper('소리 내어 답해 볼까요?',k,
+ '<div class="flowCard ask"><strong><span lang="'+speech(k)+'">'+u[0]+'</span></strong><p>'+u[1]+'</p></div>'+
+ '<div class="hearing micRow">'+(n<0?'':btn('!listen:'+n,'<span>'+icon('speaker',28,2)+'</span>예시 듣기','hearBtn'))+
+ btn('!timer','<span><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/></svg>'+icon('mic',40,2)+'</span><b id="seconds">20초 말하기</b>','hearBtn micBtn')+
+ btn('!speechHint','<span>'+icon('lamp',28,2)+'</span>힌트','hearBtn hintBtn')+'</div>'+
+ '<label class="field sayField"><span>말한 문장을 적으면 예시와 나란히 보여 드려요.</span>'+field('여기에 적어 보세요.',value,220)+'</label>')+
+ '<div hidden>'+A('!speakFinish','답변 확인하기')+B('!demoVoice','예시만 보기')+'</div>'
 }
 function spoken(high){
  const u=unit();if(!u)return noMaterial();
  const written=state.speech[lessonId()];
- return bar(2,2)+greet(written?'내 문장과 예시를 비교해 봐요.':'예시 표현을 살펴봤어요.','joy')+
- (written?sentence('직접 쓴 답변',safe(written)):'')+sentence('교재 예시',u[3],u[2])+listenButton(u[3],'다시 듣기')+
+ return greet(written?'내 문장과 나란히 볼까요?':'교재에서는 이렇게 말해요.')+
+ '<div class="chat">'+(written?talker('나','<div class="bubble"><span><strong>'+safe(written)+'</strong></span></div>'):'')+talker('코미',bubble(u[3],u[6],lessonId(),true))+'</div>'+
  P(high?'이유를 한 가지 더 붙여서 다시 답해 보세요.':'예시에서 한 단어를 내 이야기로 바꿔 보세요.')+
  stack(A('!saveSpeech','내 노트에 담기','mark'),B(high?'SpeakingPracticeLevel345':'SpeakingPractice','한 번 더 연습하기','reset'))
 }
@@ -2849,14 +3375,14 @@ document.addEventListener('input',e=>{if(e.target.id==='input'&&['SpeakingPracti
 Object.assign(commands,{
  timer:()=>{
   const s=$('seconds');if(!s)return;
-  if(s.dataset.running){clearInterval(speechTimer);s.textContent='20초 연습';delete s.dataset.running;return}
-  stopVoice();let n=20;s.dataset.running='1';s.textContent='20초 · 중지';
+  const mic=s.closest('.micBtn'),stop=t=>{clearInterval(speechTimer);s.textContent=t;delete s.dataset.running;mic.classList.remove('on')};
+  if(s.dataset.running)return stop('20초 말하기');
+  stopVoice();let n=20;s.dataset.running='1';s.textContent='20초';mic.classList.add('on');$('say').textContent='듣고 있어요, 천천히 말해요.';pose('listen');
   speechTimer=setInterval(()=>{if(!s.isConnected)return clearInterval(speechTimer);
    if(document.hidden)return;
-   n--;s.textContent=n+'초 · 중지';if(!n){clearInterval(speechTimer);s.textContent='다시 연습';delete s.dataset.running;toast('시간이 끝났어요. 답변을 적어 볼까요?')}
+   n--;s.textContent=n+'초';if(n%4===0)pose('listen');if(!n){stop('다시 말하기');$('say').textContent='잘했어요! 적어 볼까요?';pose('happy')}
   },1000)
  },
- eraseSpeech:()=>{delete state.speech[lessonId()];refresh()},
  demoVoice:()=>{delete state.speech[lessonId()];go(state.level>2?'SpeakingPracticeLevel345Result':'SpeechDone')},
  speakFinish:()=>requireText(t=>{state.speech[lessonId()]=t;go(state.level>2?'SpeakingPracticeLevel345Result':'SpeechDone')}),
  saveSpeech:()=>{saveFav(lessonId(),state.speech[lessonId()]||unit()[3]);go('MyNote')}
@@ -2868,7 +3394,12 @@ function sketch(){
 function inkKey(){return lessonId()+'_'+state.paper}
 function redraw(){
  const pad=$('pad');if(!pad)return;
- pad.innerHTML=(state.drawing[inkKey()]||[]).map(l=>'<polyline stroke="'+l.color+'" fill="none" stroke-width="'+l.width+'" opacity="'+l.opacity+'"  stroke-linecap="round" stroke-linejoin="round" points="'+l.xy.join(' ')+'"/>').join('')
+ pad.innerHTML=inkOf(inkKey())
+}
+const inkOf=id=>(state.drawing[id]||[]).map(l=>'<polyline stroke="'+l.color+'" fill="none" stroke-width="'+l.width+'" opacity="'+l.opacity+'"  stroke-linecap="round" stroke-linejoin="round" points="'+l.xy.join(' ')+'"/>').join('');
+// 필기 목록은 제목 대신 실제로 쓴 종이를 작게 보여 준다.
+function leafThumb(action,key,i,title,d,on){
+ return btn(action,'<span class="thumb"><b>'+safe(leafList(key)[i]?.text||'')+'</b><svg viewBox="0 0 330 476" preserveAspectRatio="none" aria-hidden="true">'+inkOf(key+'_'+i)+'</svg></span><strong>'+title+'</strong><small>'+d+'</small>',on?'here':'')
 }
 function bindPad(){
  const pad=$('pad');redraw();let stroke,pointer;
@@ -2887,21 +3418,29 @@ function bindPad(){
 }
 
 function week(){
- const active=courseTeam().pair;
- return '<div class="growthRow">'+[...'월화수목금토일'].map((v,i)=>'<span>'+v+'<b class="'+(i===[0,1,5][active]+state.round*(active===2?1:2)?'today':[[0,2],[1,3],[5,6]][active].includes(i)?'learned':'')+'">'+[28,29,30,31,1,2,3][i]+'</b></span>').join('')+'</div>'
+ return '<div class="growthRow">'+[...'월화수목금토일'].map((v,i)=>'<span>'+v+'<b class="'+(i===today()?'today':onDay(i).length?'learned':'')+'">'+[28,29,30,31,1,2,3][i]+'</b></span>').join('')+'</div>'
 }
 function schedule(){
- return pair('12.28 ~ 1.3',more('Calendar','월간 진도'))+week()+[0,1].map(i=>L('!useDoc:'+assigned(i),state.round===i?'mark':'book',dateFor(i)+' · '+courseTeam().time,state.lessons[state.team+'_'+i]?.holiday?'휴강 · 복습만 가능':topic(assigned(i))+' · '+unitLabel(assigned(i)))).join('')
+ return pair('12.28 ~ 1.3',more('Calendar','월간 진도'))+week()+'<div class="classRows">'+[0,1,2,3,4,5,6].flatMap(j=>onDay(j).map(t=>{const r=roundOn(t,j),past=j<today()||j===today()&&afterHours();return past||slotMoment(t,r).holiday?'<div class="classRow rest">'+miniCover(lessonOf(t,r))+'<div><h2>'+'월화수목금토일'[j]+'요일 '+clock(t)+'</h2><p>'+shortClass(t)+', '+unitShort(lessonOf(t,r))+'</p></div><span>'+(past?'마쳤어요':'휴강')+'</span></div>':classRow(t,r,'월화수목금토일'[j]+'요일')})).join('')+'</div>'
 }
 define('Study','스터디',6,study);
-define('Schedule','스터디 일정',6,()=>schedule()+H('수업 관리')+(present()?L('!rsvp','yes',dateFor()+' 참석 여부',attendanceLabel()):F('종료되었거나 쉬는 수업은 참석 여부를 바꿀 수 없어요.'))+L('Exceptions','cal','휴강과 시험 안내')+L('Request','pen','요일 변경 · 복귀 · 연기')+L('!classPicker','meet','다른 스터디 예시',roster()));
+define('Schedule','스터디 일정',6,()=>schedule()+H('수업 관리')+L('Exceptions','cal','휴강과 시험 안내')+L('Request','pen','요일 변경 · 복귀 · 연기')+L('!classPicker','meet','다른 스터디 예시',enrolment()));
 define('Calendar','월간 진도표',6,()=>{
- const jan=courseTeam().pair===2,dual=jan?[2,3]:courseTeam().pair?[29,31]:[28,30],offset=jan?4:1;
- return big(jan?'2027년 1월':'2026년 12월')+P(roster())+'<div class="calendar">'+[...'월화수목금토일'].map(t=>'<b>'+t+'</b>').join('')+'<i></i>'.repeat(offset)+
- Array.from({length:31},(_,j)=>dual.includes(j+1)?btn('!useDoc:'+assigned(dual.indexOf(j+1)),j+1,'marked'):('<span class="'+([[0,2],[1,3],[5,6]][courseTeam().pair].includes((j+offset)%7)?'lessonDay':'')+'">'+(j+1)+'</span>')).join('')+'</div>'+F('색이 채워진 날짜를 누르면 지정된 교재가 열려요.')+schedule().replace(more('Calendar','월간 진도'),'')
+ const many=mine().length>1,jan=courseTeam().pair===2,dual=jan?[2,3]:courseTeam().pair?[29,31]:[28,30],offset=jan?4:1;
+ return big(jan?'2027년 1월':'2026년 12월')+P(enrolment())+'<div class="calendar">'+[...'월화수목금토일'].map(t=>'<b>'+t+'</b>').join('')+'<i></i>'.repeat(offset)+
+ Array.from({length:31},(_,j)=>dual.includes(j+1)?btn(many?'!dayBooks:'+dual.indexOf(j+1):'!useDoc:'+assigned(dual.indexOf(j+1)),j+1,'marked'):('<span class="'+([[0,2],[1,3],[5,6]][courseTeam().pair].includes((j+offset)%7)?'lessonDay':'')+'">'+(j+1)+'</span>')).join('')+'</div>'+F(many?'색이 채워진 날짜를 누르면 그날 들을 교재가 모두 나와요.':'색이 채워진 날짜를 누르면 지정된 교재가 열려요.')+schedule().replace(more('Calendar','월간 진도'),'')
 });
 define('Exceptions','휴강과 시험',6,()=>mini('Komi','쉬는 날엔 복습만 해요.','진도는 지점에서 정한 날짜를 따라가요.')+L('MyNote','mark','지난 문장 다시 보기')+H('레벨 테스트')+P('시험일에는 지점 공지에서 준비물과 시간을 확인하세요.')+L('Announcement','bell','지점 공지 확인')+B('!travel:holiday',moment().holiday?'휴강 예시 끝내기':'휴강일 홈 미리 보기'));
-define('Pair','짝에게 물어보기',6,()=>sentence('첫 질문',taskDoc()[0],taskDoc()[1])+listenButton(taskDoc()[0],'첫 질문 듣기')+sentence('대답을 들은 뒤',taskDoc()[5],'상대가 한 말에서 궁금한 걸 한 가지 물어보세요.')+stack(A('!used',moment().asked?'사용 기록 취소':'짝에게 물어봤어요','yes'),B('!openNote','교재 노트 열기','pen'))+F('나만 보는 기록이에요. 순위에는 반영하지 않아요.')+B('!travel:after','수업 후 홈 미리 보기'));
+// 스터디가 둘이면 어느 수업 이야기인지 위에서 바꿔 본다.
+const classSwitch=(list=mine())=>list.length<2?'':'<div class="askClass" role="group" aria-label="수업 고르기">'+list.map(t=>selectTab('!askIn:'+t,hourOf(t)+' '+shortBook(teams[t].book),t===state.team)).join('')+'</div>';
+// 수업 중에 꺼내 보는 화면. 멀리서도 읽히게 한 장에 한 질문만 크게 둔다.
+define('Pair','짝에게 물어보기',6,()=>{
+ const u=taskDoc(),lang=['en','ja','zh-Hans'][assigned()[0]];
+ const card=(when,q,d,i)=>'<article class="askCard ask'+i+'"><b>'+when+'</b><strong lang="'+lang+'">'+q+'</strong><p>'+d+'</p>'+listenButton(q)+'</article>';
+ return classSwitch(todays())+
+ '<div class="shelfArea"><div class="swipe askCards">'+card('먼저 물어봐요',u[0],u[1],0)+card('대답을 들은 뒤엔',u[5],u[7],1)+'</div>'+dotStrip(2)+'</div>'+
+ btn('!travel:after','수업이 끝난 뒤 홈 보기','linkbtn')
+});
 define('StudyBookMode','교재와 내 필기',6,inkSurface);
 function memo(){
  const n=state.drafts[lessonId()]||state.notes[lessonId()]||['','',''];
@@ -2911,11 +3450,36 @@ function memo(){
  (lessonId()===assigned()&&!showGuard('Share')?L('!memoShare','meet','팀에 나눌 한 줄 고르기'):'')
 }
 define('Memo','마무리 3줄',6,memo);
-define('StudyInkHistory','필기 기록',6,()=>pair('작성한 교재',more('MyNote','내 노트'))+(Object.keys(state.drawing).filter(k=>state.drawing[k].length).map(k=>L('!canvas:'+k,'pen',details(k.split('_')[0]),(Number(k.split('_')[1])+1)+'쪽'+' · '+state.drawing[k].length+'획')).join('')||mini('Komi','첫 필기를 남겨 봐요.','교재 위에 펜으로 쓸 수 있어요.'))+B('!openNote','오늘 교재에서 직접 쓰기'));
+define('StudyInkHistory','필기 기록',6,()=>{
+ const list=Object.keys(state.drawing).filter(k=>state.drawing[k].length);
+ return pair('작성한 교재',more('MyNote','내 노트'))+(list.length?'<div class="leaves">'+list.map(id=>{const [k,i]=id.split('_');return leafThumb('!canvas:'+id,k,+i,topic(k),shortBook(k)+', '+(+i+1)+'쪽')}).join('')+'</div>':mini('Komi','첫 필기를 남겨 봐요.','교재 위에 펜으로 쓸 수 있어요.'))+B('!openNote','오늘 교재에서 직접 쓰기','pen')
+});
 define('MyNote','내 노트',6,notes);
+// 저장한 표현을 한 장씩 떠올린다. 다시 볼 카드는 맨 뒤로 가서 한 번 더 나온다.
+function dealCards(){
+ const ids=Object.keys(state.fav),c=state.cards;
+ if(!c?.left.length||c.left.some(i=>!state.fav[i]))state.cards={left:ids,total:ids.length,open:false}
+}
+function cardFace(v){
+ const u=docs[v.key],at=[0,3,5].findIndex(i=>u[i]===v.t);
+ return at>=0?['이 말을 '+languages[v.key[0]]+'로 하면?',u[[1,6,7][at]],v.t]:v.t===u[2]?['이 말에 쓰는 표현은?',u[6],u[3]]:['내가 남긴 말, 기억나요?',topic(v.key)+' 단원에서 남긴 문장','']
+}
 define('NoteReview','내 표현 복습',4,()=>{
- const list=Object.values(state.fav),v=list[state.pinned%list.length];
- return !v?B('!current','표현 저장하러 가기'):bar(state.pinned%list.length+1,list.length)+P(details(v.key))+btn('!mix','<span>표현 카드</span><strong>'+safe(state.flip?v.t:docs[v.key][1])+'</strong><small>'+icon('reset',15)+'눌러서 뒤집기</small>','flipcard')+stack(A('!another','다음 카드','arrow'),B('!useDoc:'+v.key,'교재에서 다시 보기'))
+ const c=state.cards,v=state.fav[c?.left[0]];
+ if(!v)return greet('교재에서 표현을 담아 보세요!')+A('!current','교재에서 고르기','book');
+ const [ask,front,sound]=cardFace(v);
+ return paper(c.open?'맞아요, 이 말이에요!':ask,v.key,c.open?
+  '<div class="flowCard"><strong lang="'+speech(v.key)+'"><em>'+safe(v.t)+'</em></strong><p>'+(sound&&sound!==v.t?safe(sound)+'<br>':'')+front+'</p></div>'+hearing(sound)+btn('!useDoc:'+v.key,'교재에서 보기','linkbtn'):
+  btn('!cardOpen','<strong>'+front+'</strong><small>'+icon('reset',16)+'눌러서 뒤집기</small>','wordCard'))
+},()=>state.cards?.open?'happy':'listen');
+const cardDock=()=>state.cards.open?B('!cardAgain','다시 볼래요')+A('!cardKnow','기억났어요'):A('!cardOpen','정답 보기');
+Object.assign(commands,{
+ cardOpen:()=>{if(state.cards.open)return;state.cards.open=true;turnFlow()},
+ cardAgain:()=>{const c=state.cards;c.left.push(c.left.shift());c.open=false;turnFlow(1)},
+ cardKnow:()=>{
+  const c=state.cards;c.left.shift();c.open=false;if(c.left.length)return turnFlow(1);
+  state.cards=null;restore();toast('저장한 표현을 모두 떠올렸어요.')
+ }
 });
 function saveMemo(){
  const a=[0,1,2].map(i=>$('memo'+i).value.trim());
@@ -2926,6 +3490,8 @@ document.addEventListener('input',e=>{
  if(screenKey==='Memo'&&e.target.id.startsWith('memo'))state.drafts[lessonId()]=[0,1,2].map(i=>$('memo'+i).value);
 });
 Object.assign(commands,{
+ askIn:t=>{state.team=+t;selectBook(assigned());display(screenKey==='BoardEnd'?'Board':screenKey,'',$('stream').scrollTop)},
+ dayBooks:r=>sheet(dateFor(+r),mine().map(t=>{const k=lessonOf(t,+r);return bookRow('!useDoc:'+k,k,topic(k),clock(t)+', '+shortBook(k))}).join('')),
  used:()=>{moment().asked=!moment().asked;refresh();toast(moment().asked?'내 기록에 남겼어요.':'표시를 지웠어요.')},
  ink:k=>{state.ink=k;refresh()},undo:()=>{state.drawing[inkKey()]?.pop();redraw()},
  nib:()=>sheet('펜 굵기',opts(['!width:2','가늘게'],['!width:4','보통'],['!width:7','굵게'])),
@@ -2935,7 +3501,7 @@ Object.assign(commands,{
  line:k=>{state.staged=state.notes[lessonId()][k];state.fromKey=lessonId();go('ChooseLine')},
  visitNote:k=>studyAt(k,'Memo'),canvas:k=>{const [key,i]=k.split('_');selectBook(key);state.paper=+i;go('StudyBookMode')},
  fav:i=>{const v=state.fav[i];if(v)sheet('저장한 문장',sentence(details(v.key),safe(v.t))+stack(A('!useDoc:'+v.key,'교재 보기'),B('!delFav:'+i,'책갈피에서 빼기')))},
- delFav:i=>{delete state.fav[i];refresh()},another:()=>{state.pinned++;state.flip=false;refresh()}
+ delFav:i=>{delete state.fav[i];refresh()}
 });
 
 
@@ -2943,10 +3509,9 @@ const threadQuestion=()=>taskDoc()[moment().question?5:0];
 const sharedNow=()=>moment().answers[moment().question]||'';
 function board(){
  const m=moment(),demo=assigned()==='0-2-0'&&!m.question;
- return pair(branchLabel()+' · '+courseTeam().room,more('Leader','리더 보기'))+sentence('리더가 고른 질문',threadQuestion(),dateFor()+' · 종료 시 닫혀요.')+
+ return classSwitch()+pair(branchLabel()+' '+courseTeam().room,more('Leader','리더 보기'))+sentence('리더가 고른 질문',threadQuestion(),dateFor()+' · 종료 시 닫혀요.')+
  pair('우리 팀의 한 줄',more('!closeMeeting','회차 종료'))+
- (demo?'<div class="stickyNotes"><article><b>유진</b>I used to play tennis.</article><article><b>민재</b>I used to play chess.</article></div>':'')+
- (sharedNow()?'<div class="thread"><small>'+displayName()+' · 나</small><div class="mine">'+safe(sharedNow())+'</div></div>':demo?'':P('첫 한 줄을 남겨 보세요.'))+
+ (demo||sharedNow()?'<div class="stickyNotes">'+(demo?'<article><b>유진</b>I used to play tennis.</article><article><b>민재</b>I used to play chess.</article>':'')+(sharedNow()?'<article class="myNote"><b>'+displayName()+', 나</b>'+safe(sharedNow())+'</article>':'')+'</div>':P('첫 한 줄을 남겨 보세요.'))+
  stack(A(sharedNow()?'!unshare':'Share',sharedNow()?'내 문장 공유 거두기':'내 문장 한 줄 나누기','pen'),B('MyNote','개인 노트 열기'))+F('같은 질문에 각자 한 줄을 붙이는 예시예요. 다른 회원에게 전달되지 않아요.')
 }
 define('Board','함께 쓰는 한 줄 노트',6,board);
@@ -2961,7 +3526,7 @@ define('Share','한 줄 미리 보기',6,()=>P('팀에 보낼 한 문장만 적�
  (state.shareSource&&state.shareSource!==assigned()?help('다른 교재의 문장이에요. 아래 공유 대상을 확인하세요.'):'')+item('공유 대상',roster())+item('모임',dateFor()+' · '+courseTeam().room)+item('공유 기간','이 수업이 끝날 때까지')+
  sentence('함께 답할 질문',threadQuestion())+pair('보낼 한 줄',more('SelectShare','내 메모에서 고르기'))+
  field('여기에 직접 입력해도 돼요.',state.pickedLine||'',140)+stack(A('!share','이 한 줄만 팀에 공유하기','meet'),B('!leaveShare','공유 취소'))+F('공유 예시예요. 원본 노트나 손글씨는 팀에 보이지 않아요.'));
-define('BoardEnd','팀 노트 안내',6,()=>!showGuard('Board')?mini('Komi','종료 화면 미리 보기','수업이 끝나면 팀 문장이 닫히고 내 필기는 남아요.')+A('Board','팀 노트 보기'):mini('Komi',moment().closed?'이 회차의 공유가 끝났어요.':'이번 수업의 노트가 닫혀 있어요.',moment().closed?'함께 쓴 문장은 닫히고 내 필기만 남았어요.':moment().holiday?'오늘은 휴강일이에요.':'불참으로 표시한 수업이에요.')+stack(A(moment().closed?'!travel:after':'Schedule',moment().closed?'수업 후 공부방으로':'일정 확인하기'),B('MyNote','개인 노트 보기')));
+define('BoardEnd','팀 노트 안내',6,()=>classSwitch()+(!showGuard('Board')?mini('Komi','종료 화면 미리 보기','수업이 끝나면 팀 문장이 닫히고 내 필기는 남아요.')+A('Board','팀 노트 보기'):mini('Komi',moment().closed?'이 회차의 공유가 끝났어요.':'이번 수업의 노트가 닫혀 있어요.',moment().closed?'함께 쓴 문장은 닫히고 내 필기만 남았어요.':moment().holiday?'오늘은 휴강일이에요.':'불참으로 표시한 수업이에요.')+stack(A(moment().closed?'!travel:after':'Schedule',moment().closed?'수업 후 공부방으로':'일정 확인하기'),B('MyNote','개인 노트 보기'))));
 define('Leader','리더의 수업 준비',6,()=>P('리더로 볼 때의 화면이에요.')+item('리딩 일정',dateFor()+' · '+courseTeam().time)+item('수업 장소',branchLabel()+' · '+courseTeam().room)+H('함께 답할 질문')+
  [taskDoc()[0],taskDoc()[5]].map((v,i)=>L('!lead:'+i,moment().question===i?'yes':'bubble',v,moment().question===i?'선택한 질문':'')).join('')+P('질문마다 팀 답변이 따로 모여요. 개인 필기는 보이지 않아요.')+B('Board','스터디생으로 보기')+B('!closeMeeting','공유 종료 시연'));
 Object.assign(commands,{
@@ -2976,25 +3541,25 @@ Object.assign(commands,{
  unshare:()=>{delete moment().answers[moment().question];refresh();toast('공유한 문장을 거뒀어요.')},
  lead:k=>{if(!showGuard('Leader'))moment().question=+k;openTab('Board')},
  closeMeeting:()=>sheet('이 회차의 공유를 끝낼까요?',P('팀의 한 줄은 이 회차에서 다시 열 수 없어요. 내 필기는 남아요.')+stack(A('!end','공유 종료하기'),B('!close','취소'))),
- end:()=>{endBoard();state.scene='after';state.pickedLine='';openTab('BoardEnd')}
+ end:()=>{endBoard();if(todays().every(t=>slotMoment(t).closed))state.scene='after';state.pickedLine='';openTab('BoardEnd')}
 });
 
-function leafList(){
- return [{label:'오늘의 표현',text:unit()?.[0]||''},{label:'내 예문',text:unit()?.[3]||''},...(state.leaves[lessonId()]||[])]
+function leafList(k=lessonId()){
+ const u=docs[k];return [{label:'오늘의 표현',text:u?.[0]||''},{label:'내 예문',text:u?.[3]||''},...(state.leaves[k]||[])]
 }
 function leafData(){return leafList()[state.paper]||leafList()[0]}
 function moveSheet(){
  const n=state.paper;
  return '<div class="turn">'+btn('!pageShift:-1',icon('back',18),'','이전 쪽')+'<small>나만 보는 필기 · '+(n+1)+'쪽</small>'+btn('!pageShift:1',icon('chev',19),'','다음 쪽')+'</div>'
 }
-define('Notebook','필기 페이지',6,()=>P(details(lessonId()))+leafList().map((v,i)=>L('!leaf:'+i,i===state.paper?'yes':'paper',(i+1)+'쪽 · '+v.label,v.text||'빈 페이지')).join('')+stack(A('!insert','교재 자료 가져오기','book'),B('!addLeaf:empty','빈 페이지 추가하기','plus')));
+define('Notebook','필기 페이지',6,()=>lessonTop('')+'<div class="leaves">'+leafList().map((v,i)=>leafThumb('!leaf:'+i,lessonId(),i,(i+1)+'쪽',v.label,i===state.paper)).join('')+btn('!addLeaf:empty','<span class="thumb blankLeaf">'+icon('plus',26)+'</span><strong>새 쪽</strong><small>빈 종이</small>')+'</div>'+A('!insert','교재 자료 가져오기','book'));
 function paperOptions(){
  sheet('내 필기에 삽입',P('다른 단원에서 자료를 가져와도 지금 작성 중인 노트는 유지돼요.')+
  L('!addLeaf:empty','plus','빈 페이지')+L('!addLeaf:pattern','mark','패턴과 예문',unit()?.[2])+
  L('!addLeaf:talk','talk','질문과 답변',curr())+L('TextbookPicker','book','다른 교재의 질문 가져오기')+F('시안에서 만든 쪽과 손글씨는 이 창을 새로고침하면 사라져요.'))
 }
 define('TextbookPicker','교재 자료 선택',6,()=>pair('등록 수업과 내 교재',more('Notebook','현재 노트'))+
- Object.entries(docs).filter(([k])=>state.shelf.includes(k.slice(0,3))||k===assigned()).map(([k,u])=>L('!insertFrom:'+k,'plus',details(k),u[0])).join('')+F('선택한 문장을 필기할 수 있는 새 페이지로 추가해요.'));
+ Object.entries(docs).filter(([k])=>state.shelf.includes(k.slice(0,3))||k===assigned()).map(([k,u])=>bookRow('!insertFrom:'+k,k,topic(k),u[0])).join('')+F('선택한 문장을 필기할 수 있는 새 페이지로 추가해요.'));
 function insertPage(label,text){
  (state.leaves[lessonId()]??=[]).push({label,text});state.paper=leafList().length-1;
  if(screenKey==='StudyBookMode')refresh();else go('StudyBookMode');
@@ -3002,7 +3567,7 @@ function insertPage(label,text){
 }
 Object.assign(commands,{
  insert:paperOptions,
- insertFrom:k=>insertPage(bookName(k)+' · '+topic(k),docs[k][0]),
+ insertFrom:k=>insertPage(details(k),docs[k][0]),
  addLeaf:type=>type==='empty'?insertPage('빈 페이지',''):type==='pattern'?insertPage(unit()[2],unit()[3]):insertPage('대화문',unit()[0]+'　'+unit()[3]),
  leaf:i=>{state.paper=+i;go('StudyBookMode')},
  pageShift:step=>{const i=state.paper+Number(step);if(i<0)return toast('첫 페이지예요.');if(i>=leafList().length)return paperOptions();state.paper=i;refresh()}
@@ -3026,20 +3591,26 @@ const outings=[
 const outing=()=>outings[state.eventId];
 const reserved=e=>state.booked.includes(e.id);
 const spaceLeft=e=>(e.id===1&&siteName(e)===branches[2]?2:e.left)-Number(reserved(e));
-const whenEvent=e=>e.date+' ('+e.day+') '+e.time;
+const dayTime=e=>e.day+'요일 '+e.time;
+const whenEvent=e=>e.date.replace('. ','월 ')+'일 '+dayTime(e);
+// 코미 책상의 달력과 같은 모양. 목록을 훑을 때 날짜가 먼저 보인다.
+const dayStamp=e=>{const [m,d]=e.date.split('. ');return '<span class="dayStamp'+(e.past?' gone':'')+'" aria-hidden="true"><small>'+m+'월</small><b>'+d+'</b><i>'+e.day+'</i></span>'};
+const eventDay=e=>31+parseInt(e.date.split('.')[1],10);
+const eventLabel=e=>[e.title,whenEvent(e),state.orders[e.id]?.branch||e.branch,eventPrice(e),bookingStatus(e)].join(', ');
 function bookingStatus(e){
  if(e.past)return '종료';
  if(reserved(e))return '예약 완료';
  return e.left?e.left+'자리 남음':'마감';
 }
 function eventImage(e){
- return `<span class="eventPic">${photo(e.pic,e.title)}<span class="availability${reserved(e)?' booked':''}">${bookingStatus(e)}</span></span>`
+ return `<span class="eventPic">${photo(e.pic,e.title)}${dayStamp(e)}<span class="availability${reserved(e)?' booked':''}">${bookingStatus(e)}</span></span>`
 }
 function eventTile(e){
- return btn('!outing:'+e.id,eventImage(e)+'<strong>'+e.title+'</strong><span class="evDate">'+whenEvent(e)+'</span><span class="evMeta">'+e.branch+'<i>·</i>'+eventPrice(e)+'</span>','eventTile')
+ return btn('!outing:'+e.id,eventImage(e)+'<strong>'+e.title+'</strong><span class="evDate">'+dayTime(e)+'</span><span class="evMeta">'+e.branch+', '+eventPrice(e)+'</span>','eventTile',eventLabel(e))
 }
 function eventRow(e){
- return btn('!outing:'+e.id,photo(e.pic,e.title)+'<span class="evInfo"><small>'+(state.orders[e.id]?.branch||e.branch)+' · '+eventKinds[e.category]+'</small><strong>'+e.title+'</strong><span>'+whenEvent(e)+'</span><span><b>'+eventPrice(e)+'</b> · '+bookingStatus(e)+'</span></span>'+icon('chev',16),'eventRow')
+ const few=!e.past&&!reserved(e)&&e.left&&e.left<3;
+ return btn('!outing:'+e.id,dayStamp(e)+'<span class="evInfo"><small>'+eventKinds[e.category]+'</small><strong>'+e.title+'</strong><span>'+dayTime(e)+', '+(state.orders[e.id]?.branch||e.branch)+'</span><span><b>'+eventPrice(e)+'</b>, <i'+(few?' class="few"':'')+'>'+bookingStatus(e)+'</i></span></span>'+photo(e.pic,e.title),'eventRow',eventLabel(e))
 }
 function selectTab(action,label,current){
  return `<button type="button" data-action="${action}" aria-pressed="${current}">${label}</button>`
@@ -3065,18 +3636,31 @@ function eventList(){
 function blank(text,act,label){return '<div class="quietEmpty">'+P(text)+B(act,label)+'</div>'}
 function reservedList(){
  if(!state.booked.length)return blank(state.cancelledId!==null?'예약을 취소했어요.':'아직 예약한 이벤트가 없어요.','!events:0','전체 이벤트 보기');
- return H('참여 예정 '+state.booked.length+'건')+state.booked.map(id=>'<div class="evBooked">'+eventRow(outings[id])+item('예약 지점',state.orders[id].branch)+(outings[id].cost==='무료'?'':B('!payInfo:'+id,'입금 안내 다시 보기'))+B('!cancel:'+id,'예약 취소')+'</div>').join('')+quietNote
+ return H('참여 예정 '+state.booked.length+'건')+state.booked.map(id=>{
+  const e=outings[id],free=e.cost==='무료';
+  return passCard(e,passRow('참가비',eventPrice(e))+'<div class="passActs">'+(free?'':btn('!payInfo:'+id,'입금 안내'))+btn('!outing:'+id,'이벤트 보기')+btn('!cancel:'+id,'예약 취소')+'</div>',true)
+ }).join('')+quietNote
+}
+// 예약은 입장권 한 장으로 본다. 위에는 언제 어디서, 절취선 아래에는 참가비가 있다.
+const passRow=(t,v)=>'<div class="passRow"><span>'+t+'</span><strong>'+v+'</strong></div>';
+function passCard(e,foot,done){
+ const left=eventDay(e)-sampleToday();
+ return '<article class="pass"><div class="passPic">'+photo(e.pic,e.title)+(done?'<span class="pawSeal">'+paw+'예약 완료</span>':'')+'</div><div class="passMain">'+dayStamp(e)+'<div><strong>'+e.title+'</strong><p>'+whenEvent(e)+'</p><p>'+siteName(e)+' 라운지, 1명'+(done&&left>0?', '+left+'일 남았어요':'')+'</p></div></div><div class="passFoot">'+foot+'</div></article>'
+}
+const fact=(ic,t,d='',side='')=>'<div class="fact"><span class="symbol '+ic+'">'+icon(ic,20)+'</span><div><strong>'+t+'</strong>'+d+'</div>'+side+'</div>';
+function seats(e){
+ const taken=e.limit-spaceLeft(e);
+ return fact('meet',e.past||taken===e.limit?e.limit+'명이 함께'+(e.past?'했어요':'해요'):e.limit+'명 중 '+taken+'명이 함께해요','<div class="seats" aria-hidden="true">'+Array.from({length:e.limit},(_,i)=>'<i'+(i<taken?' class="on"':'')+'></i>').join('')+'</div>')
 }
 define('Events','이벤트',7,eventList);
 define('EventsSubDetail','이벤트 상세',7,()=>{
- const e=outing();
- return '<div class="evDetail">'+eventImage(e)+
- '<div class="eventKind">'+eventKinds[e.category]+' · '+e.branch+'</div>'+big(e.title)+P(e.desc)+'</div>'+
- item('날짜와 시간',whenEvent(e))+eventPlace(e)+priceInfo(e)+item('참여 인원',(e.limit-spaceLeft(e))+' / '+e.limit+'명')+
- (reserved(e)?stack(A('MyEventScreen','예약 내역 확인','yes'),B('!cancel:'+e.id,'예약 취소')):e.past||!e.left?B('!events:0','다른 이벤트 둘러보기'):A('!reserveStart','예약하기','cal'))+quietNote
+ const e=outing(),price=eventPrice(e),left=eventDay(e)-sampleToday();
+ return '<div class="evDetail">'+eventImage(e)+'<div class="evPaper"><div class="eventKind">'+eventKinds[e.category]+'</div>'+big(e.title)+P(e.desc)+'</div></div>'+
+ '<div class="facts">'+fact('cal',whenEvent(e),e.past?'':'<small>'+left+'일 뒤에 만나요</small>')+eventPlace(e)+fact('paper',priceText(e),e.cost!==price?'<small>12월 28일 밤 11시 59분까지 할인해요</small>':'')+seats(e)+'</div>'+
+ (reserved(e)?stack(A('MyEventScreen','예약 내역 확인','yes'),B('!cancel:'+e.id,'예약 취소')):e.past||!e.left?B('!events:0','다른 이벤트 둘러보기'):A('!reserveStart',price==='무료'?'무료로 예약하기':price+'에 예약하기','cal'))+quietNote
 });
 define('Reserve','예약 확인',7,()=>{
- const e=outing();return big(e.title)+item('일정',whenEvent(e))+item('예약 지점',siteName(e))+priceInfo(e)+item('인원','1명')+P('행사 시작까지 7일 이하가 남으면 앱에서 취소할 수 없어요.')+stack(A('!reserve','예약 확정하기'),B('!back','돌아가기'))+quietNote
+ const e=outing();return big('이대로 예약할까요?')+passCard(e,passRow('참가비',priceText(e)))+P(cancelNote(e))+A('!reserve','예약 확정하기')+quietNote
 });
 define('MyEventScreen','예약한 이벤트',7,reservedList);
 Object.assign(commands,{
@@ -3103,7 +3687,7 @@ Object.assign(commands,{
  cancel:id=>{
   const e=outings[+id];if(!e||!reserved(e))return;
   if(!cancelOpen(e))return sheet('예약 취소 기한이 지났어요',P('행사까지 7일 이하가 남았어요. 예약한 지점에 문의해 주세요.')+B('!close','확인'));
-  sheet('예약을 취소할까요?',big(e.title)+P(whenEvent(e))+stack(A('!remove:'+id,'예약 취소하기'),B('!close','예약 유지'))+quietNote)
+  sheet('예약을 취소할까요?',big(e.title)+P(whenEvent(e)+', '+siteName(e))+stack(A('!remove:'+id,'예약 취소하기'),B('!close','예약 유지'))+quietNote)
  },
  remove:id=>{
   if(!state.booked.includes(+id)||!cancelOpen(outings[+id]))return;delete state.orders[+id];
@@ -3115,7 +3699,8 @@ Object.assign(commands,{
 const sampleIdea={name:'일요일, 함께 걷는 한강',photo:4,place:'여의도 한강공원 입구',date:'2027-01-24T13:00',limit:'12',fee:'',branch:0,kind:1,note:'산책하며 대화를 나누고 마음에 드는 풍경을 사진에 담아요.'};
 const ideaOptions=(values,pick)=>values.map((v,i)=>'<option value="'+i+'"'+(i===pick?' selected':'')+'>'+v+'</option>').join('');
 const idea=()=>state.ideas[state.ideaId]||sampleIdea;
-function ideaWhen(v){const [d,t]=v.date.split('T');return d.split('-').slice(1).join('. ')+' · '+t}
+function ideaWhen(v){const [d,t]=v.date.split('T'),[,m,day]=d.split('-'),[h,n]=t.split(':').map(Number);return +m+'월 '+ +day+'일 '+(h<12?'오전 ':'오후 ')+((h+11)%12+1)+'시'+(n?' '+n+'분':'')}
+const ideaRow=(a,pic,t,d,tag,tone)=>btn(a,photo(pic,'')+'<span class="evInfo"><strong>'+t+'</strong><span>'+d+'</span></span><b class="stateTag '+tone+'">'+tag+'</b>','eventRow ideaRow');
 define('EventRequestCreate','이벤트 제안하기',7,()=>`
  <div class="proposal">
   <label>이벤트 이름<input id="evName" maxlength="50" value="${sampleIdea.name}"></label>
@@ -3129,7 +3714,7 @@ define('EventRequestCreate','이벤트 제안하기',7,()=>`
  </div>${A('!idea','제안하기','paper')+quietNote}`);
 document.addEventListener('input',e=>{if(e.target.id==='evFee')$('deposit').hidden=!(+e.target.value>0)});
 define('EventRequestSubmitted','이벤트 제안 완료',7,()=>medal('EN_5','제안을 남겼어요.',safe(idea().name))+stack(A('MyEventRequests','내 제안 보기'),B('!events:0','이벤트로 돌아가기'))+quietNote);
-define('MyEventRequests','내가 제안한 이벤트',7,()=>pair('검토 대기',more('EventRequestCreate','새 제안'))+(state.ideas.length?state.ideas:[sampleIdea]).map((v,i)=>L('!proposal:'+i,'paper',safe(v.name),branches[v.branch]+' · '+ideaWhen(v))).join('')+L('ReturnedIdea','paper','북클럽 모임 · 보완 요청','일정이 겹쳐요. 날짜를 다시 확인해 주세요.')+quietNote);
+define('MyEventRequests','내가 제안한 이벤트',7,()=>pair('내 제안',more('EventRequestCreate','새 제안'))+(state.ideas.length?state.ideas:[sampleIdea]).map((v,i)=>ideaRow('!proposal:'+i,v.photo,safe(v.name),branches[v.branch]+', '+ideaWhen(v),'검토 중','wait')).join('')+ideaRow('ReturnedIdea',2,'북클럽 모임','일정이 겹쳐요. 날짜를 다시 확인해 주세요.','보완 요청','fix')+quietNote);
 define('EventRequestDetail','제안 내용',7,()=>{
  const v=idea();return photo(v.photo,'제안 대표 사진')+big(safe(v.name))+P(safe(v.note))+item('상태','검토 대기')+item('카테고리',eventKinds[v.kind])+item('지점',branches[v.branch])+item('장소',safe(v.place))+item('일시',ideaWhen(v))+item('참가비',+v.fee?Number(v.fee).toLocaleString('ko-KR')+'원':'무료')+item('정원',v.limit?v.limit+'명':'제한 없음')+quietNote
 });
@@ -3145,23 +3730,27 @@ Object.assign(commands,{
  proposal:i=>{state.ideaId=+i;go('EventRequestDetail')}
 });
 
-const sampleToday=()=>[28,29,33][state.team===3?0:state.team]+[2,2,1][courseTeam().pair]*state.round;
+const sampleToday=()=>[28,29,33][courseTeam().pair]+[2,2,1][courseTeam().pair]*state.round;
 const eventPrice=e=>state.orders[e.id]?.price||(e.id===1&&sampleToday()<=28?'12,000원':e.cost);
-function priceInfo(e){return e.cost!==eventPrice(e)?item('참가비','<s>'+e.cost+'</s>　'+eventPrice(e))+F('얼리버드 · 12월 28일 밤 11시 59분까지 적용해요.'):item('참가비',eventPrice(e))}
+function cancelNote(e){
+ if(!cancelOpen(e))return '7일 안에 열리는 이벤트예요. 예약한 뒤에는 앱에서 취소할 수 없어요.';
+ const d=eventDay(e)-7;return (d>31?'1월 '+(d-31):'12월 '+d)+'일 '+e.time+' 전까지 앱에서 취소할 수 있어요.'
+}
+const priceText=e=>(e.cost!==eventPrice(e)?'<s>'+e.cost+'</s>　':'')+eventPrice(e);
 const siteName=e=>state.orders[e.id]?.branch||(e.id===1&&state.site===2?branches[2]:e.branch);
 function eventPlace(e){
- if(e.id!==1||reserved(e))return item('장소',siteName(e)+' 라운지');
- return pair('참여 지점',more('!sites','선택하기'))+P(siteName(e)+' · '+spaceLeft(e)+'자리 남음')
+ const name=siteName(e)+' 라운지';
+ if(e.id!==1||reserved(e))return fact('pin',name,'<small>'+branchAreas[branches.indexOf(siteName(e))]+'</small>');
+ return fact('pin',name,'<small>'+spaceLeft(e)+'자리 남았어요</small>',more('!sites','지점 바꾸기'))
 }
 function cancelOpen(e){
- const eventDay=31+parseInt(e.date.split('.')[1],10);
  const hours=[14,11,13,19,8,10][e.id];
  const currentHour=state.scene==='after'?21.5:18.5;
- return (eventDay-sampleToday())*24+hours-currentHour>168
+ return (eventDay(e)-sampleToday())*24+hours-currentHour>168
 }
 define('Deposit','예약과 입금 안내',7,()=>{
  const e=outing(),order=state.orders[e.id];if(!order)return mini('Komi','유료 예약 예시','브런치 클럽을 예약하면 입금 안내가 열려요.')+B('!outing:1','이벤트 열기');
- return mini('level_tree','예약했어요.',e.title,'mint')+item('예약 지점',order.branch)+item('입금 금액',order.price)+item('입금처','시안용 가상 계좌')+P('입금 정보는 예약한 이벤트에서 다시 볼 수 있어요.')+F('실제 입금이나 예약은 이루어지지 않아요.')+A('MyEventScreen','예약 내역 확인')
+ return passCard(e,passRow('입금 금액',order.price)+passRow('입금처','시안용 가상 계좌'),true)+P('입금 정보는 예약한 이벤트에서 언제든 다시 볼 수 있어요.')+F('실제 입금이나 예약은 이루어지지 않아요.')+A('MyEventScreen','예약 내역 확인')
 });
 define('ReturnedIdea','제안 보완 요청',7,()=>H('북클럽 모임')+item('상태','반려')+P('목요일은 같은 공간에 다른 모임이 있어요. 시간을 조정해 다시 제안해 주세요.')+B('EventRequestCreate','새 제안 작성하기'));
 Object.assign(commands,{
@@ -3338,22 +3927,36 @@ define('RankingArchive','역대 순위',9,()=>pair('2026년 3분기',more('Ranki
 function bars(a,b){return '<div class="scores">'+['출석','예습·복습','후기 활동','이벤트'].map((v,i)=>'<div><strong>'+v+'</strong><span>'+a[i]+'점</span><div><i style="width:'+Math.min(100,a[i]/2)+'%"></i></div>'+(b?'<div><i style="width:'+b[i]/2+'%"></i></div>':'')+'</div>').join('')+'</div>'}
 define('RankingCompare','점수 비교',9,()=>H('지난 분기보다 '+(quarterPoints()-315)+'점 늘었어요.')+P('이번 분기 '+quarterPoints()+'점 · 지난 분기 315점')+bars([155,105,65+state.reviewPoints,20+state.booked.length*10],[135,85,70,25])+F('빨간 막대는 이번 분기, 회색은 지난 분기예요.')+B('RankingHistoryScreen','점수 내역'));
 define('RankingHistoryScreen','점수 내역',9,()=>big('이번 분기 '+quarterPoints()+'점')+bars([155,105,65+state.reviewPoints,20+state.booked.length*10])+ (state.reviewPoints?item('후기 활동',(state.reviewPoints>0?'+':'')+state.reviewPoints+'점'):'')+(state.booked.length?item('이벤트 예약','+'+(state.booked.length*10)+'점'):'')+item('12월 23일 · 출석','+10점')+item('12월 21일 · 교재 복습','+5점')+P('코미의 짧은 연습은 내 성장 기록에 따로 남아요.')+B('Growth','성장 기록 보기'));
-function team(){return mini(moment().cheered?'level_tree':'level_bonsai','이번 주 응원 '+(8+moment().cheered)+'번',''+days[courseTeam().pair]+'반이 함께 키우는 화분','mint')+P('수업마다 한 번, 익명으로 응원해요.')+stack(A('!cheer',moment().cheered?'응원을 보냈어요':'우리 팀 응원하기','meet'),B('Board','우리 팀 노트 보기'))+F('이름과 개인 연습 내용은 공유되지 않아요.')}
+const cheers=(t=state.team)=>(teams[t].cheers??8)+Number(slotMoment(t).cheered);
+const plants=[['level_sprout','새싹',0],['level_bonsai','화분',4],['level_tree','나무',9],['level_pine','큰 나무',16]];
+const stageOf=n=>plants.findLastIndex(p=>n>=p[2]);
+const teamName=t=>mine().length>1?hourOf(t)+' '+shortBook(teams[t].book)+' 팀':days[teams[t].pair]+'반';
+function team(){
+ const n=cheers(),at=stageOf(n),next=plants[at+1];
+ return classSwitch()+'<div class="plantScene'+(moment().cheered?' grown':'')+'"><div class="sun"></div>'+asset(plants[at][0],'plant')+asset('Komi','peek')+'<div class="hearts" aria-hidden="true">'+Array.from({length:n},(_,i)=>'<i style="left:'+[12,24,80,88,18,74,7,92,83][i%9]+'%;top:'+[24,46,20,44,68,64,48,66,8][i%9]+'%">'+icon('heart',17)+'</i>').join('')+'</div></div>'+
+ '<div class="plantNote"><strong>'+teamName(state.team)+'의 화분</strong><p>이번 주 응원 '+n+'번'+(next?', '+(next[2]-n)+'번 더 모이면 '+next[1]+'가 돼요':'')+'.</p></div>'+
+ '<ol class="growSteps">'+plants.map(([a,t,v],i)=>'<li class="'+(i<at?'past':i===at?'here':'')+'"'+(i===at?' aria-current="step"':'')+'><span>'+asset(a)+'</span><b>'+t+'</b><small>'+(v?v+'번':'시작')+'</small></li>').join('')+'</ol>'+
+ stack(moment().cheered?A('Board','우리 팀 노트 보기'):A('!cheer','우리 팀 응원하기','heart'),moment().cheered?'<p class="sentCheer">'+icon('yes',18,2.6)+'이번 수업 응원을 보냈어요.</p>':B('Board','우리 팀 노트 보기'))+F('수업마다 한 번, 이름 없이 응원해요. 개인 연습 내용은 보이지 않아요.')
+}
 define('Team','우리 팀 화분',9,team);
 define('Growth','내 성장 기록',9,()=>growthDesk()+L('Ranking','cup','랭킹 보기',''+branchLabel()+' '+myRank()+'위 · '+quarterPoints()+'점')+L('MyNote','mark','내 문장 다시 보기')+L('Team','meet','우리 팀 화분'),'happy');
 define('ActivityBadgeScreen','활동 배지',9,()=>H('코미의 책상에 놓인 기록')+'<div class="badges">'+['첫 질문','7일 연습','나만의 문장','팀과 함께'].map((v,i)=>btn(['Pair','Growth','MyNote','Team'][i],asset(['comi_hero','EN_4','EN_2','level_tree'][i])+v)).join('')+'</div>'+P('배지를 누르면 관련 활동을 다시 볼 수 있어요.'));
-Object.assign(commands,{rank:k=>{state.rank=+k;refresh()},cheer:()=>{if(moment().cheered)return toast('이번 수업의 응원을 이미 보냈어요.');moment().cheered=true;refresh();toast('우리 팀 화분이 자랐어요.')}});
+Object.assign(commands,{rank:k=>{state.rank=+k;refresh()},cheer:k=>{const t=k?+k:state.team,m=slotMoment(t),was=stageOf(cheers(t));if(m.cheered)return toast('이번 수업의 응원을 이미 보냈어요.');m.cheered=true;refresh();const at=stageOf(cheers(t));toast(at>was?'우리 팀 화분이 '+plants[at][1]+'로 자랐어요!':'우리 팀에 응원을 보냈어요.')}});
 
 define('LocalRank','지점 순위',9,()=>pair(branchLabel(),more('RankingHistoryScreen','점수 내역'))+ranks(people()));
 define('Profile','MY',10,profileDesk);
 define('MyInfo','내 정보',10,()=>asset('Komi','profilepic')+H('화면에 보이는 이름')+field('이름 예시',state.name||'지우',12)+item('연락처','010-****-****')+item('선호 지역','서울 관악구')+A('!profile','시안에만 반영')+F('실제 연락처나 개인 정보는 입력하지 마세요.'));
-define('Request','회원권과 수업 변경',10,()=>mini('level_tree','6개월 회원권',roster(),'mint')+item('수업 기간','2026.10.01 ~ 2027.03.31')+opts(...['요일 변경','시작일 변경','수강 연기','복귀'].map((t,i)=>['!request:'+i,t]))+quietNote);
+define('Request','회원권과 수업 변경',10,()=>{
+ const day=v=>new Date(2026,9,1+v),all=181,gone=Math.round((new Date(2026,11,sampleToday())-day(0))/864e5);
+ return mini('level_tree','6개월 회원권',enrolment(),'mint')+'<div class="period"><div><strong>'+(all-gone)+'일 남았어요</strong><span>2027년 3월 31일까지</span></div><div class="flowTrack" role="img" aria-label="2026년 10월 1일부터 2027년 3월 31일까지, '+Math.round(gone/all*100)+'% 지났어요"><div style="width:'+gone/all*100+'%"></div></div></div>'+
+ H(mine().length>1?'어느 수업을 바꿀까요?':'수업을 바꾸고 싶어요')+classSwitch()+'<div class="requests">'+[['요일 변경','cal'],['시작일 변경','reset'],['수강 연기','pause'],['복귀','arrow']].map(([t,ic],i)=>btn('!request:'+i,'<span class="symbol '+ic+'">'+icon(ic,21)+'</span>'+t)).join('')+'</div>'+quietNote
+});
 function setting(id,t,on){return btn(id,'<span>'+t+'</span><span class="toggle '+(on?'checked':'')+'">'+(on?'켜짐':'꺼짐')+'</span>','setting')}
 define('Setting','설정',10,()=>H('코미')+setting('!less','동작 줄이기',still())+setting('!pref:guide','공부방 소품 이름 보기',state.hints)+L('Privacy','lock','기억과 공유 관리')+H('알림 예시')+setting('!pref:study','스터디 일정',state.prefs.study)+setting('!pref:events','이벤트',state.prefs.events)+setting('!pref:friend','후기',state.prefs.friend)+setting('!pref:ranking','랭킹',state.prefs.ranking)+L('CommunityBlackList','meet','차단한 사용자')+L('AccountHelp','person','계정 관리','로그아웃 · 탈퇴 안내')+B('!confirmReset','시안 데이터 초기화')+F('기기 알림이나 내 계정 설정에는 반영되지 않아요.'));
-define('Privacy','기억과 공유',10,()=>mini('Komi','직접 고른 한 줄만','이 시안의 모든 입력은 새로고침하면 사라져요.')+H('다음 수업에 가져갈 말')+P(safe(moment().reflection||'아직 고른 문장이 없어요.'))+(moment().reflection?B('!clearLine','코미의 기억에서 빼기'):B('Reflect','한 줄 고르기'))+H('팀에 공개한 문장')+P(safe(sharedNow()||'공유 중인 문장이 없어요.'))+(sharedNow()?B('!unshare','공유 거두기'):B('Board','팀 노트 살펴보기')));
+define('Privacy','기억과 공유',10,()=>mini('Komi','직접 고른 한 줄만','이 시안의 모든 입력은 새로고침하면 사라져요.')+H('다음 수업에 가져갈 말')+P(safe(moment().reflection||'아직 고른 문장이 없어요.'))+(moment().reflection?B('!clearLine','코미의 기억에서 빼기'):B('!wrap','한 줄 고르기'))+H('팀에 공개한 문장')+P(safe(sharedNow()||'공유 중인 문장이 없어요.'))+(sharedNow()?B('!unshare','공유 거두기'):B('Board','팀 노트 살펴보기')));
 const branchNoticeTitle='이번 주 스터디 자료 안내';
 define('Announcement','공지사항',10,()=>pair(branchLabel(),more('Setting','알림 설정'))+L('Notice','bell',branchNoticeTitle,'12월 28일 · 지점')+L('Exceptions','cal','휴강과 시험일 안내','12월 24일 · 전체')+L('CulComIntro','pin','스터디는 이렇게 진행돼요','처음 참여하는 분께'));
-define('Notice','스터디 자료 안내',10,()=>big('수업 전에 한 문장을 골라 주세요.')+P(branchLabel()+' · 12월 28일')+sentence(roster(),taskDoc()[0],unitLabel(assigned()))+A('!current','오늘의 교재 열기','book')+F('시안용 공지예요.'));
+define('Notice','스터디 자료 안내',10,()=>big('수업 전에 한 문장을 골라 주세요.')+P(branchLabel()+', 12월 28일')+mine().map(t=>sentence(roster(teams[t])+' '+clock(t),docs[lessonOf(t)][0],unitShort(lessonOf(t)))).join('')+A(mine().length>1?'!dayBooks:'+state.round:'!current','오늘의 교재 열기','book')+F('시안용 공지예요.'));
 define('Gallery','사진과 영상',10,()=>pair('지점 사진',more('MyYoutube','좋아요 한 영상'))+'<div class="photos">'+[1,2,3,4].map(n=>btn('!zoom:'+n,photo(n,'모임 사진 '+n))).join('')+'</div>'+H('함께 보는 영상')+L('Video','talk','스터디에서 자주 쓰는 질문','표현 한마디 미리 보기'));
 define('MyYoutube','좋아요 한 영상',10,()=>state.unliked?P('아직 좋아요 한 영상이 없어요.')+B('Gallery','둘러보기'):feature(5,'스터디에서 자주 쓰는 질문','표현 한마디 · 미리 보기','Video'));
 define('Video','영상 미리 보기',10,()=>photo(5,'스터디 예시')+big('스터디에서 자주 쓰는 질문')+P('시안에서는 영상 대신 주요 문장을 볼 수 있어요.')+sentence('질문','What about you?','그쪽은요?')+B('!video',state.unliked?'좋아요':'좋아요 취소'));
@@ -3364,7 +3967,7 @@ define('ReviewNotifyManage','후기 알림 관리',11,()=>H('관리자용 화면
 define('ReviewNotifyDetail','후기 알림 확인',11,()=>item('공개 범위','신림점 · 예시')+sentence('알림 미리 보기','첫 스터디 이야기','수업 전에 준비한 문장을 짝에게 물어봤어요.')+A('!checkReview','검토 완료 예시 보기')+F('실제 알림을 보내지 않아요.'));
 Object.assign(commands,{
  profile:()=>requireText(t=>{state.name=t;go('Profile')}),
- request:k=>sheet(['요일 변경','시작일 변경','수강 연기','복귀'][k],P('등록 지점과 희망 일정을 확인한 후 지점의 안내에 따라 신청해요.')+item('등록 정보',roster())+quietNote+B('!close','확인')),
+ request:k=>sheet(['요일 변경','시작일 변경','수강 연기','복귀'][k],P('등록 지점과 희망 일정을 확인한 후 지점의 안내에 따라 신청해요.')+item('바꿀 수업',roster()+' '+clock(state.team))+quietNote+B('!close','확인')),
  pref:k=>{if(k==='guide')state.hints=!state.hints;else state.prefs[k]=!state.prefs[k];refresh()},
  confirmReset:()=>sheet('시안을 처음으로 돌릴까요?',P('이 창에서 작성한 메모와 필기, 선택 내용이 사라져요.')+stack(A('!reset','시안 초기화'),B('!close','취소'))),
  clearLine:()=>{moment().reflection=state.staged='';refresh()},sendFeedback:()=>requireText(t=>{state.ticket=++state.seq;state.inbox.unshift({id:state.ticket,body:t});go('CustomerVoiceDetail')}),
@@ -3380,13 +3983,13 @@ Object.assign(commands,{
 
 const ticket=()=>state.inbox.find(v=>v.id===state.ticket)||state.inbox[0];
 define('AccountHelp','계정 관리',10,()=>P('이 시안은 실제 컬컴 계정과 연결되지 않아요.')+L('!logout','person','로그아웃 예시')+L('!withdraw','lock','탈퇴 전 안내'));
-define('Guide','앱 사용설명서',10,()=>mini('Komi','코미랑 한 문장을 준비해요.','수업 전에는 질문을 고르고, 끝나면 오늘 못다 한 말을 적어요.')+L('Warmup','mic','질문 준비하기')+L('!openNote','pen','교재 위에 직접 쓰기')+L('MyNote','mark','한 줄만 팀에 나누기')+L('Ranking','cup','홈의 트로피에서 랭킹 보기'));
+define('Guide','앱 사용설명서',10,()=>mini('Komi','코미랑 한 문장을 준비해요.','수업 전에는 질문을 고르고, 끝나면 오늘 못다 한 말을 적어요.')+L('!prep','mic','3분 예습하기')+L('!openNote','pen','교재 위에 직접 쓰기')+L('MyNote','mark','한 줄만 팀에 나누기')+L('Ranking','cup','홈의 트로피에서 랭킹 보기'));
 define('Faq','자주 하는 질문',10,()=>[
  ['다른 교재를 봐도 되나요?','학습에서 전체 교재를 열면 세 언어의 교재를 둘러볼 수 있어요. 지점에서 지정한 진도는 바뀌지 않아요.'],
  ['노트는 누가 보나요?','손글씨와 메모는 나만 봐요. 직접 선택해 보낸 문장만 같은 회차의 팀에게 보여요.'],
  ['수업을 미루고 싶어요.','MY의 회원권과 수업 변경에서 등록 지점 정보를 확인하세요.'],
  ['참가비는 어디에서 확인하나요?','이벤트의 예약한 이벤트에서 입금 안내를 다시 열 수 있어요.']
-].map(([q,a])=>'<details class="faq"><summary>'+q+'</summary>'+P(a)+'</details>').join('')+B('CustomerVoice','다른 질문 남기기'));
+].map(([q,a])=>'<details class="faq"><summary>'+q+icon('down',19)+'</summary>'+P(a)+'</details>').join('')+B('CustomerVoice','다른 질문 남기기'));
 Object.assign(commands,{ticket:k=>{state.ticket=+k;go('CustomerVoiceDetail')},
  logout:()=>sheet('시안에서 로그아웃할까요?',P('현재 예시 회원으로 작성한 내용이 사라져요.')+stack(A('!localExit','로그인 화면으로'),B('!close','계속 사용하기'))),
  localExit:()=>{const {device,less}=state;state={...defaults(),device,less,firstSeen:true,flow:state.member?'known':'done',launch:'login'};jump('Login')},
@@ -3400,7 +4003,7 @@ function stopVoice(){
 }
 function listenButton(t,label='듣기'){
  const i=playlist.indexOf(t);
- return i<0?'':btn('!listen:'+i,icon('sound',17)+label,'listen',safe(t)+' 듣기')
+ return i<0?'':btn('!listen:'+i,icon('speaker',18)+label,'listen',safe(t)+' 듣기')
 }
 function playClip(key){
  const trigger=document.querySelector('[data-action="!listen:'+key+'"]');
@@ -3437,18 +4040,18 @@ function actionsStrip(data){return '<div class="inlineActions">'+data.map(x=>til
 const jacketFor=k=>'<div class="bound b'+k[0]+' l'+k[2]+'"><div class="coverFace"><b>CulCom</b><small>'+['English','Japanese','Chinese'][k[0]]+'</small><strong>'+k[2]+'</strong><i>'+course[+k[2]]+'</i></div></div>';
 const courseColor=k=>'color'+k[0];
 function courseShelf(){
- const set=[...new Set([courseTeam().book,...state.shelf,'0-0','2-4'])];
+ const own=mine().map(t=>teams[t].book),set=[...new Set([...own,...state.shelf,'0-0','2-4'])];
  return '<div class="shelfArea"><div class="swipe spread" role="group" aria-label="옆으로 넘기는 내 교재">'+set.map((b,i)=>{
- const key=b===courseTeam().book?assigned():b+'-0';
- return '<div class="spreadPanel '+courseColor(key)+'">'+btn(!i?'!current':'!shelf:'+b,
- jacketFor(b)+'<div><small>'+(!i?branchLabel()+' · 오늘의 진도':state.shelf.includes(b)?'내 교재':'다른 교재 보기')+'</small><strong>'+topic(key)+'</strong><span>'+bookName(b)+' · '+unitLabel(key).split(' · ')[0]+'</span><b>'+(!i?'교재 펼치기':'목차 보기')+icon('arrow',16)+'</b></div>','openVol')+'</div>'
+ const owned=own.includes(b),key=owned?b+'-'+state.round:b+'-0';
+ return '<div class="spreadPanel '+courseColor(key)+'">'+btn(owned?'!useDoc:'+key:'!shelf:'+b,
+ jacketFor(b)+'<div><small>'+(owned?branchLabel()+' '+(own.length>1?clock(mine()[own.indexOf(b)]):'오늘의 진도'):state.shelf.includes(b)?'내 교재':'다른 교재 보기')+'</small><strong>'+topic(key)+'</strong><span>'+shortBook(b)+', '+unitShort(key)+'</span><b>'+(owned?'교재 펼치기':'목차 보기')+icon('arrow',16)+'</b></div>','openVol')+'</div>'
  }).join('')+'</div>'+dotStrip(set.length)+'</div>'
 }
 function dotStrip(n){return '<div class="pagerbar">'+Array.from({length:n},(_,i)=>'<i class="'+(!i?'live':'')+'"></i>').join('')+'</div>'}
 function pathWalk(){
  const m=moment(),q=lastAttempt(assigned()),hasNote=state.notes[assigned()]||Object.keys(state.drawing).some(k=>k.startsWith(assigned())&&state.drawing[k]?.length);
  const parts=[['!current','교재',0,!!state.opened?.[assigned()]],['!daily','퀴즈',3,!!q],['!practice','말하기',2,!!state.spoken?.[assigned()]],['!openNote','필기',1,hasNote]];
- return '<div class="walk"><svg viewBox="0 0 320 82" preserveAspectRatio="none" aria-hidden="true"><path d="M40 55C78 55 90 18 120 27S161 62 200 55 241 23 280 27" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/></svg>'+
+ return '<div class="walk">'+pawPrints([[12.5,54],[37.5,29],[62.5,54],[87.5,29]],parts.map(p=>p[3]),[.41,.59])+
  parts.map(([a,t,i,done],j)=>btn(a,'<span>'+art(i)+(done?'<i>'+icon('yes',12,3)+'</i>':'')+'</span>'+t,'stone stone'+j,t+(done?' 확인함':''))).join('')+'</div>'
 }
 function booksHome(){
@@ -3468,32 +4071,40 @@ function bookSpread(){
  (base==='0-2'?L('Focus','reset','05　달라진 관심사','지난 표현 복습'):'')+addShelf()
 }
 function lessonHeading(){return pair(curr(),more('!toc','목차'))}
-function runTrack(n,max){return '<div class="runTrack" role="img" aria-label="'+max+'문제 중 '+(n+1)+'번째"><div style="width:'+((n+1)/max*100)+'%">'+asset('Komi')+'</div></div>'}
+// 이번 주 띠: 날짜 아래에 그날 들고 갈 교재가 보인다.
+const picked=()=>state.dayPick??today();
 function weekStrip(){
- const i=courseTeam().pair,positions=[[0,2],[1,3],[5,6]][i];
  return '<div class="weekstrip">'+[...'월화수목금토일'].map((v,j)=>{
- const k=positions.indexOf(j),part='<small>'+v+'</small><b>'+[28,29,30,31,1,2,3][j]+'</b>';
- return k<0?'<span>'+part+'</span>':btn('!chooseDay:'+k,part,(state.weekPick??state.round)===k?'picked':'other',dateFor(k)+' 스터디 선택')
+ const list=onDay(j),part='<small>'+v+'</small><b>'+[28,29,30,31,1,2,3][j]+'</b><i class="covers">'+list.map(t=>miniCover(lessonOf(t,roundOn(t,j)))).join('')+'</i>';
+ return !list.length?'<span>'+part+'</span>':btn('!chooseDay:'+j,part,picked()===j?'picked':'other',v+'요일, 스터디 '+list.length+'개')
  }).join('')+'</div>'
 }
+function meeting(t,j){
+ const r=roundOn(t,j),k=lessonOf(t,r),m=slotMoment(t,r),now=j===today(),over=now&&afterHours();
+ const title=m.holiday?'휴강이에요':over?'수업을 마쳤어요':(now?'오늘 ':'')+clock(t);
+ return '<article class="meeting"><div class="meetPhoto">'+photo(teams[t].photo||[3,4,5][teams[t].branch],'컬컴 스터디 모임')+
+ '<div><span>'+branches[teams[t].branch]+' '+teams[t].room+'</span><strong>'+title+'</strong></div>'+(over||m.holiday?'':rsvpChoice(t,r))+'</div>'+
+ btn('!useDoc:'+k,miniCover(k)+'<span><small>'+shortBook(k)+', '+unitLabel(k).split(' · ').join(' ')+'</small><b>'+topic(k)+'</b></span>'+icon('chev',18),'meetBook')+'</article>'
+}
 function study(){
- const r=state.weekPick??state.round,k=assigned(r),now=r===state.round,m=moment();
-
- const joined=!m.holiday&&m.rsvp!==false;
- const a=now?(present()&&joined?(m.prepared?'Pair':'Warmup'):'Reflect'):'!useDoc:'+k;
+ const j=picked(),list=onDay(j),now=j===today(),night=now&&afterHours();
+ if(now)focusDay();
+ const t=now?state.team:list[0],r=roundOn(t,j),k=lessonOf(t,r),m=slotMoment(t,r),joined=!m.holiday&&m.rsvp!==false;
+ const a=night?(m.reflection?'Recall':'!wrap'):now&&joined?(m.prepared?'Pair':'!prep'):'!useDoc:'+k;
  return pair('이번 주',more('Schedule','전체 일정'))+weekStrip()+
- '<section class="meetPhoto">'+photo([3,4,5][courseTeam().branch],'컬컴 스터디 모임')+'<div><span>'+branchLabel()+' · '+courseTeam().room+'</span>'+
- '<strong>'+(now?(m.holiday?'오늘 휴강':afterHours()?'수업을 마쳤어요':'오늘 '+courseTeam().time):dateFor(r))+'</strong><span>'+bookName(k)+'　·　'+days[courseTeam().pair]+'반</span></div>'+(now?attendance():more('!chooseDay:'+state.round,'오늘로'))+'</section>'+
- '<div class="lessonStrip">'+btn('!useDoc:'+k,jacketFor(k)+'<span><small>'+unitLabel(k)+'</small><b>'+topic(k)+'</b></span>'+icon('chev',18))+'</div>'+
- pair(now&&afterHours()?'기억에 남는 한마디':'짝에게 건넬 질문',more(a,now&&present()&&joined?(m.prepared?'꺼내기':'준비하기'):'열기'))+
- btn(a,'<b>'+safe(now&&afterHours()&&m.reflection?m.reflection:docs[k][now&&m.prepared?5:0])+'</b><small>'+(now&&afterHours()?'한 줄을 남겨 다음 시간에 다시 만나요.':now&&m.prepared?'질문을 준비했어요.':docs[k][1])+'</small>','questionPaper')+
+ '<div class="meetings">'+list.map(t=>meeting(t,j)).join('')+'</div>'+
+ pair(night?'기억에 남는 한마디':(list.length>1?hourOf(t)+' 짝':'짝')+'에게 건넬 질문',more(a,now&&!night&&joined?(m.prepared?'꺼내기':'예습하기'):'열기'))+
+ btn(a,'<b>'+safe(night&&m.reflection?m.reflection:docs[k][0])+'</b><small>'+(night?'한 줄을 남기면 다음 시간에 다시 만나요.':m.prepared?'질문을 준비했어요.':docs[k][1])+'</small>','questionPaper')+
  pair('우리 팀',more('Leader','리더 보기'))+teamBlock()+
  actionsStrip([['MyNote','내 노트',1],['Request','수업 변경',3],['Exceptions','휴강과 시험',0]])+
- (now&&present()?B('!travel:after','수업 후 홈 미리 보기'):'')
+ (now&&!night?B('!travel:after','수업 후 홈 미리 보기'):'')
 }
 function teamBlock(){
- return '<div class="teamBlock"><div class="teamArt">'+asset(moment().cheered?'level_tree':'level_bonsai')+
- '<span><b>'+days[courseTeam().pair]+'반의 화분</b><small>이번 주 응원 '+(8+Number(moment().cheered))+'번</small></span>'+btn('!cheer',icon('heart',17)+(moment().cheered?'완료':'응원'))+'</div>'+
+ const row=t=>{
+  const n=cheers(t),at=stageOf(n),next=plants[at+1],sent=slotMoment(t).cheered;
+  return '<div class="teamArt">'+asset(plants[at][0])+'<span><b>'+teamName(t)+'의 화분</b><small>'+(sent&&n===plants[at][2]?plants[at][1]+'로 자랐어요!':next?(next[2]-n===1?'한':next[2]-n===2?'두':next[2]-n===3?'세':next[2]-n===4?'네':next[2]-n)+' 번만 더 응원하면 '+next[1]+'가 돼요':'다 자랐어요!')+'</small></span>'+btn('!cheer:'+t,icon('heart',17)+(sent?'완료':'응원'),'',teamName(t)+(sent?' 응원 완료':' 응원하기'))+'</div>'
+ };
+ return '<div class="teamBlock">'+mine().map(row).join('')+
  btn('Team','화분 보기')+btn('Board',icon('bubble',16)+(moment().closed?'공유 종료 안내':'함께 쓰는 한 줄'))+'</div>'
 }
 function inkSurface(){
@@ -3502,19 +4113,19 @@ function inkSurface(){
 function notes(){
  const m=moment(),f=Object.entries(state.fav),list=Object.entries(state.notes);
  const book=(a,desc,t,style='')=>btn(a,'<small>'+desc+'</small><b>'+safe(t)+'</b>'+icon('chev',18),'savedLeaf '+style);
- const slides=[...(m.reflection||myLine()?[book('Recall','다음 시간에 꺼내 볼 한 줄',recallText())]:[]),...(m.prepared?[book('Pair',m.asked?'짝에게 물어봤어요':'준비한 질문',taskDoc()[5],'greenLeaf')]:[]),...f.map(([i,v])=>book('!fav:'+i,details(v.key),v.t))];
+ const slides=[...(m.reflection||myLine()?[book('Recall','다음 시간에 꺼내 볼 한 줄',recallText())]:[]),...(m.prepared?[book('Pair',m.asked?'짝에게 물어봤어요':'준비한 질문',taskDoc()[5],'greenLeaf')]:[]),...f.map(([i,v])=>book('!fav:'+i,miniCover(v.key)+topic(v.key),v.t))];
  return pair('내 책갈피',more('StudyInkHistory','필기 기록'))+
  (slides.length?'<div class="shelfArea"><div class="swipe notesRail">'+slides.join('')+'</div>'+dotStrip(slides.length)+'</div>':
  '<div class="emptyJournal">'+art(1)+big('오늘 쓰고 싶은 한마디')+P('교재에서 표현을 담으면 여기서 다시 볼 수 있어요.')+B('!current','교재에서 고르기')+'</div>')+
  (f.length?B('NoteReview','저장한 표현 복습하기','reset'):'')+
- pair('마무리 3줄',more('!newMemo','메모 쓰기'))+(list.length?'<div class="memoPile">'+list.map(([k,v])=>btn('!visitNote:'+k,'<small>'+details(k)+'</small><strong>'+safe(v.find(Boolean))+'</strong>')).join('')+'</div>':P('수업에서 쓴 표현과 물어볼 점을 남겨 보세요.'))+
+ pair('마무리 3줄',more('!newMemo','메모 쓰기'))+(list.length?'<div class="memoPile">'+list.map(([k,v])=>btn('!visitNote:'+k,miniCover(k)+'<strong lang="'+speech(k)+'">'+safe(v.find(Boolean))+'</strong><small>'+topic(k)+'</small>')).join('')+'</div>':P('수업에서 쓴 표현과 물어볼 점을 남겨 보세요.'))+
  F('필기와 메모는 나만 볼 수 있어요. 직접 고른 문장만 팀에 보여요.')
 }
 function profileDesk(){
- return '<div class="myHero">'+btn('MyInfo',asset('Komi')+'<div><strong>'+displayName()+'님</strong><small>'+roster()+'</small></div>'+icon('chev',17))+
+ return '<div class="myHero">'+btn('MyInfo',asset('Komi')+'<div><strong>'+displayName()+'님</strong><small>'+enrolment()+'</small></div>'+icon('chev',17))+
  '<div>'+btn('Growth','<small>연속 학습</small><b>7일</b>')+btn('Ranking','<small>활동지수</small><b>'+quarterPoints()+'점</b>')+btn('ActivityBadgeScreen','<small>내 배지</small><b>'+icon('cup',21)+'</b>')+'</div></div>'+
  H('내 활동')+actionsStrip([['MyNote','내 노트',1],['MyCommunityList','내 후기',2],['MyEventScreen','이벤트 예약',3],['MyEventRequests','내 제안',0]])+
- '<div class="memberPass">'+btn('Request','<small>'+branchLabel()+' · 6개월 회원권</small><strong>회원권 조회와 수업 변경</strong>'+icon('chev',20))+'</div>'+
+ '<div class="memberPass">'+btn('Request','<small>'+branchLabel()+' 6개월 회원권</small><strong>회원권 조회와 수업 변경</strong>'+icon('chev',20))+'</div>'+
  H('컬컴 소식')+btn('Gallery',photo(4,'컬컴 모임')+'<b>사진과 영상</b>','myFeature')+
  rows(['MyYoutube','heart','좋아요 한 영상'],['Announcement','bell','공지사항'],['Guide','book','앱 사용설명서'],['Faq','help','자주 하는 질문'],['CustomerVoice','bubble','컬컴에 의견 보내기'],['Setting','settings','설정과 개인정보'],['!guide','tune','시안 체험 설정'])+B('~Guest','비회원으로 보기')
 }
@@ -3523,7 +4134,7 @@ function podium(){
  return '<div class="winners">'+[1,0,2].map(i=>'<div>'+asset(a[i][2]?'Komi':['EN_4','EN_3','comi_hero'][i])+'<strong>'+a[i][0]+'</strong><small>'+a[i][1]+'점</small><b>'+(i+1)+'</b></div>').join('')+'</div>'
 }
 Object.assign(commands,{
- chooseDay:i=>{state.weekPick=+i;refresh()},
+ chooseDay:j=>{state.dayPick=+j===today()?null:+j;refresh()},
  toc:()=>sheet('목차',Object.keys(docs).filter(k=>k.startsWith(lessonId().slice(0,3))).map(k=>L('!useDoc:'+k,k===lessonId()?'yes':'book',topic(k),unitLabel(k))).join('')+B('Library','전체 교재')),
  studyTools:()=>sheet('학습 도구',actionsStrip([['MyNote','내 노트',1],['StudyInkHistory','필기 내역',0],['SpeakingPracticeLanguage','말하기',2],['GrammarCheck','문법 확인',3]])+pair('내 교재',more('Library','전체 교재'))+miniShelf()+B('!openNote','오늘 교재에 필기하기','pen')),
  toggleInk:()=>{state.inkHidden=!state.inkHidden;refresh()}
@@ -3532,10 +4143,10 @@ Object.assign(commands,{
 const persistentActions={
  EventsSubDetail:['!reserveStart','MyEventScreen','!events:0'],Reserve:['!reserve'],Deposit:['MyEventScreen'],
  PointSubDetail:['!consult'],Share:['!share'],CommunityCreate:['!saveReview'],ReviewEdit:['!saveReview'],
- EventRequestCreate:['!idea'],Reflect:['!remember:text'],ChooseLine:['!keep'],Memo:['!memo'],
+ EventRequestCreate:['!idea'],ChooseLine:['!keep'],Memo:['!memo'],
  CustomerVoiceCreate:['!sendFeedback'],Level0Lesson:['Level0Quiz'],Board:['Share','!unshare'],
- Echo:['!bring'],Packed:['!tab:2'],Pair:['!used'],SpeakingPractice:['!speakFinish'],SpeakingPracticeLevel345:['!speakFinish'],
- DailyQuizScreen:['!advance'],Level0Quiz:['!advance'],StudyProgress:[],ChapterStudy:['!writeBack'],Level345Lesson:['!writeBack']
+
+ StudyProgress:[],ChapterStudy:['!writeBack'],Level345Lesson:['!writeBack']
 };
 function placeTools(id){
  const dock=$('dock'),s=$('stream'),app=$('app'),nav=$('nav');
@@ -3546,8 +4157,8 @@ function placeTools(id){
  if(id==='Books'){
   dock.className='miniDock';dock.innerHTML=btn('!studyTools',icon('tune',18)+'<span>학습 도구</span>','fab')
  }else if(id==='Study'){
-  const current=(state.weekPick??state.round)===state.round,slot=current?assigned():assigned(state.weekPick);
-  dock.className='miniDock';dock.innerHTML=btn(current?'!openNote':'!paperAt:'+slot,icon('pen',18)+'<span>필기 열기</span>','fab')
+  const j=picked(),slot=j===today()?assigned():lessonOf(onDay(j)[0],roundOn(onDay(j)[0],j));
+  dock.className='miniDock';dock.innerHTML=btn('!paperAt:'+slot,icon('pen',18)+'<span>필기 열기</span>','fab')
  }else if(id==='StudyBookMode'&&unit()){
   dock.className='inkBottom';
   dock.innerHTML=btn('!pageShift:-1',icon('back',19),'','이전 쪽')+btn('Notebook',(state.paper+1)+' / '+leafList().length+icon('down',15),'','전체 필기 페이지')+
@@ -3557,14 +4168,22 @@ function placeTools(id){
   rail.insertAdjacentHTML('beforeend',btn('!toggleInk',icon(state.inkHidden?'pen':'close',18),'',state.inkHidden?'도구 열기':'도구 접기'));
   app.append(rail);
   app.style.setProperty('--inkSize',rail.offsetHeight+'px');
+ }else if(flowing(id)){
+  dock.className='flowDock';dock.innerHTML=quizzing(id)?quizDock():id==='NoteReview'?cardDock():flowDock()
+ }else if(id==='Pair'){
+  dock.className='flowDock';dock.innerHTML=B('!openNote','교재 노트','book')+A('!used',moment().asked?'물어봤어요':'짝에게 물어봤어요',moment().asked?'yes':'')
+ }else if(id==='Recall'){
+  dock.className='flowDock';dock.innerHTML=B(state.round?'!current':'Next',state.round?'오늘 단원':'다음 스터디')+A('!recall','소리 내어 말했어요','yes')
+ }else if(['SpeakingPractice','SpeakingPracticeLevel345'].includes(id)&&unit()){
+  dock.className='flowDock';for(const a of ['!demoVoice','!speakFinish'])dock.append(s.querySelector('[data-action="'+a+'"]'))
+ }else if(['QuizDone','Level0QuizResult'].includes(id)&&currentTry()?.finished){
+  dock.className='flowDock';for(const a of ['!retry','!useDoc:'+currentTry().key])dock.append(s.querySelector('[data-action="'+a+'"]'))
  }else if(id==='MyNote'){
   dock.innerHTML=B('Share',moment().closed?'공유 안내':'한 줄 공유','meet')+A('!openNote','필기 열기','pen')
  }else{
   const bar=s.querySelector('.readDock');
   if(id==='ChapterStudy'&&unit()&&bar){
-   dock.className='audioTool';
-   dock.innerHTML=btn('!pattern',icon('mark',16)+'패턴 보기','patternToggle');
-   dock.append(bar)
+   dock.className='audioTool';dock.append(bar)
   }else if(id==='Level345Lesson'||(id==='ChapterStudy'&&!bar)){
    if(unit())dock.innerHTML=btn('BookPages',icon('paper',17)+'PDF','secondary');
   }
@@ -3622,13 +4241,21 @@ function quizPeek(v,night){
  (v?L('!grade:'+v.id,'yes',v.score+' / '+v.max+' 정답 · 해설 보기',topic()):
  '<div class="quizPeek"><strong>'+q+'</strong><div>'+choices.map((t,i)=>btn('!tryAnswer:'+i,t)).join('')+'</div></div>')+'</section>'
 }
+// 이어 온 날에는 코미 발자국이 하나씩 찍힌다.
+const streak=()=>7+Number(!!previous()&&moment().asked);
+function pawDays(){
+ const [m,d]=dateFor().match(/\d+/g).map(Number),now=new Date(m>6?2026:2027,m-1,d);
+ return '<div class="pawDays" role="img" aria-label="지난 7일을 모두 이어서 공부했어요">'+Array.from({length:7},(_,i)=>{
+  const v=new Date(now);v.setDate(v.getDate()-6+i);
+  return '<div'+(i===6?' class="today"':'')+'><small>'+'일월화수목금토'[v.getDay()]+'</small><span>'+paw+'</span><b>'+v.getDate()+'</b></div>'
+ }).join('')+'</div>'
+}
 function growthDesk(){
- const asked=Object.values(state.lessons).filter(m=>m.asked).length;
- const items=[['내가 고른 질문',Object.values(state.lessons).filter(m=>m.prepared).length],['짝에게 쓴 질문',asked],['다시 꺼낸 표현',4+Object.values(state.lessons).filter(m=>m.recalled).length]];
- return '<div class="progressJournal">'+pair('코미와 '+(7+Number(!!previous()&&moment().asked))+'일째',more('ActivityBadgeScreen','내 배지'))+
- '<div class="journalPicture">'+puppet(true)+'</div>'+week()+'</div>'+
- H('이번 주 꺼낸 말')+'<div class="tallies">'+items.map(([t,n],i)=>'<div><div><i style="height:'+Math.min(100,3+n*17)+'%"></i></div><b>'+n+'개</b><small>'+t+'</small></div>').join('')+'</div>'+
- (moment().reflection||myLine()?btn('Recall',safe(recallText())+icon('chev',17),'savedLeaf'):'')+F('직접 남긴 사용 기록이에요. 순위와 따로 모아요.')
+ const all=Object.values(state.lessons),n=k=>all.filter(m=>m[k]).length;
+ const items=[[0,'준비한 질문',n('prepared')],[4,'짝에게 물은 질문',n('asked')],[1,'다시 꺼낸 표현',4+n('recalled')]];
+ return greet('벌써 '+streak()+'일째 함께했어요!')+pair('이어 온 발자국',more('ActivityBadgeScreen','내 배지'))+pawDays()+
+ H('이번 주에 꺼낸 말')+'<div class="counts">'+items.map(([i,t,v])=>'<div class="step s'+i+'"><span>'+art(i)+'</span><b>'+v+'개</b><small>'+t+'</small></div>').join('')+'</div>'+
+ (moment().reflection||myLine()?btn('Recall','<small>남겨 둔 한마디</small><b>'+safe(recallText())+'</b>'+icon('chev',18),'savedLeaf'):'')+F('내가 공부한 기록이에요. 순위와는 따로 모아요.')
 }
 Object.assign(commands,{railPrev:()=>pageBy(-1),railNext:()=>pageBy(1),tryAnswer:k=>{openQuiz(assigned());commands.pick(k)}});
 
@@ -3687,7 +4314,10 @@ commands.videoDone=()=>{if(screenKey==='SurveyVideo')jump('SurveyStart')};
 
 if(params.get('team')&&teams[+params.get('team')])state.team=+params.get('team');
 if(params.get('round')==='1')state.round=1;
-const dest=params.get('view');
+state.classes=params.get('classes')==='2'?[4,0]:[state.team];if(params.get('classes')==='2')state.team=4;
+// 지난 시안에서 나눠 준 링크도 새 화면으로 이어 준다.
+const moved={Warmup:'Prep',Hearing:'Prep',Echo:'Prep',Packed:'Prep',Reflect:'Wrap'};
+const dest=moved[params.get('view')]||params.get('view');
 if(params.has('run'))primeSession(params.get('run'));
 if(params.has('demo'))previewCase(dest);
 jump(Object.hasOwn(pages,dest)?dest:'Splash');
@@ -3702,15 +4332,25 @@ function typeScale(){
 typeScale();window.addEventListener('resize',()=>{visibleSpace();typeScale()});
 
 
+// 전체 화면 보기에서만 쓰는 손글씨 예시: 밑줄, 별, '농구' 두 글자
+function sampleInk(color,dy=0){
+ const line=(...v)=>({color,width:3.4,opacity:1,xy:v.map(([x,y])=>x+','+(y+dy))}),ring=(x,y,r)=>Array.from({length:17},(_,i)=>[(x+Math.cos(i/16*6.4-1.2)*r).toFixed(1),+(y+Math.sin(i/16*6.4-1.2)*r).toFixed(1)]);
+ return [{color:'#ffc00d',width:15,opacity:.42,xy:['16,66','92,65','150,67']},
+ line([64,150],[63,166],[82,165]),line([73,172],[73,181]),line([56,182],[92,181]),line(...ring(74,197,9)),
+ line([112,152],[134,151],[131,168]),line([106,178],[144,177]),line([126,178],[125,199]),
+ line([176,186],[184,162],[193,187],[171,171],[197,170],[176,186])]
+}
 // Only the screen gallery asks for filled examples. A regular launch starts with an empty session.
 function previewCase(id){
  fillEntry(id);
  const k=assigned(),u=docs[k],m=moment();
  if(['NoteReview','Notebook','StudyInkHistory','MyNote','Memo','SelectShare','Privacy','Growth','DialogueHistory','DialogueHistoryDetail','After','Pair','Next','Team','Recall'].includes(id)){
   saveFav(k,u[2]);saveFav(k,u[3]);state.notes[k]=[u[2],u[3],u[5]];state.talks=[k];m.prepared=true;
-  state.drawing[k+'_0']=[{color:'#255ba1',width:3,opacity:1,xy:['18,64','35,65','52,64','83,66','99,65','122,64','139,67']}];
+  state.drawing[k+'_0']=sampleInk('#d9152c');state.drawing[k+'_1']=sampleInk('#185dc6',70)
  }
- if(['Growth','After','Privacy','Recall'].includes(id)){m.asked=true;m.reflection=answer}
+ if(['Growth','Privacy','Recall'].includes(id)){m.asked=true;m.reflection=answer}
+ if(['After','Wrap'].includes(id)){todays().forEach(t=>Object.assign(slotMoment(t),{rsvp:true,prepared:true}))}
+ if(id==='Wrap'){endDay();state.scene='after'}
  if(id==='BoardEnd')endBoard();
  if(['Deposit','MyEventScreen','Reserve','EventsSubDetail'].includes(id)){
   state.eventId=1;
@@ -3721,7 +4361,6 @@ function previewCase(id){
   const a=id==='Level0QuizResult'?'0-0-0':k,qs=questionBank(a);
   state.quizId=++state.seq;state.attempts=[{id:state.quizId,key:a,qs,answers:qs.map(q=>q[2]),max:qs.length,score:qs.length,finished:true}]
  }
- if(id==='Packed'){m.prepared=true}
 }
 
 
