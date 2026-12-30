@@ -5,9 +5,9 @@
 <title>컬컴 새로운 시안 · 앱 체험</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="컬컴 앱의 첫 실행부터 코미 공부방, 스터디와 지점 상담까지 144개 화면을 직접 체험해 보세요. 실제 가입이나 신청은 진행되지 않습니다.">
+<meta name="description" content="컬컴 앱의 첫 실행부터 코미 공부방, 스터디와 지점 상담까지 147개 화면을 직접 체험해 보세요. 실제 가입이나 신청은 진행되지 않습니다.">
 <meta property="og:title" content="컬컴 새로운 시안 · 앱 체험">
-<meta property="og:description" content="컬컴 앱의 첫 실행부터 코미 공부방, 스터디와 지점 상담까지 144개 화면을 직접 체험해 보세요. 실제 가입이나 신청은 진행되지 않습니다.">
+<meta property="og:description" content="컬컴 앱의 첫 실행부터 코미 공부방, 스터디와 지점 상담까지 147개 화면을 직접 체험해 보세요. 실제 가입이나 신청은 진행되지 않습니다.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://yebyeol.github.io/culcom-preview/Komi-Cover.jpg">
 <meta property="og:image:width" content="2400">
@@ -1911,8 +1911,6 @@ i.ask{background:#cfe6ff;color:#1c5594}i.star{background:#ffe08a;color:#75500a}i
 .wordCards strong{font-size:1.07rem;font-weight:760;line-height:1.3;letter-spacing:-.02em}.wordCards small{grid-row:2;color:#3d587b;font-size:.91rem;line-height:1.35}.wordCards svg{grid-column:2;grid-row:1/3;align-self:center;color:#2465ad}
 
 /* 맡기기 */
-.aiAsk{display:flex;align-items:center;gap:15px}.aiAsk img{flex:none;width:86px;height:86px;object-fit:contain}.aiAsk p{margin:0;font-size:1.08rem;line-height:1.5}.aiAsk b{font-weight:800}
-.aiFacts{display:grid;gap:11px;margin:16px 0 20px;padding:16px;border-radius:18px;background:var(--bg);list-style:none}.aiFacts li{display:flex;gap:10px;font-size:.98rem;font-weight:600;line-height:1.42}.aiFacts svg{flex:none;margin-top:1px;color:var(--link)}#sheet .aiFacts~.fine{margin:12px 0 0;text-align:center}
 .readPaper{--lead:2rem;--rows:5;position:relative;margin:2px 0 0;padding:14px 18px 0 38px;overflow:hidden}.readPaper .essayText{min-height:calc(var(--lead)*3);max-height:calc(var(--lead)*5);overflow:hidden;color:#544539}
 .readPaper:after{content:'';position:absolute;left:0;right:0;top:14px;height:var(--lead);background:#ffd96659;mix-blend-mode:multiply}
 .waitWords{padding:22px 0 4px;text-align:center}.page .waitWords .lead{margin:0;font-size:1.4rem;font-weight:800;letter-spacing:-.035em}.page .waitWords p{margin:7px 0 0;color:var(--sub);font-size:1.02rem;text-wrap:balance}
@@ -2038,6 +2036,42 @@ i.ask{background:#cfe6ff;color:#1c5594}i.star{background:#ffe08a;color:#75500a}i
  .readPaper:not(.late):after{animation:readLine calc(var(--rows)*1.2s) steps(var(--rows)) infinite}@keyframes readLine{to{translate:0 calc(var(--lead)*var(--rows))}}
  .mark{transition:background .16s}.sideNote{transition:transform .28s var(--ease)}.paperSeal{animation:stamp .42s var(--ease) both}@keyframes stamp{from{opacity:0;transform:rotate(-24deg) scale(1.7)}}
 }
+/* AI 전송 안내와 동의. 쓴 글이 국제우편 봉투에 꽂혀 있다. 편지지와 봉투는 어두운 화면에서도 밝다. */
+#phone{--air:#f0f6ff;--airInk:#17375e;--airSub:#48648a;--stripes:repeating-linear-gradient(-45deg,#e23a50 0 11px,#fff 11px 19px,#3f7bd4 19px 30px,#fff 30px 38px)}
+.page:has(>.mail)>.lead{margin:6px 0 16px;padding-right:80px;font-size:1.42rem;font-weight:800;letter-spacing:-.035em;text-wrap:balance}.page:has(>.alone)>.lead{margin-bottom:0}.page:has(>.alone)>.lead+p{margin:4px 0 18px;padding-right:84px;color:var(--sub);font-size:1rem;line-height:1.5}
+/* 코미가 편지지 너머로 얼굴을 내민다 */
+.mailKomi{position:absolute;z-index:1;right:12px;bottom:calc(100% - 15px);width:66px;height:66px;object-fit:contain}.alone .mailKomi{right:13px;bottom:calc(100% - 13px)}
+.mail{position:relative;isolation:isolate}
+.mailPaper{position:relative;margin:0 13px;padding:11px 15px 40px 36px;border-radius:5px 14px 0 0;background:linear-gradient(90deg,transparent 22px,#ffb9c1 22px 23.5px,transparent 23.5px) var(--note);box-shadow:0 0 0 1px #ead9bb;color:var(--noteInk)}
+.page .mailPaper p{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 5px;color:var(--noteSub);font-size:.88rem;font-weight:640;line-height:1.5}.mailPaper b{font-weight:750}.mailPaper span{display:flex;align-items:center;gap:6px;white-space:nowrap}.mailPaper .flag{width:20px;height:20px;margin:0}
+.mailPaper .essayText{--lead:1.8rem;min-height:calc(var(--lead)*2);max-height:calc(var(--lead)*3);overflow:hidden}
+@media(max-height:820px){.mailPaper .essayText{max-height:calc(var(--lead)*2)}}
+.mailFront{position:relative;margin-top:-26px;padding:14px 15px 15px;border:8px solid transparent;border-radius:13px;background:linear-gradient(var(--air),var(--air)) padding-box,var(--stripes) border-box;color:var(--airInk);box-shadow:0 5px 16px #17375e1f}
+.alone .mailFront{margin-top:0}
+.mailFront dl{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:13px 14px;margin:0}.mailFront .to{grid-column:1/-1;min-height:74px;padding-right:80px}
+.mailFront dt{margin-bottom:2px;color:var(--airSub);font-size:.88rem;font-weight:640}.mailFront dd{margin:0;font-size:1.15rem;font-weight:780;line-height:1.36;letter-spacing:-.035em}.mailFront .to span{display:block}
+.toFill{display:inline-block;padding:0 9px;border:1.5px dashed #7d9dc6;border-radius:8px;color:var(--airSub);font-style:normal;white-space:nowrap}
+.mailStamp{--r:4px;position:absolute;right:13px;top:13px;display:grid;place-items:center;width:64px;height:72px;background:#fff;filter:drop-shadow(0 1px 1.5px #17375e40)}
+.mailStamp:before{content:'';position:absolute;inset:6px;background:#ffe9b8}.mailStamp img{position:relative;width:36px;height:36px;object-fit:contain}
+.postmark{position:absolute;right:4px;top:29px;width:126px;height:58px;fill:none;stroke:#17375e;stroke-width:1.9;opacity:0;transform:rotate(-7deg)}.postmark text{fill:#17375e;stroke:none;font-size:12px;font-weight:800;text-anchor:middle}.alone .postmark{opacity:.86}
+.page .mailSay{margin:18px 2px 0;color:var(--sub);font-size:1.02rem;font-weight:600;line-height:1.5}.mailSay b{display:block;color:var(--ink);font-size:1.08rem;font-weight:780;letter-spacing:-.025em}
+.mailFacts{display:grid;gap:9px;margin:14px 2px 6px;padding:0;list-style:none}.mailFacts li{display:flex;gap:9px;color:var(--sub);font-size:.98rem;font-weight:600;line-height:1.42}.mailFacts svg{flex:none;margin-top:calc((1.42em - 19px)/2);color:var(--link)}
+#dock.askDock{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(7.6rem,50% - 5px),1fr))}#dock.askDock button:only-of-type{grid-column:1/-1}#dock.askDock:before{inset:-24px calc(-1*var(--g)) calc(-1*var(--lift));background:linear-gradient(transparent 0,var(--white) 20px)}#dock.askDock p{grid-column:1/-1;margin:0;color:var(--sub);text-align:center;font-size:.95rem;font-weight:620;line-height:1.4;text-wrap:balance}#dock.askDock button{width:auto;padding-inline:8px;white-space:nowrap}
+
+/* 동의하면 도장이 찍히고, 편지지와 코미가 봉투에 들어가 날아간다 */
+.page:has(>.mail.sent){overflow:clip}
+.sent .postmark{animation:aiStamp .2s both}.sent .mailPaper{animation:aiSlip .26s .2s both ease-in}.mail.sent{animation:aiFly .38s .48s both cubic-bezier(.5,0,.8,.4)}
+@keyframes aiStamp{from{opacity:0;transform:rotate(-7deg) scale(1.7)}to{opacity:.86;transform:rotate(-7deg)}}
+@keyframes aiSlip{to{transform:translateY(calc(100% - 26px))}}
+@keyframes aiFly{to{transform:translate(46%,-130%) rotate(9deg) scale(.55);opacity:.2}}
+
+/* 자세한 안내 */
+.mailLetter{padding:20px 20px 24px;border-radius:14px;background:linear-gradient(var(--note),var(--note)) 0 8px/100% 100% no-repeat,var(--stripes);box-shadow:0 0 0 1px #ead9bb,0 4px 0 #e6d2ae;color:var(--noteInk)}
+.mailLetter section+section{margin-top:20px;padding-top:18px;border-top:1.5px dashed #e4d5b6}
+.page .mailLetter h2{margin:0 0 7px;font-size:1.14rem;font-weight:800;letter-spacing:-.03em}.page .mailLetter p{margin:0;color:#54452f;font-size:1rem;font-weight:560;line-height:1.6}.page .mailLetter p+p{margin-top:6px}
+.sendKinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;margin:10px 0 14px;padding:0;list-style:none}.sendKinds li{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-content:center}.sendKinds span{grid-row:1/3;align-self:center}.sendKinds svg{width:38px;height:38px}.sendKinds b{align-self:end;font-size:.98rem;font-weight:780;line-height:1.25;letter-spacing:-.035em}.sendKinds small{color:var(--noteSub);font-size:.89rem;line-height:1.35}
+
+.tablet .page:has(>.mail),.tablet .page:has(>.mailLetter){width:100%;max-width:616px;margin:0 auto}.tablet #dock.askDock{left:50%;right:auto;width:min(560px,calc(100% - 56px));translate:-50% 0}
 </style></head>
 <body>
 <div id="display">
@@ -4265,9 +4299,10 @@ Object.assign(commands,{
  drill:k=>{state.level=+k;state.slot=0;go(!unit()?'Pending':screenKey==='DialoguePracticeChapter'?'DialogueCreate':+k>2?'SpeakingPracticeWeeklyList':'SpeakingPractice')},
  speakAt:k=>studyAt(k,+k[2]>2?'SpeakingPracticeLevel345':'SpeakingPractice'),
  speechHint:()=>{const u=unit();pose('glasses');sheet('코미의 힌트',sentence('이 표현을 써 보세요.','<span lang="'+speech(lessonId())+'">'+safe(u[2])+'</span>',u[6])+B('!close','다시 해 볼게요'))},
- answerChat:()=>{state.talks=[lessonId(),...state.talks.filter(k=>k!==lessonId())];go('DialogueHistoryDetail')},
+ answerChat:()=>askAi('talk',lessonId()),
  talkAgain:k=>studyAt(k,'DialogueHistoryDetail'),
- fix:i=>{state.fixId=+i;go('Correction')}
+ // 새 문장만 AI에게 보낸다. 확인 기록은 이미 받은 답이라 그대로 연다.
+ fix:i=>screenKey==='GrammarCheck'?askAi('fix',+i):aiSends.fix.next(i)
 });
 
 
@@ -4304,7 +4339,8 @@ Object.assign(commands,{
   },1000)
  },
  demoVoice:()=>{delete state.speech[lessonId()];go(state.level>2?'SpeakingPracticeLevel345Result':'SpeechDone')},
- speakFinish:()=>requireText(t=>{state.speech[lessonId()]=t;go(state.level>2?'SpeakingPracticeLevel345Result':'SpeechDone')}),
+ // 의견 말하기만 AI가 읽는다. 말하기 연습은 교재의 예시와 나란히 볼 뿐이다.
+ speakFinish:()=>requireText(t=>{state.speech[lessonId()]=t;state.level>2?askAi('say',lessonId()):go('SpeechDone')}),
  saveSpeech:()=>{saveFav(lessonId(),state.speech[lessonId()]);state.noteTab=0;go('MyNote')}
 });
 // 이번 주 수업. 이벤트와 같은 달력 한 장으로 날짜를 먼저 보여 준다.
@@ -5867,8 +5903,7 @@ function setting(id,t,on){return btn(id,'<span>'+t+'</span><span class="toggle '
 const part3=(t,...v)=>'<section class="setGroup"><h3>'+t+'</h3>'+v.join('')+'</section>';
 define('Setting','설정',10,()=>part3('알림',setting('!pref:study','스터디 일정',state.prefs.study),setting('!pref:events','이벤트',state.prefs.events),setting('!pref:friend','후기',state.prefs.friend),setting('!pref:ranking','랭킹',state.prefs.ranking))+
  part3('화면',setting('!less','동작 줄이기',still()),setting('!pref:guide','공부방 소품 이름 보기',state.hints))+
- part3('AI 첨삭',setting('!aiOff','AI에게 글 보내기',state.aiOk))+
- part3('계정',L('Privacy','lock','기억과 공유'),L('CommunityBlackList','meet','차단한 회원'),L('AccountHelp','person','계정 관리')));
+ part3('계정',L('Privacy','lock','기억과 공유'),L('AiManage','plane','AI에게 글 보내기',state.aiOk?dayWord(state.aiDay)+'에 동의했어요':'동의하지 않았어요'),L('CommunityBlackList','meet','차단한 회원'),L('AccountHelp','person','계정 관리')));
 define('Privacy','기억과 공유',10,()=>{
  const kept=moment().reflection,open=sharedNow();
  return help(displayName()+'님이 직접 고른 한\u00a0줄만 기억할게요.')+H('다음 수업에 가져갈 말')+
@@ -6198,7 +6233,7 @@ return {proofread,capital}
 // 에세이 AI 첨삭. 종이에 써서 맡기면 코미가 읽고 쪽지를 하나씩 붙여 준다. 고친 말은 누르는 대로 글에 들어가고, 직접 고쳐 써 보거나 모임에서 크게 펴 본다.
 const inkKinds={g:'문법',v:'어휘',n:'자연스러운 표현',f:'글의 흐름',s:'문체'},mustFix=k=>k==='g'||k==='v';
 const essayMax=5000,essayDaily=10,numberOf=n=>n.toLocaleString('ko-KR');
-const essayScreens=['EssayList','EssayDown','EssayWrite','EssayStop','EssayLimit','EssayWait','EssayLate','EssayReview','EssayPractice','EssayPracticeDone','StudyView','AnswerCorrection'];
+const essayScreens=['EssayList','EssayDown','EssayWrite','EssayStop','EssayLimit','EssayWait','EssayLate','EssayReview','EssayPractice','EssayPracticeDone','StudyView','AnswerCorrection','AiConsent','AiDetail'];
 const writing=id=>['EssayWrite','EssayStop','EssayLimit'].includes(id);
 artIcons.push('<path d="M7 9q0-5 5-5h19q5 0 5 5v28q0 5-5 5H12q-5 0-5-5Z" fill="#E6CFA0"/><path d="M7 7q0-5 5-5h19q5 0 5 5v27q0 5-5 5H12q-5 0-5-5Z" fill="#FFF6DD"/><path d="M12.500 2v37" stroke="#FFA3AE" stroke-width="2"/><path d="M17 11h13.500M17 18.500h13.500" stroke="#E3CB98" stroke-width="3.200" stroke-linecap="round"/><path d="M17 27.500q2.200-3.400 4.400 0t4.400 0" fill="none" stroke="#F0304A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="m39.500 16 6 4.600-13.400 17.600-7 3.200 1-7.700Z" fill="#FF6476"/><path d="m39.500 16 6 4.600-2.600 3.400-6-4.600Z" fill="#FFC145"/><path d="m25.500 38.300-.400 3.100 2.800-1.300Z" fill="#4B322B"/>');
 const essayArt=artIcons.length-1;
@@ -6233,7 +6268,7 @@ function sampleEssays(){
   make('z1',2,18,'12. 27','我的周末',weekend)
  ]
 }
-function essayState(){return {essays:sampleEssays(),essaySeq:40,essayId:'',essayAt:0,essayView:0,essayOnly:'',essayPast:null,essayLeft:9,aiOk:false,flags:{},tries:null,talk:null,talkMode:0,talkSize:0,talkOpen:[],answer:null,essayDown:false}}
+function essayState(){return {essays:sampleEssays(),essaySeq:40,essayId:'',essayAt:0,essayView:0,essayOnly:'',essayPast:null,essayLeft:9,aiOk:false,aiDay:'',aiFor:null,flags:{},tries:null,talk:null,talkMode:0,talkSize:0,talkOpen:[],answer:null,essayDown:false}}
 const waitingSample=()=>({id:'e3',lang:0,n:39,day:'12. 28',title:'A Small Change in My Day',body:'These days, I get off the bus one stop early and walk home. It takes only fifteen minutes, but I notice new shops and small gardens. Yesterday, I found a tiny bookstore behind the station.',mode:'wait',sent:'',review:null,past:[]});
 
 const myEssays=()=>state.essays.filter(e=>(e.title||e.body.trim())&&(e.own||mine().some(t=>+teams[t].book[0]===e.lang))).sort((a,b)=>b.n-a.n);
@@ -6383,23 +6418,17 @@ document.addEventListener('input',e=>{
 document.addEventListener('selectionchange',()=>{const t=document.activeElement;if(writing(screenKey)&&t?.id==='input')caret=[t.selectionStart,t.selectionEnd]});
 
 // ── 맡기기 ──
-let readTimer={},afterYes=null;
-// 처음 한 번, 무엇이 어디로 가는지 알리고 허락을 받는다. 설정에서 언제든 거둘 수 있다.
-function askAi(then,go='동의하고 첨삭 받기'){
- if(state.aiOk)return then();afterYes=then;
- sheet('AI가 글을 읽어요','<div class="aiAsk">'+asset('komi_ask')+'<p>첨삭을 받으면 <b>쓴 글과 고른 언어만</b> 컬컴 밖의 AI 서비스로 보내요.</p></div><ul class="aiFacts"><li>'+icon('yes',18,2.6)+'이름과 연락처, 다른 노트는 보내지 않아요.</li><li>'+icon('pen',18,2.2)+'전화번호나 주소를 적었다면 먼저 지워 주세요.</li><li>'+icon('help',18,2.2)+'AI의 첨삭은 틀릴\u00a0수\u00a0있어요.</li></ul>'+stack(A('!aiYes',go),B('!close','나중에'))+F('MY의 설정에서 언제든 거둘\u00a0수\u00a0있어요.'))
-}
+let readTimer={};
 // 글자를 보고 어떤 언어로 쓴 글인지 짐작한다. 한글이 많으면 -1, 알 수 없으면 null.
 function guessLang(t){
  const n=re=>(t.match(re)||[]).length,kana=n(/[\u3040-\u30ff]/g),han=n(/[\u4e00-\u9fff]/g),ko=n(/[\uac00-\ud7a3]/g),en=n(/[A-Za-z]/g)/3;
  const top=Math.max(kana+han,ko,en);return top<4?null:top===ko?-1:top===en?0:kana?1:2
 }
-function sendEssay(e){
- askAi(()=>{
-  state.essayLeft--;e.mode='wait';e.day=todayMark();const id=e.id;
-  historyStack=historyStack.filter(v=>!['EssayWrite','EssayStop','EssayLimit','EssayReview','EssayWait','EssayLate'].includes(v[0]));
-  clearTimeout(readTimer[id]);readTimer[id]=setTimeout(()=>finishReading(e),3000);display('EssayWait')
- })
+const sendEssay=e=>askAi('essay',e.id);
+function readEssay(e){
+ state.essayLeft--;state.essayId=e.id;e.mode='wait';e.day=todayMark();
+ historyStack=historyStack.filter(v=>!['EssayWrite','EssayStop','EssayLimit','EssayReview','EssayWait','EssayLate'].includes(v[0]));
+ clearTimeout(readTimer[e.id]);readTimer[e.id]=setTimeout(()=>finishReading(e),3000);display('EssayWait')
 }
 function finishReading(e){
  if(!state.essays.includes(e)||e.mode!=='wait')return;
@@ -6630,6 +6659,9 @@ define('EssayDown','글을 불러오지 못했을 때',12,()=>{state.noteTab=3;r
 define('EssayWrite','글쓰기',12,writePage);
 define('EssayStop','첨삭을 못 끝냈을 때',12,writePage);
 define('EssayLimit','오늘 횟수를 다 썼을 때',12,writePage);
+define('AiConsent','AI 전송 안내와 동의',12,consentPage);
+define('AiDetail','AI 전송 자세한 안내',12,consentDetail);
+define('AiManage','AI 동의 확인과 거두기',12,consentManage);
 define('EssayWait','첨삭 기다리기',12,()=>waitPage(false),'glasses');
 define('EssayLate','첨삭이 늦어질 때',12,()=>waitPage(true),'listen');
 define('EssayReview','첨삭 보기',12,reviewPage);
@@ -6639,13 +6671,15 @@ define('StudyView','모임에서 보기',12,talkPage);
 define('AnswerCorrection','내 답변 교정',12,answerPage,'happy');
 
 const langPill=()=>{const e=essay();return ['!essaySet',flagOf(e.lang),languages[e.lang],languages[e.lang]+', 글 설정']};
+const aiMore=['AiDetail','help','자세히','자세한 안내 보기'];
 const essayHeads={
  EssayWrite:[()=>'글쓰기',langPill],EssayStop:[()=>'글쓰기',langPill],EssayLimit:[()=>'글쓰기',langPill],
  EssayWait:[()=>safe(titleOf(openFor(e=>e.mode==='wait')))],EssayLate:[()=>safe(titleOf(openFor(e=>e.mode==='wait')))],
  EssayReview:[()=>safe(titleOf(openFor(e=>e.review))),()=>state.essayPast===null?['!essayEdit','pen','글 고치기']:null],EssayPracticeDone:[()=>'연습 결과'],
+ AiConsent:[()=>'보내기 전에',aiMore],AiDetail:[()=>'자세한 안내'],
  StudyView:[()=>safe(talkNow().title),()=>['!talkSize','letters',state.talkSize<2?'크게':'작게','글자 크기 바꾸기']]
 };
-Object.assign(heads,essayHeads,{EssayList:[()=>'내 노트'],EssayDown:[()=>'내 노트']});
+Object.assign(heads,essayHeads,{EssayList:[()=>'내 노트'],EssayDown:[()=>'내 노트'],AiManage:[()=>'AI에게 글 보내기',aiMore]});
 // 태블릿에서도 글은 태블릿 화면 그대로 열린다.
 for(const id of essayScreens)if(!['EssayList','EssayDown'].includes(id))deskHeads[id]=essayHeads[id]||[];
 Object.assign(tabletScenes,{essay:()=>run('!essay:'+openFor(e=>e.review).id),note:()=>run('!essayGo:2'),write:()=>run('!essay:'+openFor(e=>e.mode==='draft').id)});
@@ -6659,9 +6693,10 @@ function mountEssay(id,y){
 window.addEventListener('resize',()=>{if(writing(screenKey))growPaper();else if(screenKey==='EssayReview')layNotes()});
 function essayCase(id){
  const lang=+assigned()[0],pick=ok=>state.essays.find(e=>e.lang===lang&&ok(e)),draft=pick(e=>!e.review);
- state.aiOk=true;state.essayDown=id==='EssayDown';
+ state.essayDown=id==='EssayDown';
  if(id==='EssayList'){state.essays.push(waitingSample());for(const e of state.essays)if(['j1','z2'].includes(e.id))e.own=true}
  if(['EssayWait','EssayLate'].includes(id)){const e=lang?Object.assign(draft,{mode:'wait'}):waitingSample();if(!lang)state.essays.push(e);state.essayId=e.id}
+ if(id==='AiConsent')state.essayId=draft.id;
  if(writing(id)){draft.mode=id==='EssayStop'?'stop':'draft';if(!lang&&id!=='EssayWrite')draft.body+=' went there with my parents and we took many pictures.';state.essayId=draft.id}
  if(['EssayReview','EssayPractice','EssayPracticeDone','StudyView'].includes(id))state.essayId=pick(e=>e.review).id;
  if(id==='EssayPractice'||id==='EssayPracticeDone'){
@@ -6707,9 +6742,7 @@ Object.assign(commands,{
   sendEssay(e)
  },
  essaySendAs:i=>{const e=essay();e.lang=+i;hide(false);sendEssay(e)},
- aiYes:()=>{state.aiOk=true;hide(false);const go=afterYes;afterYes=null;go?.()},
- aiOff:()=>{if(state.aiOk){state.aiOk=false;refresh();return toast('다음에 첨삭을 받을 때 다시 여쭤볼게요.')}askAi(()=>{refresh();toast('이제 바로 첨삭을 받을 수 있어요.')},'동의하기')},
- essayLeave:()=>back(),essayAgain:()=>{const e=essay();e.mode='wait';sendEssay(e)},
+ essayLeave:()=>back(),essayAgain:()=>sendEssay(essay()),
  essayEdit:()=>{state.essayPast=null;caret=null;go('EssayWrite')},
  essayGo:n=>toNote(+n),essayStep:d=>turnNote(+d),
  essayOnly:g=>{state.essayOnly=state.essayOnly===g?'':g;const list=deck(marksOf());if(!list.includes(state.essayAt))state.essayAt=list.find(n=>n>state.essayAt);paintReview()},
@@ -6749,7 +6782,7 @@ Object.assign(commands,{
  talkOpen:i=>{const l=state.talkOpen,n=l.indexOf(+i);n<0?l.push(+i):l.splice(n,1);refresh();$('stream').querySelector('[data-action="!talkOpen:'+i+'"]')?.focus({preventScroll:true})},
  talkSize:()=>{state.talkSize=(state.talkSize+1)%3;refresh();$('top').querySelector('.headBtn')?.focus({preventScroll:true})},
  talkGo:d=>{const list=talkAnswers(),n=list.length,i=list.findIndex(([k])=>k===state.talk.answer);state.talk={answer:list[(i+ +d+n)%n][0]};state.talkOpen=[];refresh();$('stream').scrollTop=0},
- answerCheck:()=>{const key=responseKey();askAi(()=>{checkAnswer(key);go('AnswerCorrection')})},
+ answerCheck:()=>askAi('answer',responseKey()),
  answerEssay:()=>{
   const key=responseKey(),k=lessonId();let e=state.essays.find(e=>e.of===key&&e.mode==='draft');
   if(!e){e={id:'n'+(++state.seq),lang:+k[0],n:++state.essaySeq,day:todayMark(),title:docs[k][0],body:state.responses[key],mode:'draft',sent:'',review:null,past:[],own:true,of:key};state.essays.unshift(e)}
@@ -6773,6 +6806,66 @@ $('dock').addEventListener('touchstart',e=>{noteDrag=e.target.closest('.noteCard
 $('dock').addEventListener('touchend',e=>{if(!noteDrag)return;const [x,y]=noteDrag,t=e.changedTouches[0],dx=t.clientX-x;noteDrag=null;if(Math.abs(dx)>46&&Math.abs(dx)>Math.abs(t.clientY-y)*1.6)turnNote(dx<0?1:-1)},{passive:true});
 document.addEventListener('keydown',e=>{
  if(screenKey!=='EssayReview'||state.essayView||!$('overlay').hidden||!['ArrowLeft','ArrowRight'].includes(e.key)||e.target.closest?.('.segmented'))return;e.preventDefault();turnNote(e.key==='ArrowRight'?1:-1)
+});
+// 글을 컬컴 밖의 AI에 보내기 전의 안내와 동의. 처음 한 번 보내기 직전에 묻고, MY의 설정에서 언제든 확인하고 거둔다.
+// 받는 회사의 이름과 연락처는 정해지면 여기에 적는다. 비어 있으면 자리만 보인다.
+const aiTaker={name:'',contact:'',land:'미국',uses:'첨삭, 문법 교정, 대화 답변',keep:'최대 30일'};
+// 글을 보내는 기능마다 [편지지에 보일 말과 언어], 동의한 뒤에 이어서 할 일
+const aiSends={
+ essay:{name:'글',show:id=>{const e=state.essays.find(e=>e.id===id);return e&&[e.body,e.lang]},next:id=>readEssay(state.essays.find(e=>e.id===id))},
+ answer:{name:'답변',show:k=>[state.responses[k],k[0]],next:k=>{checkAnswer(k);go('AnswerCorrection')}},
+ fix:{name:'문장',show:i=>[fixes[i][1].replace(/<\/?del>/g,''),fixes[i][0][0]],next:i=>{state.fixId=+i;go('Correction')}},
+ talk:{name:'대답',show:k=>[docs[k][3],k[0]],next:k=>{state.talks=[k,...state.talks.filter(v=>v!==k)];go('DialogueHistoryDetail')}},
+ say:{name:'답변',show:k=>[state.speech[k],k[0]],next:()=>go('SpeakingPracticeLevel345Result')}
+};
+function askAi(kind,key){if(state.aiOk)return aiSends[kind].next(key);state.aiFor=[kind,key];go('AiConsent')}
+// 지금 보내려는 것. 목록에서 바로 열었으면 쓰던 글을 보여 준다.
+const aiNow=()=>{const v=state.aiFor;return v&&aiSends[v[0]].show(v[1])?.[0]?v:['essay',openFor(e=>e.mode!=='wait'&&e.body.trim()).id]};
+const toFill=(v,t)=>v?safe(v):'<i class="toFill">'+t+'</i>';
+const postmark=()=>'<svg class="postmark" viewBox="0 0 126 58" aria-hidden="true"><circle cx="29" cy="29" r="27"/><circle cx="29" cy="29" r="21.500" stroke-dasharray="1.500 3.300"/><text x="29" y="28">동의</text><text x="29" y="41">'+(state.aiDay||todayMark())+'</text><path d="M61 14q8-6 16 0t16 0 16 0 16 0M61 24q8-6 16 0t16 0 16 0 16 0M61 34q8-6 16 0t16 0 16 0 16 0M61 44q8-6 16 0t16 0 16 0 16 0"/></svg>';
+const mailFront=marked=>'<div class="mailFront"><dl><div class="to"><dt>받는 곳</dt><dd>'+toFill(aiTaker.name,'회사 이름')+'<span>'+aiTaker.land+'의 AI\u00a0회사</span></dd></div><div><dt>맡기는 일</dt><dd>'+aiTaker.uses+'</dd></div><div><dt>보관 기간</dt><dd>'+aiTaker.keep+'</dd></div></dl><span class="mailStamp">'+asset('reason_travel')+'</span>'+(marked?postmark():'')+'</div>';
+const mailFacts=(...v)=>'<ul class="mailFacts">'+v.map(([i,t])=>'<li>'+icon(i,19,2.1)+t+'</li>').join('')+'</ul>',cleanFirst=['pen','전화번호나 주소를 적었다면 먼저 지워 주세요.'],noTraining=['lock','보낸 글로 AI를 훈련시키지 않아요.'];
+const mailSay=()=>'<p class="mailSay"><b>쓴 글과 배우는 언어, 단원만 보내요.</b>이름과 연락처, 다른\u00a0노트는 보내지 않아요.</p>';
+const mailKomi=()=>asset('Komi','mailKomi');
+
+function consentPage(){
+ const [kind,key]=aiNow(),{name,show}=aiSends[kind],[text,lang]=show(key);
+ return big('이 '+name+'을 AI에게 보낼까요?')+
+ '<div class="mail"><div class="mailPaper">'+mailKomi()+'<p><b>보내는 '+name+'</b><span>'+flagOf(lang)+languages[lang]+'</span></p><div class="essayText" lang="'+['en','ja','zh-Hans'][lang]+'">'+safe(text.trim())+'</div></div>'+mailFront(true)+'</div>'+
+ mailSay()+mailFacts(cleanFirst,noTraining,['settings','MY의 설정에서 언제든 거둘\u00a0수\u00a0있어요.'])+
+ '<div class="foot" data-dock="askDock" hidden><p>동의하지 않아도 글쓰기와 스터디는 그대로 할\u00a0수\u00a0있어요.</p>'+B('!aiRefuse','동의하지 않기')+A('!aiAgree','동의하고 보내기')+'</div>'
+}
+function consentDetail(){
+ const part=(h,...v)=>'<section><h2>'+h+'</h2>'+v.join('')+'</section>';
+ return '<article class="mailLetter">'+
+ part('무엇을 보내나요?','<ul class="sendKinds">'+[[essayArt,'에세이 AI 첨삭','쓴 글'],[8,'문법 교정','고칠 문장이나 답변'],[7,'대화 만들기','주고받은 대화'],[2,'의견 말하기','글자로 바꾼 말']].map(([i,t,d])=>'<li><span>'+art(i)+'</span><b>'+t+'</b><small>'+d+'</small></li>').join('')+'</ul>',P('배우는 언어와 단원도 함께 보내요. 이름과 연락처, 다른 노트와 목소리는 보내지 않아요.'))+
+ part('누가 받나요?',P(toFill(aiTaker.name,'회사 이름')+' '+aiTaker.land+'에 있는 AI\u00a0회사예요.'),P('연락처 '+toFill(aiTaker.contact,'이메일 주소')))+
+ part('언제 보내나요?',P('첨삭이나 교정을 부탁할\u00a0때, 대화에 대답할\u00a0때, 말한 의견을 확인할\u00a0때마다 인터넷으로 보내요.'))+
+ part('어디에 쓰나요?',P('첨삭과 교정, 대화 답변을 만드는 데만 써요. AI를 훈련시키는 데는 쓰지 않아요.'),P('생성형 AI가 만드는 답이라 틀릴\u00a0수\u00a0있어요.'))+
+ part('얼마나 두나요?',P('AI 회사는 '+aiTaker.keep+' 동안 보관하고 지워요. 받은 첨삭은 컬컴에 저장하고, 글을 지우면 함께 지워요.'))+
+ part('동의하지 않으면요?',P('위의 네 가지에서 AI의 답을 받을\u00a0수\u00a0없어요. 글쓰기와 교재, 스터디는 그대로 할\u00a0수\u00a0있어요.'),P('동의한 뒤에도 MY의 설정에서 언제든 거둘\u00a0수\u00a0있어요.'))+'</article>'
+}
+function consentManage(){
+ const yes=state.aiOk;
+ return big(yes?dayWord(state.aiDay)+'에 동의했어요.':'지금은 글을 보내지 않아요.')+P(yes?'첨삭이나 교정을 부탁할\u00a0때, 대화에 대답할\u00a0때만 보내요.':'동의하면 첨삭과 교정, 대화 답변을 받을\u00a0수\u00a0있어요.')+
+ '<div class="mail alone">'+mailKomi()+mailFront(yes)+'</div>'+mailSay()+(yes?mailFacts(noTraining):mailFacts(cleanFirst,noTraining,['settings','여기에서 언제든 거둘\u00a0수\u00a0있어요.']))+
+ '<div class="foot" data-dock="askDock" hidden><p>'+(yes?'거두면 앞으로 보내지 않아요. 받은 첨삭은 그대로 남아요.':'동의하지 않아도 글쓰기와 스터디는 그대로 할\u00a0수\u00a0있어요.')+'</p>'+(yes?B('!aiQuit','동의 거두기'):A('!aiJoin','동의하기'))+'</div>'
+}
+const settleAi=yes=>{Object.assign(state,{aiOk:yes,aiDay:yes?todayMark():''});refresh();$('dock').querySelector('button')?.focus({preventScroll:true})};
+Object.assign(commands,{
+ // 도장이 찍히고, 편지지와 코미가 들어간 봉투가 날아간 다음에 보낸다. 날아가는 동안 뒤로 가거나 거절하면 보내지 않는다.
+ aiAgree:()=>{
+  const m=$('stream').querySelector('.mail');if(!m||m.matches('.sent'))return;const [kind,key]=aiNow();
+  const yes=()=>{
+   Object.assign(state,{aiOk:true,aiDay:todayMark(),aiFor:null});
+   // 묻기 전에 보던 화면으로 돌아간 다음 이어서 한다. 지나온 화면이 없으면 여기서 바로 이어진다.
+   if(historyStack.length)restore();aiSends[kind].next(key);historyStack=historyStack.filter(v=>v[0]!=='AiConsent')
+  };
+  if(still())return yes();m.classList.add('sent');clearTimeout(lag);lag=setTimeout(yes,860)
+ },
+ aiRefuse:()=>{const kind=aiNow()[0],kept=['essay','answer','say'].includes(kind);state.aiFor=null;historyStack.length||kind!=='essay'?restore():display('EssayWrite','back');toast('보내지 않았어요.'+(kept?' 쓴 글은 그대로 있어요.':''))},
+ aiJoin:()=>{settleAi(true);if(!still())$('stream').querySelector('.postmark').animate([{transform:'scale(1.7)',opacity:0},{transform:'none',opacity:.9}],{duration:200,easing:'cubic-bezier(.3,.1,.3,1)'});toast('동의했어요.')},
+ aiQuit:()=>{settleAi(false);toast('동의를 거뒀어요.')}
 });
 // App surfaces use the existing brand and a single overlay owned by the phone.
 const tile=(id,title,pic)=>btn(id,art(pic)+'<span>'+title+'</span>');
@@ -7097,6 +7190,8 @@ typeScale();window.addEventListener('resize',()=>{visibleSpace();typeScale()});
 // Only the screen gallery asks for filled examples. A regular launch starts with an empty session, except for the notes that came from the tablet.
 function previewCase(id){
  fillEntry(id);
+ // 동의는 처음 한 번만 받는다. 글쓰기에서만 처음처럼 묻고, 다른 예시 화면은 이미 동의한 뒤로 둔다.
+ if(!['AiConsent','EssayWrite'].includes(id))Object.assign(state,{aiOk:true,aiDay:todayMark()});
  if(essayScreens.includes(id))essayCase(id);
  const k=assigned(),u=docs[k],m=moment();
  if(['NoteReview','Notebook','StudyInkHistory','MyNote','Memo','SelectShare','Privacy','Growth','DialogueHistory','DialogueHistoryDetail','After','Pair','Next','Team','Recall'].includes(id)){
