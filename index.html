@@ -209,7 +209,9 @@ const help={
  AnswerCorrection:'단원에 저장한 답변의 문법 교정입니다. 고친 문장을 내 답변에 바로 넣고 되돌릴 수 있어요.'
 };
 for(const g of [twice,pen,...Object.keys(presets),...types,'전체 화면'])f.add(new Option(g,g));
-let list=[],active=-1,drawn=false; // drawn: 고른 태블릿 장면이 실제로 열렸는지
+let list=[],active=-1,drawn=false,turn=0; // drawn: 고른 태블릿 장면이 실제로 열렸는지
+// 틀을 새로 열 때마다 번호를 붙인다. 인터넷이 느리면 이전 화면이 잠시 남아 신호를 보내므로, 지금 번호로 온 신호만 듣는다.
+const load=link=>{$('appFrame').src=link+'&frame='+ ++turn};
 // 고른 화면에 맞춰 틀을 휴대폰이나 태블릿 모양으로 바꾼다.
 function shape(kind){const c=$('appFrame').parentElement.classList;c.toggle('tab',!!kind);c.toggle('tall',kind==='tall');document.querySelector('main').classList.toggle('wide',!!kind);fit()}
 const byId=id=>items.find(s=>s.id===id);
@@ -221,7 +223,7 @@ function show(i,force=true){
  $('description').textContent=now.help||(f.value===twice&&!$('search').value.trim()&&both[id])||help[id]||(now.original?'기존 앱의 '+now.group+' 기능을 새 구성에 연결했습니다. 실제 계정 없이 시안 안에서 동작을 확인해 보세요.':now.group+' 흐름에 추가한 예시입니다. 다음 화면으로 이어지는 동작을 눌러 보세요.');
  $('count').textContent=active+1+' / '+list.length;
  $('full').href=now.link;
- if(force)$('appFrame').src=now.link+'&frame';
+ if(force)load(now.link);
  $('stage').style.backgroundColor=id==='After'?'#e3e6f4':['Study','Board','Growth','MyNote','Team'].includes(id)?'#e5f2ed':['Events','Social','Profile'].includes(id)?'#f8e7e6':'#f2f2f3';
  for(const [j,e] of Array.from(rail.children).entries())e.setAttribute('aria-pressed',String(j===active));
  let child=rail.children[active];rail.scrollTo({left:child.offsetLeft-rail.children[0].offsetLeft,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})
@@ -247,13 +249,13 @@ const jumpTo=()=>{const to=doors[location.hash];f.value=to||'처음 설치부터
 jumpTo();addEventListener('hashchange',()=>{if(doors[location.hash])jumpTo()});
 for(const a of document.querySelectorAll('a[href="#tablet"],a[href="#essay"]'))a.onclick=()=>{if(location.hash===a.hash)jumpTo()};
 window.addEventListener('message',e=>{
- if(e.origin!==location.origin||e.source!==$('appFrame').contentWindow||e.data?.type!=='culcom-preview-scene'||!byId(e.data.id))return;
+ if(e.origin!==location.origin||e.source!==$('appFrame').contentWindow||e.data?.type!=='culcom-preview-scene'||e.data.frame!==turn||!byId(e.data.id))return;
  const now=list[active];
  if(now?.kind){
   // 태블릿 안에서 움직이는 동안은 그대로 두고, 태블릿을 닫으면 틀도 휴대폰으로 바꾼다.
   if(e.data.tablet){drawn=true;return}
   if(!drawn)return;
-  shape();$('appFrame').src=byId(e.data.id).link+'&frame';active=-1
+  shape();load(byId(e.data.id).link);active=-1
  }
  const i=list.findIndex(s=>s.id===e.data.id||s.view===e.data.id);
  if(i>=0){show(i,false);return}

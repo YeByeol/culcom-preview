@@ -7133,7 +7133,7 @@ function entryBack(){
 }
 function mountEntry(id){
  const app=$('app'),top=$('top'),dock=$('dock');
- if(parent!==window&&params.has('frame'))parent.postMessage({type:'culcom-preview-scene',id,tablet:!!state.tablet},location.origin);
+ if(parent!==window&&params.has('frame'))parent.postMessage({type:'culcom-preview-scene',id,tablet:!!state.tablet,frame:+params.get('frame')},location.origin);
  app.classList.toggle('entry',isEntry(id));app.classList.toggle('touring',tours.includes(id));
  top.hidden=false;$('stream').tabIndex=['SurveyVideo','SurveyStart','SurveyResult'].includes(id)?0:-1;
  app.classList.remove('entryFixed');if(!isEntry(id))return;
